@@ -1,14 +1,16 @@
 # Points ouverts — ne pas confondre avec les décisions acquises
 
-## Séquençage et composition public v1 (validés — ne pas rouvrir)
+## Séquençage, composition et vitrine public v1 (validés — ne pas rouvrir)
 
 **Livraison : public one-shot en v1, puis MVP privé.** Validé le 2026-12-10. Ce n’est pas un changement de frontières produit. Voir `WORKSHOP_DECISIONS.md`.
 
 **Composition public v1 : A — une seule page outil à états.** Validé le 2026-12-10. Saisie + résultat (prompt puis conseils) + ajustements sur place ; états vide → chargement → succès / erreur / budget. Pas de parcours multi-écrans ni de landing obligatoire en v1.
 
+**Vitrine simulateur privé sur public v1 : B — présence éditoriale légère.** Validé le 2026-12-10. Courte phrase + CTA secondaire discret ; pas de bloc marketing dédié. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : intensité de la « vitrine » du simulateur privé sur cette page outil unique. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : hiérarchie visuelle fine de la page outil (marque / saisie / résultat) sous composition A + vitrine B. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

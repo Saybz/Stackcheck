@@ -27,3 +27,6 @@ Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tab
 
 ## Composition public v1 (validé 2026-12-10)
 **A — une seule page outil à états** : offre + prompt + conseils sur la même page, avec états et ajustements in-place. Ne pas introduire une landing ou un parcours multi-écrans comme exigence v1.
+
+## Vitrine du simulateur privé (validé 2026-12-10)
+**B — présence éditoriale légère** sur la page outil publique : courte phrase + CTA secondaire discret. Pas de bloc marketing dédié ; le public reste utile seul (atelier 37) sans se transformer en landing du privé.

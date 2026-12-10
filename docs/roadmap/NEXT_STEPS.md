@@ -9,9 +9,12 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 ## Composition public v1 validée
 **A — une seule page outil à états** : saisie + résultat (prompt puis conseils) + ajustements sur place ; états vide → chargement → succès / erreur / budget. Pas de multi-écrans ni de landing obligatoire en v1.
 
+## Vitrine public v1 validée
+**B — présence éditoriale légère** : courte phrase + CTA secondaire discret pointant vers le simulateur privé ; pas de section marketing dédiée. Compatible atelier 37 sans densifier la page outil.
+
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage de cadrage public (intensité de la vitrine du simulateur privé — voir Project store `docs/next-framing-question.md`).
-2. Prototyper en Figma **la page outil unique** du parcours public (états empty / loading / success / error / budget), dans le territoire DA déjà validé (public plus expressif/éditorial).
+1. Trancher le prochain arbitrage de cadrage public (hiérarchie visuelle marque / saisie / résultat — voir Project store `docs/next-framing-question.md`).
+2. Prototyper en Figma **la page outil unique** du parcours public (états empty / loading / success / error / budget), avec vitrine B discrète, dans le territoire DA déjà validé (public plus expressif/éditorial).
 3. Couvrir les deux ajustements max (niveau, langue, complexité) **sur place**, et le fallback budget (template / indisponibilité).
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus).

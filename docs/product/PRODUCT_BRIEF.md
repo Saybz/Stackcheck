@@ -34,6 +34,9 @@ Séquençage / priorité uniquement : les frontières public vs privé ne change
 ## Composition public v1 (validé)
 **A — une seule page outil à états** : saisie et résultat sur la même composition (vide → chargement → succès / erreur / budget) ; ajustements niveau / langue / complexité sur place. Pas de multi-écrans ni de landing obligatoire en v1.
 
+## Vitrine public v1 (validé)
+**B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.
