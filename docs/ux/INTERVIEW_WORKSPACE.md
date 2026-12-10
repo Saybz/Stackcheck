@@ -2,6 +2,7 @@
 
 ## État de référence
 Premier écran Figma : entretien technique, échange en cours. Deux concepts ont été générés. L'identité visuelle est prometteuse ; l'utilisateur a validé l'organisation adaptative.
+**États à itérer en premier (validé) : B — paire conversation (support discret) + mission (support élargi).** Ne pas commencer par conversation seule ni par défense de code.
 
 ## Règles validées
 - Conversation comme fil conducteur.

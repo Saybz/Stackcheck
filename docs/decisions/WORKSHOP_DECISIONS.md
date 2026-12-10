@@ -128,3 +128,4 @@ Ce registre reprend les ateliers dans l'ordre. Il est volontairement compact mai
 - Premier écran : entretien technique en cours.
 - Deux variantes Figma ont été générées ; l'utilisateur a choisi l'organisation **C — espace adaptatif**.
 - **Comportement du panneau de support technique = C — présence contextuelle adaptative** (confirmé) : discret lorsqu'il est secondaire, visible lorsqu'il est utile, s'élargit lorsqu'il devient central ; le candidat peut l'ouvrir/réduire. Ne plus présenter A/B/C comme ouvert.
+- **États de référence Figma pour la première itération = B — paire conversation (support discret) + mission (support élargi)** (confirmé). Deux états liés dès la première itération ; ne pas commencer par conversation seule (A) ni par défense de code (C). Ne pas rouvrir l'organisation C ni le support C.

@@ -336,6 +336,7 @@ Détails de l'écran validés précédemment :
 - fin d'entretien avec transition narrative vers rapport indépendant ;
 - desktop-first, adaptation tablette/mobile ; mobile adapté à la consultation/reprise/conversation, pas cible principale pour le code.
 **Comportement du support technique validé : C — présence contextuelle adaptative.** Discret quand secondaire, visible quand utile, élargi lorsque central, contrôlable par l'utilisateur. Ne pas rouvrir A (toujours visible) / B (à la demande) sauf contradiction concrète.
+**États de référence Figma pour la première itération validés : B — paire conversation (support discret) + mission (support élargi).** Ne pas rouvrir A (conversation seule) / C (défense en premier). Ne pas rouvrir layout C ni support C.
 Hypothèse de maquette initiale : viewport desktop 1440 px, à confirmer au besoin sans remettre en cause le desktop-first.
 
 ## 17. Processus de conception et collaboration

@@ -2,7 +2,7 @@
 
 ## Étape immédiate — reprendre le design
 1. Lire et assimiler le contexte maître.
-2. Itérer la maquette Figma à partir de l'espace adaptatif **et** du support **C — présence contextuelle adaptative** (décisions validées).
+2. Itérer la maquette Figma à partir de l'espace adaptatif **et** du support **C — présence contextuelle adaptative**, sur les états de référence **B — conversation (support discret) + mission (support élargi)** (décisions validées).
 3. Retirer toutes les commandes audio.
 4. Ajouter zone de réponse textuelle, autosave, progression et accès contexte.
 5. Valider visuellement et fonctionnellement.
