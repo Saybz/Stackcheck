@@ -59,7 +59,10 @@ Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et 
 Préparer des templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer** l’utilisateur.
 
 ## Intention validée — matching non-IA (fallback public v1)
-Quand une offre est collée : **préférer un matching déterministe** (mots-clés / règles vs bibliothèque templates FE) **sans LLM** pour ce matching ; limites vs matching génératif ; ton humain. Portée exacte (budget seul vs aussi succès) encore ouverte.
+Quand une offre est collée : **préférer un matching déterministe** (mots-clés / règles vs bibliothèque templates FE) **sans LLM** pour ce matching ; limites vs matching génératif ; ton humain.
+
+## Portée du matching déterministe (validé)
+**A — uniquement sur le fallback budget (« secours utile »).** Succès reste génératif (IA). Pas d’enrichissement succès via matching déterministe en v1.
 
 ## Barre différenciation expérience public v1 (validé, non optionnelle)
 Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique.

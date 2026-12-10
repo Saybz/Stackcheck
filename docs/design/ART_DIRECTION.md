@@ -27,6 +27,9 @@ Quand un template est disponible : même plan immersif **A « secours utile »**
 ## Pause rassurante budget sans template (validé 2026-12-10)
 Quand aucun template n’est disponible : plan immersif **A « pause rassurante »** — marque + message rassurant + CTA « réessayer plus tard » / revenir à la saisie — **sans** artefact copiable. Même barre ton (rassurer, voix humaine légère) ; pas de second canal « utile immédiatement ».
 
+## Matching déterministe = A — secours utile seulement (validé 2026-12-10)
+Le matching non-IA (mots-clés / règles vs lib FE) s’applique **uniquement** au fallback budget « secours utile ». Le succès reste une expérience **générative** ; ne pas densifier le succès avec un ancrage template déterministe en v1.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

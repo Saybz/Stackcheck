@@ -75,15 +75,18 @@ Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et 
 Templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer** (2026-12-10).
 
 ## Intention validée — matching non-IA (fallback public v1)
-Quand une offre est collée : **préférer matching déterministe** (mots-clés / règles vs lib FE) **sans LLM** ; limites vs matching génératif ; ton humain. **Portée exacte ouverte** (budget seul vs aussi succès) (2026-12-10).
+Quand une offre est collée : **préférer matching déterministe** (mots-clés / règles vs lib FE) **sans LLM** ; limites vs matching génératif ; ton humain (2026-12-10).
+
+## Portée du matching déterministe validée
+**A — uniquement sur le fallback budget (« secours utile »)** (2026-12-10). Succès reste génératif (IA). Pas d’enrichissement succès via matching déterministe en v1.
 
 ## Barre différenciation expérience public v1 validée (non optionnelle)
 **Qualité d’animation + direction artistique** (2026-12-10) : expérience immersive, pas une UI d’outil générique (reduced motion respecté).
 
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **portée du matching déterministe offre → templates** (secours budget seul vs aussi enrichir le succès) — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; **loading = A** (remplacement immersif marque + progression/statut) ; **erreur / budget = A** (plein plan immersif ; ton humanisé) ; **budget + template = A « secours utile »** (message rassurant + prompt template copiable ; templates large éventail FE ; matching déterministe intentionné) ; **budget sans template = A « pause rassurante »** (rassurer + réessayer / saisie ; pas d’artefact) ; **succès immersif** = saisie cède la place aux résultats (prompt env setup + briefs complets + index scannable en tête, puis si CV offre↔CV puis conseils CV) ; **modifier = A** (saisie à la place des résultats ; nouvelle analyse → résultats) ; contrôles d’ajustement **uniquement sur succès près des résultats** ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible » avec feedback local toast/inline) ; **DA + animation soignées** (expérience immersive, pas outil générique) ; exercices utiles / cohérents / pertinents offre + stacks.
-3. Couvrir les deux ajustements max (niveau, langue, complexité) sur succès près des résultats (réutiliser le CV en session memory), et le matching déterministe une fois sa portée tranchée.
+1. Trancher le prochain arbitrage : **index minimal éventuel sur le secours utile** (prompt seul vs prompt + index scannable) — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; **loading = A** (remplacement immersif marque + progression/statut) ; **erreur / budget = A** (plein plan immersif ; ton humanisé) ; **budget + template = A « secours utile »** (message rassurant + prompt template copiable ; templates large éventail FE ; **matching déterministe A = budget seul**) ; **budget sans template = A « pause rassurante »** (rassurer + réessayer / saisie ; pas d’artefact) ; **succès immersif génératif** = saisie cède la place aux résultats (prompt env setup + briefs complets + index scannable en tête, puis si CV offre↔CV puis conseils CV) ; **modifier = A** (saisie à la place des résultats ; nouvelle analyse → résultats) ; contrôles d’ajustement **uniquement sur succès près des résultats** ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible » avec feedback local toast/inline) ; **DA + animation soignées** (expérience immersive, pas outil générique) ; exercices utiles / cohérents / pertinents offre + stacks.
+3. Couvrir les deux ajustements max (niveau, langue, complexité) sur succès près des résultats (réutiliser le CV en session memory), et le matching déterministe **uniquement** sur le secours utile.
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).
 

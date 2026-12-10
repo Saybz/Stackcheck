@@ -48,13 +48,15 @@
 
 **Contenu budget épuisé (aucun template) public v1 : A — plan immersif « pause rassurante ».** Validé le 2026-12-10. Marque + message rassurant + CTA réessayer plus tard / revenir à la saisie ; **pas** d’artefact copiable. Voir `WORKSHOP_DECISIONS.md`.
 
-**Intention validée — matching non-IA (fallback public v1) :** quand une offre est collée, **préférer un matching déterministe** (mots-clés / règles vs bibliothèque de templates FE) **sans LLM** pour ce matching ; limites vs matching génératif ; barre ton humaine conservée. **Portée exacte ouverte** (fallback budget seul vs aussi enrichir le succès). Voir `WORKSHOP_DECISIONS.md`.
+**Intention validée — matching non-IA (fallback public v1) :** quand une offre est collée, **préférer un matching déterministe** (mots-clés / règles vs bibliothèque de templates FE) **sans LLM** pour ce matching ; limites vs matching génératif ; barre ton humaine conservée. Voir `WORKSHOP_DECISIONS.md`.
+
+**Portée du matching déterministe offre → templates : A — uniquement sur le fallback budget (« secours utile »).** Validé le 2026-12-10. Succès reste génératif (IA). Pas d’enrichissement succès via matching déterministe en v1. Voir `WORKSHOP_DECISIONS.md`.
 
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **portée du matching déterministe offre → templates** (uniquement secours budget, ou aussi enrichissement du succès). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **index minimal éventuel sur le secours utile** (prompt template seul vs prompt + index scannable). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : détails d’algo de matching (seuils, multi-match UI) ; index minimal éventuel sur le secours utile ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : détails d’algo de matching (seuils, multi-match UI) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 
