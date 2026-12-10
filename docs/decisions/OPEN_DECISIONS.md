@@ -16,12 +16,13 @@
 
 **Artefact IDE succès public v1 : B — prompt env/setup (une copie) + index scannable (titres/objectifs, non copié).** Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
 
+**Ordre des conseils (si CV) sous l’artefact IDE : A — offre↔CV d’abord, puis conseils CV.** Validé le 2026-12-10. Sans CV : conseils offre seule. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **ordre interne des deux blocs conseils** quand un CV est fourni (offre↔CV puis CV, ou l’inverse). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **contenu exact du prompt env/setup** (briefs d’exercices inclus ou non dans la copie IDE). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) :
-- Contenu exact du prompt env/setup (briefs d’exercices inclus ou non) — ne poser que si la maquette ou le contrat mentor bloque.
 - Mémoire exacte du CV pendant la session (requête seule vs mémoire de session) — **pas de stockage durable** sauf direction contraire ; ne poser que si cela bloque.
 - Placement exact de la vitrine B selon les états.
 

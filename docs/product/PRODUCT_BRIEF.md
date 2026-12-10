@@ -46,6 +46,9 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Artefact IDE succès public v1 (validé)
 **B — prompt env/setup (une copie) + index scannable (titres/objectifs, non copié).** Pas de pack unique opaque ni de copie par exercice.
 
+## Ordre des conseils (si CV) sous l’artefact IDE (validé)
+**A — offre↔CV d’abord, puis conseils CV.** Sans CV : conseils offre seule.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.

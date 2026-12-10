@@ -17,9 +17,12 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 ## Artefact IDE succès public v1 validé
 **B — prompt env/setup (une copie) + index scannable (titres/objectifs, non copié)** (2026-12-10).
 
+## Ordre des conseils (si CV) validé
+**A — offre↔CV d’abord, puis conseils CV** (2026-12-10). Sans CV : conseils offre seule.
+
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **ordre interne des deux blocs conseils (si CV)** — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt env + index scannable en tête, puis conseils conditionnés ; vitrine B discrète ; territoire DA public expressif/éditorial.
+1. Trancher le prochain arbitrage : **contenu exact du prompt env/setup** (briefs d’exercices inclus ou non) — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt env + index scannable en tête, puis (si CV) offre↔CV puis conseils CV ; vitrine B discrète ; territoire DA public expressif/éditorial.
 3. Couvrir les deux ajustements max (niveau, langue, complexité) **sur place**, et le fallback budget (template / indisponibilité).
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).

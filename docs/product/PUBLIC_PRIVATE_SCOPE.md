@@ -41,5 +41,8 @@ Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tab
 ## Artefact IDE succès public v1 (validé 2026-12-10)
 **B — prompt env/setup (une copie) + index scannable (titres/objectifs, non copié).** Une seule action « copier » sur le prompt d’environnement ; l’index rend le multi-exercices lisible sans être un catalogue ni un second artefact copiable.
 
+## Ordre des conseils (si CV) sous l’artefact IDE (validé 2026-12-10)
+**A — offre↔CV d’abord, puis conseils CV.** Sans CV : conseils offre seule.
+
 ## Amendement public v1 — tension documentée
 Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable.
