@@ -8,6 +8,8 @@
 
 **Vitrine simulateur privé sur public v1 : B — présence éditoriale légère.** Validé le 2026-12-10. Courte phrase + CTA secondaire discret ; pas de bloc marketing dédié.
 
+**Placement vitrine B selon les états : B — pied discret dès empty, aussi sur succès.** Validé le 2026-12-10. Absent ou minimal pendant loading. Sur succès, CTA = **promesse** (« bientôt disponible »), pas un privé live. Voir `WORKSHOP_DECISIONS.md`.
+
 **Premier viewport / état vide : marque + outil.** Validé le 2026-12-10 (reco B antérieure confirmée).
 
 **Amendement de périmètre public v1 (direction utilisateur, 2026-12-10) :** CV **optionnel** + offre ; analyse ; résultats = conseils offre↔CV + conseils CV + prompt d’environnement multi-exercices lié à l’offre. **Tension :** amende les ateliers 21/26 (« pas de CV »). Conservé : pas de compte, pas de stockage durable (sauf nouvelle direction), pas de ZIP, pas de simulation. Voir `WORKSHOP_DECISIONS.md` et §3.2 de `00_MASTER_CONTEXT.md`.
@@ -24,10 +26,10 @@
 
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **placement exact de la vitrine B selon les états** (où apparaît la phrase + CTA secondaire). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **mémoire du CV optionnel pendant la session publique** (requête seule vs mémoire de session navigateur vs TTL serveur éphémère) — sans stockage durable. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) :
-- Mémoire exacte du CV pendant la session (requête seule vs mémoire de session) — **pas de stockage durable** sauf direction contraire ; ne poser que si cela bloque.
+- Interaction exacte du CTA « bientôt disponible » (libellé seul vs message vs collecte) — ne poser que si le prototype Figma bloque dessus.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

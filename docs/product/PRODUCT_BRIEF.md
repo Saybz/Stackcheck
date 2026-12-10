@@ -37,6 +37,9 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
+## Placement vitrine B (validé)
+**B — pied discret dès empty, aussi sur succès** ; absent ou minimal pendant loading. Sur succès, CTA = promesse « bientôt disponible » (pas de privé live).
+
 ## Premier viewport public v1 (validé)
 **Marque + outil** immédiatement à l’état vide.
 

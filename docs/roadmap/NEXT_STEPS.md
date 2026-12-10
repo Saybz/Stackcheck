@@ -9,6 +9,7 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 ## Composition / vitrine / viewport public v1 validés
 - **A — une seule page outil à états** : vide → chargement → succès / erreur / budget ; ajustements sur place.
 - **B — vitrine éditoriale légère** : courte phrase + CTA secondaire discret.
+- **Placement vitrine B = B** : pied discret dès empty, aussi sur succès ; absent/minimal pendant loading. Sur succès, CTA = promesse « bientôt disponible ».
 - **Premier viewport = marque + outil** (reco B confirmée).
 
 ## Hiérarchie succès public v1 validée
@@ -26,9 +27,12 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 ## Barre qualité exercices public v1 validée (non optionnelle)
 Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demandés (2026-12-10).
 
+## Placement vitrine B validé
+**B — pied discret dès empty, aussi sur succès** (2026-12-10). Sur succès : CTA promesse « bientôt disponible ».
+
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **placement exact de la vitrine B selon les états** — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt env (setup + briefs complets) + index scannable en tête, puis (si CV) offre↔CV puis conseils CV ; vitrine B discrète ; territoire DA public expressif/éditorial ; exercices utiles / cohérents / pertinents offre + stacks.
+1. Trancher le prochain arbitrage : **mémoire du CV optionnel pendant la session publique** — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt env (setup + briefs complets) + index scannable en tête, puis (si CV) offre↔CV puis conseils CV ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible ») ; territoire DA public expressif/éditorial ; exercices utiles / cohérents / pertinents offre + stacks.
 3. Couvrir les deux ajustements max (niveau, langue, complexité) **sur place**, et le fallback budget (template / indisponibilité).
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).

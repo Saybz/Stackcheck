@@ -32,6 +32,9 @@ Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tab
 ## Vitrine du simulateur privé (validé 2026-12-10)
 **B — présence éditoriale légère** sur la page outil publique : courte phrase + CTA secondaire discret. Pas de bloc marketing dédié ; le public reste utile seul (atelier 37) sans se transformer en landing du privé.
 
+## Placement vitrine B selon les états (validé 2026-12-10)
+**B — pied discret dès l’état vide, aussi sur succès** ; absent ou minimal pendant le chargement. **Sur succès :** le CTA simulateur privé est une **promesse** (« bientôt disponible »), pas un accès live au MVP privé.
+
 ## Premier viewport (validé 2026-12-10)
 **Marque + outil** immédiatement à l’état vide ; CV optionnel + collage d’offre.
 
