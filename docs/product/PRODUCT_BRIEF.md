@@ -25,6 +25,12 @@ Devenir opérationnel. Démontrer ses compétences. Gagner en confiance.
 - Rapport avec preuves, confiance et plan d'action.
 - Profil de compétences évolutif mais secondaire.
 
+## Ordre de livraison (validé)
+1. **v1 — public one-shot** : coller une offre → prompt IDE contextualisé + conseils ciblés ; pas de compte, pas de stockage, pas de ZIP.
+2. **Ensuite — MVP privé** : simulateur technique, import ZIP, rapport, profil.
+
+Séquençage / priorité uniquement : les frontières public vs privé ne changent pas. Le simulateur reste le cœur produit, livré en second.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.
@@ -36,6 +42,8 @@ Devenir opérationnel. Démontrer ses compétences. Gagner en confiance.
 - BYOK dès le premier MVP.
 - Analyse de ZIP dans le parcours public.
 - Voix au lancement.
+- Élargir le public v1 vers simulation, CV, compte ou stockage.
 
 ## Indicateur de réussite produit
-Le candidat comprend mieux ses capacités réelles face à une offre, sait ce qu'il doit améliorer, et peut justifier ses choix techniques avec des preuves concrètes.
+**Public v1 :** face à une offre, le candidat obtient rapidement un prompt IDE actionnable et des conseils ciblés (importance, maîtrise, pertinence), sans friction de compte.
+**MVP privé (plus tard) :** le candidat comprend mieux ses capacités réelles face à une offre, sait ce qu'il doit améliorer, et peut justifier ses choix techniques avec des preuves concrètes.

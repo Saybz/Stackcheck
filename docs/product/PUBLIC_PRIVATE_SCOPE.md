@@ -21,3 +21,6 @@
 | Contribution volontaire | Opt-in séparé | Opt-in séparé si proposé | Oui |
 
 Le parcours public doit rester une expérience utile et autonome, mais très limitée. Il ne faut pas réintroduire implicitement les fonctionnalités privées.
+
+## Ordre de livraison (validé 2026-12-10)
+Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tableau de capacités reste la référence de périmètre ; seul l’ordre de construction change.

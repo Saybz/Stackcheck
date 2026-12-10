@@ -125,7 +125,8 @@ Ce registre reprend les ateliers dans l'ordre. Il est volontairement compact mai
 ## Décisions postérieures aux ateliers 103
 - Outil principal de design : **Figma**.
 - Méthode : prototypes progressifs ; écran représentatif, design system dérivé des cas réels, puis extension.
-- Premier écran : entretien technique en cours.
+- Premier écran (workspace privé, quand on y revient) : entretien technique en cours.
 - Deux variantes Figma ont été générées ; l'utilisateur a choisi l'organisation **C — espace adaptatif**.
 - **Comportement du panneau de support technique = C — présence contextuelle adaptative** (confirmé) : discret lorsqu'il est secondaire, visible lorsqu'il est utile, s'élargit lorsqu'il devient central ; le candidat peut l'ouvrir/réduire. Ne plus présenter A/B/C comme ouvert.
-- **États de référence Figma pour la première itération = B — paire conversation (support discret) + mission (support élargi)** (confirmé). Deux états liés dès la première itération ; ne pas commencer par conversation seule (A) ni par défense de code (C). Ne pas rouvrir l'organisation C ni le support C.
+- **États de référence Figma pour la première itération privée = B — paire conversation (support discret) + mission (support élargi)** (confirmé). Deux états liés dès la première itération ; ne pas commencer par conversation seule (A) ni par défense de code (C). Ne pas rouvrir l'organisation C ni le support C.
+- **Ordre de livraison v1 = parcours public one-shot d’abord, MVP privé ensuite** (confirmé, 2026-12-10). Changement de **séquençage / priorité** uniquement : les frontières produit ne changent pas. Public reste offre → prompt IDE + conseils (pas de compte, pas de stockage, pas de ZIP). Privé (simulateur, ZIP, rapport, profil) vient après. Ne pas rouvrir sans risque concret (dérive de périmètre, contradiction atelier, ou blocage technique majeur). La base visuelle Figma privée (variante 1 / 2 / recomposition) reste ouverte mais **dépriorisée** tant que le design public v1 n’a pas ses propres écrans.

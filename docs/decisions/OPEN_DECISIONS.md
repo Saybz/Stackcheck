@@ -1,24 +1,28 @@
 # Points ouverts — ne pas confondre avec les décisions acquises
 
-## Aucun arbitrage UX immédiat sur layout / support / états de référence
+## Séquençage (validé — ne pas rouvrir)
 
-Décisions validées (ne pas rouvrir) :
-- Organisation écran d'entretien = **C — espace adaptatif**.
-- Panneau de support = **C — présence contextuelle adaptative**.
-- États de référence Figma (première itération) = **B — paire conversation (support discret) + mission (support élargi)**.
+**Livraison : public one-shot en v1, puis MVP privé.** Validé le 2026-12-10. Ce n’est pas un changement de frontières produit. Voir `WORKSHOP_DECISIONS.md`.
 
-Voir `WORKSHOP_DECISIONS.md`.
+## Arbitrage UX immédiat (public v1)
+
+L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) est **reportée** : les écrans publics v1 sont distincts. Traiter d’abord ce qui bloque le design/build du parcours public (offre → prompt IDE + conseils). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+
+Acquis privés à conserver sans les rouvrir (pour plus tard) :
+- Organisation écran = **C — espace adaptatif**
+- Support technique = **C — présence contextuelle adaptative**
+- États de référence = **B — conversation (support discret) + mission (support élargi)**
 
 ## Autres éléments à ne pas surinterpréter
 - Nom produit/dépôt actuel : **Stackcheck**. Disponibilité juridique / marque / domaines : à vérifier si besoin ; les anciens noms (Frontend Readiness Lab, Dryrun, Devly) restent historiques.
-- Palette avec valeurs hexadécimales, polices exactes et tokens finaux : pas encore figés.
-- Les deux captures Figma ont été vues dans la conversation d'origine, mais ne sont pas incluses automatiquement dans ce pack. Les importer dans le fichier Figma ou le dépôt pour une référence visuelle persistante. La base visuelle à partir de laquelle itérer la paire B reste à trancher (variante 1 / variante 2 / recomposition).
+- Palette avec valeurs hexadécimales, polices exactes et tokens finaux : pas encore figés (volontairement après maquettes validées).
+- Les deux captures Figma privées ont été vues dans la conversation d'origine, mais ne sont pas incluses automatiquement dans ce pack. Les réimporter si/quand on reprend le workspace privé. La base visuelle de la paire B reste à trancher plus tard (variante 1 / 2 / recomposition).
 - Viewport exact de référence proposé à 1440 px, à confirmer si utile.
-- Architecture et stack technique finales : à confronter au dépôt réel et aux besoins avant implémentation.
-- Choix final du fournisseur/modèle IA : non verrouillé ; benchmark qualité/coût requis.
-- Modalités techniques exactes de sandbox : à concevoir et valider avant exécution de code importé.
+- Architecture et stack technique finales : à confronter au dépôt réel et aux besoins avant implémentation (priorité : besoins du public v1).
+- Choix final du fournisseur/modèle IA : non verrouillé ; benchmark qualité/coût requis (pertinent dès la génération publique).
+- Modalités techniques exactes de sandbox : à concevoir et valider avant exécution de code importé (**après** le public v1 ; pas de ZIP public).
 - Consentement de contribution et politique de retrait : à spécifier juridiquement et techniquement avant toute collecte.
-- L'expérience mobile de codage n'est pas prioritaire ; elle doit néanmoins rester accessible pour consultation/reprise/conversation.
+- L'expérience mobile de codage n'est pas prioritaire ; elle doit néanmoins rester accessible pour consultation/reprise/conversation (privé). Le public one-shot doit rester utilisable sur mobile.
 
 ## Règle
 Ne pas transformer la liste en questionnaire global. Traiter un seul arbitrage à la fois, au moment où il devient nécessaire.

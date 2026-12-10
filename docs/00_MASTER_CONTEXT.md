@@ -78,6 +78,16 @@ Aucun visiteur public ne peut importer un projet ou exécuter du code.
 Évolution envisagée : comptes utilisateurs distincts, chaque utilisateur possède ses données. Possibilité BYOK (clé API personnelle) ultérieurement, stockée chiffrée côté serveur, jamais exposée au navigateur ni aux logs. L'architecture peut anticiper l'évolution sans construire le SaaS complet dans le MVP.
 MVP : un seul fournisseur IA derrière une abstraction de provider. BYOK plus tard.
 
+### 3.4 Ordre de livraison validé (séquençage, pas périmètre)
+**VALIDÉ (2026-12-10) :** livrer d’abord l’expérience publique one-shot comme **v1**, puis construire le **MVP privé** ensuite.
+
+- Ce choix change la **priorité / le séquençage**, pas les frontières produit.
+- Public v1 = §3.2 (offre → prompt IDE + conseils ; pas de compte, pas de stockage, pas de ZIP).
+- Privé = §3.1, après v1 public.
+- Le simulateur reste le cœur du produit ; il n’est simplement pas le premier livrable.
+- Ne pas rouvrir sans risque concret (dérive de périmètre, contradiction atelier, ou blocage technique majeur).
+- Conséquence design : l’arbitrage « base visuelle Figma » du workspace d’entretien privé est **dépriorisé** tant que les écrans publics v1 ne sont pas cadrés ; les décisions layout C / support C / états B restent acquises pour plus tard.
+
 ## 4. Parcours privé détaillé
 
 1. L'utilisateur crée ou sélectionne un dossier de candidature.
@@ -310,7 +320,8 @@ Validation initiale des écrans par l'utilisateur seul ; cela ne prouve pas l'ut
 ## 16. Écran de référence Figma — état actuel
 Outil principal choisi : **Figma**, pour la maturité de l'écosystème et la qualité du workflow. La priorité est une proposition IA pertinente par rapport au brief, puis une revue humaine détaillée.
 Méthode : prototypes progressifs. Créer une base visuelle, concevoir un écran représentatif, faire évoluer le design system à partir du cas réel, puis étendre. Ne pas construire une bibliothèque abstraite avant d'avoir validé des écrans concrets.
-Premier écran : **interface d'entretien, conversation en cours**.
+**Séquençage design (validé 2026-12-10) :** prototyper d’abord les écrans du **parcours public v1** ; reprendre le workspace d’entretien privé ensuite. Les paragraphes suivants documentent l’état acquis du workspace privé pour y revenir sans revalider.
+Premier écran privé (quand on y revient) : **interface d'entretien, conversation en cours**.
 Deux variantes générées :
 - Variante 1 : composition éditoriale, titre « L'entretien technique », interlocutrice Camille, question très visible, code sombre à droite. Bonne hiérarchie conversationnelle, mais titre trop dominant, zone de réponse trop réduite, audio présent à tort.
 - Variante 2 : bandeau vert profond « Défendre un choix technique », conversation à gauche et support code à droite. Meilleure séparation conversation/support, mais bandeau imposant et conversation un peu secondaire.
