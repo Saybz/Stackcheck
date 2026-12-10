@@ -66,9 +66,11 @@
 
 **Quota d’ajustements épuisé (max deux) : B — contrôles visibles mais désactivés + message local.** Validé le 2026-12-10. Message local (même zone) ; pointe vers **Modifier** pour une nouvelle analyse. Pas de masquage ni de toast au clic sur contrôles encore actifs. Voir `WORKSHOP_DECISIONS.md`.
 
+**Remise du quota d’ajustements après Modifier → nouvelle analyse réussie : C — seulement si offre et/ou CV ont changé.** Validé le 2026-12-10 (correction utilisateur après A). Mêmes entrées → ne pas remettre ; offre et/ou CV modifiés → quota remis à deux. Pas A (remettre toujours) ni B (quota session figé). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **remise du quota d’ajustements après Modifier → nouvelle analyse** (réinitialiser à 2 vs quota session vs autre). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **critère d’égalité offre / CV pour la remise du quota C** (comparaison stricte vs normalisée vs autre). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 

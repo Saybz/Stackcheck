@@ -48,6 +48,9 @@ Si l’affinage échoue, le **succès reste le plan principal** ; un message d�
 ## Quota d’ajustements épuisé = B — contrôles désactivés + message local (validé 2026-12-10)
 Quand les deux ajustements sont utilisés : les contrôles **restent visibles** mais **désactivés** ; un message **local** (même zone) explique la limite et oriente vers **Modifier**. **Pas** de disparition soudaine des contrôles ni d’affordance active trompeuse. Ton calme, lisible (reduced motion) — la limite se lit sans quitter le succès.
 
+## Remise du quota après Modifier = C — seulement si offre / CV changés (validé 2026-12-10)
+Après Modifier → nouvelle analyse réussie : le quota repasse à deux **seulement** si l’offre et/ou le CV ont changé ; **mêmes entrées → compteur inchangé** (contrôles peuvent rester désactivés). Pas de « nouveau cycle » magique sans vrai changement d’entrées. Ton cohérent avec le message quota B — la limite reste lisible sans quitter le succès.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

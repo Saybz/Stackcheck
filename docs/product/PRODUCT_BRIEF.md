@@ -88,6 +88,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Quota d’ajustements épuisé (validé)
 **B — contrôles visibles mais désactivés + message local.** Message local ; pointe vers Modifier pour une nouvelle analyse. Pas de masquage ni de toast au clic.
 
+## Remise du quota après Modifier → nouvelle analyse réussie (validé)
+**C — seulement si offre et/ou CV ont changé.** Remettre à deux uniquement si les entrées ont changé ; mêmes entrées → ne pas remettre. Pas A (toujours remettre) ni B (quota session figé).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
