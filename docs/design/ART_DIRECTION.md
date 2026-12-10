@@ -51,6 +51,9 @@ Quand les deux ajustements sont utilisés : les contrôles **restent visibles** 
 ## Remise du quota après Modifier = C — seulement si offre / CV changés (validé 2026-12-10)
 Après Modifier → nouvelle analyse réussie : le quota repasse à deux **seulement** si l’offre et/ou le CV ont changé ; **mêmes entrées → compteur inchangé** (contrôles peuvent rester désactivés). Pas de « nouveau cycle » magique sans vrai changement d’entrées. Ton cohérent avec le message quota B — la limite reste lisible sans quitter le succès.
 
+## Égalité offre / CV = B — normalisation légère (validé 2026-12-10)
+La règle « changé » est **déterministe et invisible** (trim + collapse whitespace) : pas de badge UI, pas de score de similarité affiché. Si un message explique pourquoi le quota n’est pas remis, rester dans la **zone locale** déjà validée (calme, lisible) — pas de panneau technique ni de jargon « hash / fingerprint ».
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
