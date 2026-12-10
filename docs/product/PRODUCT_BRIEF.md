@@ -43,6 +43,9 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Hiérarchie succès public v1 (validé)
 **A — prompt multi-exercices d’abord, conseils ensuite (conditionnés au CV).** Sans CV : conseils offre seule ; pas de blocs CV vides.
 
+## Artefact IDE succès public v1 (validé)
+**B — prompt env/setup (une copie) + index scannable (titres/objectifs, non copié).** Pas de pack unique opaque ni de copie par exercice.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.

@@ -70,13 +70,15 @@ Aucun compte et **aucune conservation durable des données** par défaut (sauf n
 
 **VALIDÉ (2026-12-10) — hiérarchie succès = A :** **prompt multi-exercices d’abord**, puis conseils. Conseils **conditionnés au CV** : avec CV → offre↔CV + conseils CV ; sans CV → conseils ciblés sur l’offre seule (pas de blocs CV vides ni « à compléter »).
 
-**Tension avec l’historique d’atelier :** les ateliers 21/26 et le libellé « pas de CV / pas de catalogue d’exercices » sur le public sont **explicitement amendés** pour ce public v1. Ne pas réappliquer l’ancienne règle « aucun CV » par inertie. Ce qui reste inchangé : pas de compte, pas de stockage durable (sauf nouvelle direction), pas de ZIP, pas de simulation d’entretien, pas d’exécution de code côté public.
+**VALIDÉ (2026-12-10) — artefact IDE succès = B :** **un prompt d’environnement / setup** (une seule copie en un clic) **+ index d’exercices scannable** (titres + objectifs) — l’index n’est **pas** copié. Pas de pack unique opaque ni de bouton copier par exercice.
+
+**Tension avec l’historique d’atelier :** les ateliers 21/26 et le libellé « pas de CV / pas de catalogue d’exercices » sur le public sont **explicitement amendés** pour ce public v1. Ne pas réappliquer l’ancienne règle « aucun CV » par inertie. Ce qui reste inchangé : pas de compte, pas de stockage durable (sauf nouvelle direction), pas de ZIP, pas de simulation d’entretien, pas d’exécution de code côté public. L’index scannable n’est **pas** un catalogue navigable ni une banque d’exercices.
 
 **VALIDÉ (2026-12-10) — composition v1 = A :** une seule page outil à états (vide → chargement → succès / erreur / budget) ; saisie et résultats cohabitent sur la même composition ; les ajustements (niveau, langue, complexité) se font sur place. Pas de parcours multi-écrans ni de landing éditoriale obligatoire en v1.
 **VALIDÉ (2026-12-10) — vitrine v1 = B :** présence éditoriale légère du simulateur privé (courte phrase + CTA secondaire discret) ; pas de bloc marketing dédié.
 **VALIDÉ (2026-12-10) — premier viewport = marque + outil.**
 
-Historique (ateliers 26–30, encore utile pour les garde-fous non amendés) : le prompt prépare un environnement (contexte, objectifs, contraintes, bonnes pratiques, critères) sans réaliser la fonctionnalité ; l’assistant IDE est invité à agir comme mentor progressif (comportement non garanti techniquement) ; détection langue / niveau sans invention ; génération initiale + max deux ajustements simples ; rate limits, anti-bot, quotas, budget journalier ; fallback template ou indisponibilité si budget épuisé. La **structure fine** du prompt multi-exercices (pack unique vs index vs prompts par exercice) reste à cadrer — voir `OPEN_DECISIONS.md`.
+Historique (ateliers 26–30, encore utile pour les garde-fous non amendés) : le prompt prépare un environnement (contexte, objectifs, contraintes, bonnes pratiques, critères) sans réaliser la fonctionnalité ; l’assistant IDE est invité à agir comme mentor progressif (comportement non garanti techniquement) ; détection langue / niveau sans invention ; génération initiale + max deux ajustements simples ; rate limits, anti-bot, quotas, budget journalier ; fallback template ou indisponibilité si budget épuisé. L’**ordre interne** des deux blocs conseils (si CV) reste à cadrer — voir `OPEN_DECISIONS.md`.
 Aucun visiteur public ne peut importer un projet ZIP ou exécuter du code.
 
 ### 3.3 Utilisateurs communautaires / SaaS futur
