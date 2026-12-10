@@ -42,11 +42,15 @@
 
 **Barre ton erreur / budget public v1 (non optionnelle) :** rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation, pas le froid corporate. Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
 
+**Contenu budget épuisé (template disponible) public v1 : A — plan immersif « secours utile ».** Validé le 2026-12-10. Marque + message rassurant + prompt template copiable. Voir `WORKSHOP_DECISIONS.md`.
+
+**Barre préparation templates budget (non optionnelle) :** templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer**. Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **contenu concret de l’état budget épuisé quand un template est disponible** (secours utile immersif vs message seul vs succès dégradé). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **contenu concret de l’état budget épuisé quand aucun template n’est disponible** (indisponibilité atelier 36). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : index minimal éventuel sur le secours utile ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

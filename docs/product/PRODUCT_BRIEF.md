@@ -49,6 +49,12 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Barre ton erreur / budget public v1 (validé, non optionnelle)
 Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation, pas le froid corporate.
 
+## Budget épuisé + template disponible (validé)
+**A — plan immersif « secours utile » :** marque + message rassurant + **prompt template copiable**. Pas un message seul, pas un succès dégradé.
+
+## Barre préparation templates budget (validé, non optionnelle)
+Préparer des templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer** l’utilisateur.
+
 ## Barre différenciation expérience public v1 (validé, non optionnelle)
 Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique.
 

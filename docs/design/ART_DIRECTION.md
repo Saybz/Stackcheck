@@ -21,6 +21,9 @@ Le parcours public v1 doit se démarquer par la **qualité d’animation** et la
 ## Barre ton erreur / budget public v1 (validé 2026-12-10, non optionnelle)
 Sur les états erreur d’analyse et budget épuisé (composition **A — plein plan immersif**) : **rassurer** ; **inviter à réessayer plus tard** ; voix **humaine** avec humour **léger et subtil** — maximiser l’humanisation, éviter le froid corporate. Ne justifie ni ironie mordante, ni humour qui minimise le problème, ni ton support automatisé.
 
+## Secours utile budget + template (validé 2026-12-10)
+Quand un template est disponible : même plan immersif **A « secours utile »** — marque + message rassurant + prompt template copiable. Le ton reste rassurant ; les templates doivent couvrir un **large éventail de notions front-end**. Ne pas faire passer le secours pour un succès personnalisé.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

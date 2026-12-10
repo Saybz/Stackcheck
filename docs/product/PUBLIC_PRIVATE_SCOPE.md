@@ -44,6 +44,12 @@ Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tab
 ## Barre ton erreur / budget (validé 2026-12-10, non optionnelle)
 Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation, pas le froid corporate.
 
+## Budget épuisé + template disponible (validé 2026-12-10)
+**A — plan immersif « secours utile ».** Marque + message rassurant + **prompt template copiable**. Pas B (message seul) ni C (succès dégradé). Si aucun template : indisponibilité (atelier 36) — contenu exact encore à cadrer.
+
+## Barre préparation templates budget (validé 2026-12-10, non optionnelle)
+Templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer** sur cet état.
+
 ## Barre différenciation expérience public v1 (validé 2026-12-10, non optionnelle)
 Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique (reduced motion respecté).
 
@@ -81,4 +87,4 @@ Les exercices doivent être **utiles, cohérents et pertinents** à l’offre d�
 **B — feedback local au clic** (toast / inline) confirmant que le simulateur arrive bientôt. **Pas** de collecte email / waitlist, **pas** de navigation hors page, **pas** d’accès live au MVP privé.
 
 ## Amendement public v1 — tension documentée
-Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable. Le feedback local B du CTA ne crée ni waitlist ni navigation. Les contrôles d’ajustement A (succès seulement) ne densifient pas le premier viewport. La cohabitation C immersive (saisie cède la place) ne réintroduit ni multi-écrans ni layout dual dense. Le chemin Modifier A (réafficher saisie à la place des résultats) prolonge C sans panneau ni édition inline. Le loading A (remplacement immersif) prolonge la même logique empty → loading → succès. Les états erreur / budget A (plein plan immersif) prolongent le même modèle sans bandeau ni overlay. La barre ton erreur/budget humanise sans transformer le public en support corporate. La barre animation + DA n’autorise pas pour autant le spectaculaire IA (anti-références DA ; reduced motion).
+Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable. Le feedback local B du CTA ne crée ni waitlist ni navigation. Les contrôles d’ajustement A (succès seulement) ne densifient pas le premier viewport. La cohabitation C immersive (saisie cède la place) ne réintroduit ni multi-écrans ni layout dual dense. Le chemin Modifier A (réafficher saisie à la place des résultats) prolonge C sans panneau ni édition inline. Le loading A (remplacement immersif) prolonge la même logique empty → loading → succès. Les états erreur / budget A (plein plan immersif) prolongent le même modèle sans bandeau ni overlay. La barre ton erreur/budget humanise sans transformer le public en support corporate. Le secours utile A (budget + template) livre un prompt template sans prétendre à un succès personnalisé. La barre templates (large éventail FE) ne transforme pas le public en catalogue. La barre animation + DA n’autorise pas pour autant le spectaculaire IA (anti-références DA ; reduced motion).
