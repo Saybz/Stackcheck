@@ -44,5 +44,11 @@ Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tab
 ## Ordre des conseils (si CV) sous l’artefact IDE (validé 2026-12-10)
 **A — offre↔CV d’abord, puis conseils CV.** Sans CV : conseils offre seule.
 
+## Contenu du prompt env/setup copié (validé 2026-12-10)
+**C — setup + briefs complets** (consignes, contraintes, critères) pour chaque exercice. L’index scannable (titres + objectifs) n’est pas copié.
+
+## Barre qualité exercices public v1 (validé 2026-12-10, non optionnelle)
+Les exercices doivent être **utiles, cohérents et pertinents** à l’offre d’emploi et aux stacks demandés.
+
 ## Amendement public v1 — tension documentée
-Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable.
+Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices.

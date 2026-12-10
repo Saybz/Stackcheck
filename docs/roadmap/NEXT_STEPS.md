@@ -20,9 +20,15 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 ## Ordre des conseils (si CV) validé
 **A — offre↔CV d’abord, puis conseils CV** (2026-12-10). Sans CV : conseils offre seule.
 
+## Contenu du prompt env/setup copié validé
+**C — setup + briefs complets** (consignes, contraintes, critères) (2026-12-10). Index scannable hors copie.
+
+## Barre qualité exercices public v1 validée (non optionnelle)
+Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demandés (2026-12-10).
+
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **contenu exact du prompt env/setup** (briefs d’exercices inclus ou non) — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt env + index scannable en tête, puis (si CV) offre↔CV puis conseils CV ; vitrine B discrète ; territoire DA public expressif/éditorial.
+1. Trancher le prochain arbitrage : **placement exact de la vitrine B selon les états** — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt env (setup + briefs complets) + index scannable en tête, puis (si CV) offre↔CV puis conseils CV ; vitrine B discrète ; territoire DA public expressif/éditorial ; exercices utiles / cohérents / pertinents offre + stacks.
 3. Couvrir les deux ajustements max (niveau, langue, complexité) **sur place**, et le fallback budget (template / indisponibilité).
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).

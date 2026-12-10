@@ -49,6 +49,12 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Ordre des conseils (si CV) sous l’artefact IDE (validé)
 **A — offre↔CV d’abord, puis conseils CV.** Sans CV : conseils offre seule.
 
+## Contenu du prompt env/setup copié (validé)
+**C — setup + briefs complets** (consignes, contraintes, critères). Index scannable hors copie.
+
+## Barre qualité exercices public v1 (validé, non optionnelle)
+Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demandés.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.

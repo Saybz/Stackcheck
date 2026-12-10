@@ -18,13 +18,16 @@
 
 **Ordre des conseils (si CV) sous l’artefact IDE : A — offre↔CV d’abord, puis conseils CV.** Validé le 2026-12-10. Sans CV : conseils offre seule. Voir `WORKSHOP_DECISIONS.md`.
 
+**Contenu du prompt env/setup copié : C — setup + briefs complets** (consignes, contraintes, critères). Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
+
+**Barre qualité exercices public v1 (non optionnelle) :** exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demandés. Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **contenu exact du prompt env/setup** (briefs d’exercices inclus ou non dans la copie IDE). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **placement exact de la vitrine B selon les états** (où apparaît la phrase + CTA secondaire). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) :
 - Mémoire exacte du CV pendant la session (requête seule vs mémoire de session) — **pas de stockage durable** sauf direction contraire ; ne poser que si cela bloque.
-- Placement exact de la vitrine B selon les états.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 
