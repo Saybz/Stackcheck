@@ -58,11 +58,13 @@
 
 **Aucun match sous le seuil de pertinence : A — pause rassurante (comme « aucun template »).** Validé le 2026-12-10. Lib présente mais aucun template au-dessus du seuil → même plan pause (sans artefact) ; pas de template générique forcé ni de secours « match faible ». Voir `WORKSHOP_DECISIONS.md`.
 
+**Nombre d’exercices du pack succès génératif public v1 : B — 3 à 5 selon l’offre / les stacks.** Validé le 2026-12-10. Index + prompt C suivent ce nombre. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **nombre cible d’exercices dans le prompt multi-exercices du succès public v1** (3 fixes vs 3–5 adaptatif vs 2 légers). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **état UI pendant un ajustement (niveau / langue / complexité) sur le succès** (loading immersif plein plan vs indicateur local vs overlay). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations (seuil UX clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

@@ -36,6 +36,9 @@ Si plusieurs templates matchent : **un seul** prompt copiable (choix silencieux 
 ## Seuil aucun match = A — pause rassurante (validé 2026-12-10)
 Si aucun template n’atteint le seuil de pertinence : **même plan** que « aucun template » — marque + message rassurant + CTA réessayer / saisie, **sans** artefact. Pas de prompt générique ni de nuance « match faible » qui densifie le message.
 
+## Pack succès = B — 3 à 5 exercices (validé 2026-12-10)
+L’index scannable du succès doit **respirer** avec une longueur variable (3 à 5 lignes titres/objectifs) selon l’offre / les stacks — composition adaptative, pas une grille figée à 3 cases ni un mur à 2. Le prompt copié reste un seul bloc ; l’index n’est pas un catalogue.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

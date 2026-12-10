@@ -26,7 +26,7 @@ Devenir opérationnel. Démontrer ses compétences. Gagner en confiance.
 - Profil de compétences évolutif mais secondaire.
 
 ## Ordre de livraison (validé)
-1. **v1 — public one-shot** (périmètre amendé 2026-12-10) : marque + outil ; CV **optionnel** + offre → analyse → conseils offre↔CV, conseils CV, prompt d’environnement multi-exercices ; pas de compte, pas de stockage durable, pas de ZIP.
+1. **v1 — public one-shot** (périmètre amendé 2026-12-10) : marque + outil ; CV **optionnel** + offre → analyse → conseils offre↔CV, conseils CV, prompt d’environnement multi-exercices (**B — 3 à 5** selon offre / stacks) ; pas de compte, pas de stockage durable, pas de ZIP.
 2. **Ensuite — MVP privé** : simulateur technique, import ZIP, rapport, profil.
 
 Séquençage / priorité : le simulateur reste le cœur produit, livré en second. L’amendement public v1 élargit le one-shot (CV optionnel + sorties enrichies) **sans** le confondre avec le privé.
@@ -102,6 +102,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 
 ## Barre qualité exercices public v1 (validé, non optionnelle)
 Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demandés.
+
+## Nombre d’exercices du pack succès génératif (validé)
+**B — 3 à 5 selon l’offre / les stacks.** Index + prompt C suivent ce nombre. Pas A (3 fixes) ni C (2 légers).
 
 ## Mémoire du CV optionnel (validé)
 **B — mémoire de session navigateur** : disponible pour les ajustements jusqu’à fermeture d’onglet / rechargement ; **pas de stockage durable**.
