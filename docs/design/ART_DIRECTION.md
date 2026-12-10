@@ -45,6 +45,9 @@ Pendant un recalcul d’ajustement, le **succès reste le plan principal** ; un 
 ## Échec d’ajustement = B — erreur locale (validé 2026-12-10)
 Si l’affinage échoue, le **succès reste le plan principal** ; un message d’erreur **local** près des contrôles (même zone que l’indicateur) explique l’échec et propose de réessayer. **Pas** de bascule vers l’erreur plein plan A (réservée à la première analyse / budget) ni de toast trop furtif. Ton aligné barre erreur/budget (rassurer, voix humaine légère) sans quitter le contexte des résultats.
 
+## Quota d’ajustements épuisé = B — contrôles désactivés + message local (validé 2026-12-10)
+Quand les deux ajustements sont utilisés : les contrôles **restent visibles** mais **désactivés** ; un message **local** (même zone) explique la limite et oriente vers **Modifier**. **Pas** de disparition soudaine des contrôles ni d’affordance active trompeuse. Ton calme, lisible (reduced motion) — la limite se lit sans quitter le succès.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

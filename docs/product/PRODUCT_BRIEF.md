@@ -85,6 +85,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Échec d’un ajustement sur le succès (validé)
 **B — succès reste visible + erreur locale près des contrôles.** Pack précédent conservé ; message local + réessai. Pas d’erreur plein plan ni de toast seul.
 
+## Quota d’ajustements épuisé (validé)
+**B — contrôles visibles mais désactivés + message local.** Message local ; pointe vers Modifier pour une nouvelle analyse. Pas de masquage ni de toast au clic.
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
