@@ -62,9 +62,11 @@
 
 **État UI pendant un ajustement sur le succès : B — succès reste visible + indicateur local.** Validé le 2026-12-10. Pas de loading immersif plein plan ni d’overlay. Voir `WORKSHOP_DECISIONS.md`.
 
+**Échec d’un ajustement sur le succès : B — succès reste visible + erreur locale près des contrôles.** Validé le 2026-12-10. Pack précédent conservé ; message local + réessai d’ajustement. Pas d’erreur plein plan ni de toast seul. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **échec d’un ajustement sur le succès** (erreur immersif plein plan vs erreur locale près des contrôles vs toast / succès inchangé). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **quota d’ajustements épuisé (max deux, atelier 34)** (masquer les contrôles vs désactiver + message local vs toast au clic). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 

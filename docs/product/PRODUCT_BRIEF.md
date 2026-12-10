@@ -82,6 +82,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## État UI pendant un ajustement sur le succès (validé)
 **B — succès reste visible + indicateur local** près des contrôles. Pas de loading immersif plein plan ni d’overlay.
 
+## Échec d’un ajustement sur le succès (validé)
+**B — succès reste visible + erreur locale près des contrôles.** Pack précédent conservé ; message local + réessai. Pas d’erreur plein plan ni de toast seul.
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

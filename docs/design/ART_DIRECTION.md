@@ -42,6 +42,9 @@ L’index scannable du succès doit **respirer** avec une longueur variable (3 �
 ## Ajustement en cours = B — indicateur local (validé 2026-12-10)
 Pendant un recalcul d’ajustement, le **succès reste le plan principal** ; un indicateur **local** près des contrôles (pas un plein plan, pas un overlay) signale l’affinage. La transition doit rester discrète et lisible (reduced motion) — sentir un raffinement, pas un redémarrage.
 
+## Échec d’ajustement = B — erreur locale (validé 2026-12-10)
+Si l’affinage échoue, le **succès reste le plan principal** ; un message d’erreur **local** près des contrôles (même zone que l’indicateur) explique l’échec et propose de réessayer. **Pas** de bascule vers l’erreur plein plan A (réservée à la première analyse / budget) ni de toast trop furtif. Ton aligné barre erreur/budget (rassurer, voix humaine légère) sans quitter le contexte des résultats.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
