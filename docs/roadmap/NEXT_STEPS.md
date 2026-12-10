@@ -9,6 +9,7 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 ## Composition / vitrine / viewport public v1 validés
 - **A — une seule page outil à états** : vide → chargement → succès / erreur / budget (pas de layout dual permanent).
 - **Cohabitation saisie / succès = C immersif** : saisie cède la place aux résultats + chemin Modifier ; pas A (résumé replié) ni B (champs toujours visibles).
+- **Chemin « Modifier » = A** : réafficher la saisie à la place des résultats (même page) ; après nouvelle analyse, les résultats reprennent la place.
 - **Contrôles d’ajustement = A** : uniquement sur succès, près des résultats (niveau / langue / complexité ; max deux) ; pas de pré-réglages sur empty.
 - **B — vitrine éditoriale légère** : courte phrase + CTA secondaire discret.
 - **Placement vitrine B = B** : pied discret dès empty, aussi sur succès ; absent/minimal pendant loading. Sur succès, CTA = promesse « bientôt disponible ».
@@ -44,9 +45,12 @@ Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demand
 ## Cohabitation saisie / succès public v1 validée
 **C — saisie cède la place aux résultats + chemin Modifier (immersif)** (2026-12-10). Évolution visuelle saisie → résultats ; modifier après succès possible ; **pas A** ni **B**.
 
+## Chemin « Modifier » après succès validé
+**A — réafficher la saisie à la place des résultats (même page)** (2026-12-10). Après nouvelle analyse, les résultats reprennent la place. Pas de panneau/tiroir ni d’édition inline.
+
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **mécanique du chemin « Modifier » après succès** — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; **succès immersif** = saisie cède la place aux résultats (prompt env setup + briefs complets + index scannable en tête, puis si CV offre↔CV puis conseils CV) + chemin Modifier ; contrôles d’ajustement **uniquement sur succès près des résultats** ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible » avec feedback local toast/inline) ; territoire DA public expressif/éditorial ; exercices utiles / cohérents / pertinents offre + stacks.
+1. Trancher le prochain arbitrage : **composition de l’état loading pendant l’analyse** — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; **succès immersif** = saisie cède la place aux résultats (prompt env setup + briefs complets + index scannable en tête, puis si CV offre↔CV puis conseils CV) ; **Modifier = A** (saisie à la place des résultats ; nouvelle analyse → résultats) ; contrôles d’ajustement **uniquement sur succès près des résultats** ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible » avec feedback local toast/inline) ; territoire DA public expressif/éditorial ; exercices utiles / cohérents / pertinents offre + stacks.
 3. Couvrir les deux ajustements max (niveau, langue, complexité) sur succès près des résultats (réutiliser le CV en session memory), et le fallback budget (template / indisponibilité).
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).

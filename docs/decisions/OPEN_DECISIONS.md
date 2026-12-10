@@ -32,9 +32,11 @@
 
 **Cohabitation saisie / succès public v1 : C — saisie cède la place aux résultats + chemin Modifier (immersif).** Validé le 2026-12-10 (direction utilisateur). Évolution visuelle saisie → résultats ; modifier après succès possible ; **pas A** (résumé replié toujours visible) **ni B** (champs toujours visibles). Voir `WORKSHOP_DECISIONS.md`.
 
+**Chemin « Modifier » après succès : A — réafficher la saisie à la place des résultats (même page).** Validé le 2026-12-10. Après nouvelle analyse, les résultats reprennent la place. Pas de panneau/tiroir ni d’édition inline dans le succès. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **mécanique exacte du chemin « Modifier » après succès** (comment la saisie revient sans retomber en layout dual dense). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **composition de l’état loading pendant l’analyse** (premier plan immersif vs saisie figée / overlay). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 

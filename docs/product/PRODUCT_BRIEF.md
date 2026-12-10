@@ -37,6 +37,9 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Cohabitation saisie / succès public v1 (validé)
 **C — saisie cède la place aux résultats + chemin Modifier (immersif).** Après analyse : évolution visuelle saisie → résultats ; modifier après succès possible. **Pas A** (résumé replié toujours visible) **ni B** (champs complets toujours visibles).
 
+## Chemin « Modifier » après succès (validé)
+**A — réafficher la saisie à la place des résultats (même page).** Après nouvelle analyse, les résultats reprennent la place. Pas de panneau/tiroir ni d’édition inline dans le succès.
+
 ## Contrôles d’ajustement public v1 (validé)
 **A — uniquement sur succès, visibles près des résultats** (niveau / langue / complexité ; max deux après génération). Pas de pré-réglages sur empty.
 
