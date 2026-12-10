@@ -24,6 +24,9 @@ Sur les états erreur d’analyse et budget épuisé (composition **A — plein 
 ## Secours utile budget + template (validé 2026-12-10)
 Quand un template est disponible : même plan immersif **A « secours utile »** — marque + message rassurant + prompt template copiable. Le ton reste rassurant ; les templates doivent couvrir un **large éventail de notions front-end**. Ne pas faire passer le secours pour un succès personnalisé.
 
+## Pause rassurante budget sans template (validé 2026-12-10)
+Quand aucun template n’est disponible : plan immersif **A « pause rassurante »** — marque + message rassurant + CTA « réessayer plus tard » / revenir à la saisie — **sans** artefact copiable. Même barre ton (rassurer, voix humaine légère) ; pas de second canal « utile immédiatement ».
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

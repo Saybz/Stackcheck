@@ -44,7 +44,7 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 **A — remplacement immersif :** saisie cède la place à un loading dédié (marque + progression / statut), puis au succès. Pas de saisie figée ni d’overlay.
 
 ## États erreur / budget public v1 (validé)
-**A — remplacement immersif dédié (plein plan) :** comme loading / succès (marque + message + action) ; erreur → réessayer / revenir à la saisie ; budget → template ou indisponibilité (atelier 36). Pas de retour saisie + bandeau ni d’overlay.
+**A — remplacement immersif dédié (plein plan) :** comme loading / succès (marque + message + action) ; erreur → réessayer / revenir à la saisie ; budget → « secours utile » (template) ou « pause rassurante » (sans template). Pas de retour saisie + bandeau ni d’overlay.
 
 ## Barre ton erreur / budget public v1 (validé, non optionnelle)
 Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation, pas le froid corporate.
@@ -52,8 +52,14 @@ Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et 
 ## Budget épuisé + template disponible (validé)
 **A — plan immersif « secours utile » :** marque + message rassurant + **prompt template copiable**. Pas un message seul, pas un succès dégradé.
 
+## Budget épuisé sans template (validé)
+**A — plan immersif « pause rassurante » :** marque + message rassurant + CTA « réessayer plus tard » / revenir à la saisie — **sans** artefact copiable.
+
 ## Barre préparation templates budget (validé, non optionnelle)
 Préparer des templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer** l’utilisateur.
+
+## Intention validée — matching non-IA (fallback public v1)
+Quand une offre est collée : **préférer un matching déterministe** (mots-clés / règles vs bibliothèque templates FE) **sans LLM** pour ce matching ; limites vs matching génératif ; ton humain. Portée exacte (budget seul vs aussi succès) encore ouverte.
 
 ## Barre différenciation expérience public v1 (validé, non optionnelle)
 Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique.

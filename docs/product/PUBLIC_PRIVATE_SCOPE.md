@@ -39,16 +39,22 @@ Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tab
 **A — remplacement immersif.** La saisie cède la place à un loading dédié (**marque + progression / statut**), puis au succès. Pas de saisie figée ni d’overlay.
 
 ## États erreur d’analyse et budget épuisé (validé 2026-12-10)
-**A — remplacement immersif dédié (plein plan).** Comme loading / succès : marque + message + action. Erreur → réessayer / revenir à la saisie ; budget → template ou indisponibilité (atelier 36). Pas de retour immédiat à la saisie + bandeau, ni d’overlay / modal.
+**A — remplacement immersif dédié (plein plan).** Comme loading / succès : marque + message + action. Erreur → réessayer / revenir à la saisie ; budget → « secours utile » (template) ou « pause rassurante » (sans template) selon atelier 36. Pas de retour immédiat à la saisie + bandeau, ni d’overlay / modal.
 
 ## Barre ton erreur / budget (validé 2026-12-10, non optionnelle)
 Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation, pas le froid corporate.
 
 ## Budget épuisé + template disponible (validé 2026-12-10)
-**A — plan immersif « secours utile ».** Marque + message rassurant + **prompt template copiable**. Pas B (message seul) ni C (succès dégradé). Si aucun template : indisponibilité (atelier 36) — contenu exact encore à cadrer.
+**A — plan immersif « secours utile ».** Marque + message rassurant + **prompt template copiable**. Pas B (message seul) ni C (succès dégradé).
+
+## Budget épuisé sans template (validé 2026-12-10)
+**A — plan immersif « pause rassurante ».** Marque + message rassurant + CTA « réessayer plus tard » / revenir à la saisie — **sans** artefact copiable. Pas B (ressource légère hors prompt) ni C (retour forcé saisie + bandeau).
 
 ## Barre préparation templates budget (validé 2026-12-10, non optionnelle)
 Templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer** sur cet état.
+
+## Intention validée — matching non-IA (fallback public v1) (2026-12-10)
+Quand une offre est collée : **préférer un matching déterministe** (mots-clés / règles contre une bibliothèque de templates FE) **sans LLM** pour ce matching. Limites vs matching génératif à assumer ; barre ton humaine conservée. **Portée exacte ouverte** (secours budget seul vs aussi enrichir le succès).
 
 ## Barre différenciation expérience public v1 (validé 2026-12-10, non optionnelle)
 Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique (reduced motion respecté).
@@ -87,4 +93,4 @@ Les exercices doivent être **utiles, cohérents et pertinents** à l’offre d�
 **B — feedback local au clic** (toast / inline) confirmant que le simulateur arrive bientôt. **Pas** de collecte email / waitlist, **pas** de navigation hors page, **pas** d’accès live au MVP privé.
 
 ## Amendement public v1 — tension documentée
-Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable. Le feedback local B du CTA ne crée ni waitlist ni navigation. Les contrôles d’ajustement A (succès seulement) ne densifient pas le premier viewport. La cohabitation C immersive (saisie cède la place) ne réintroduit ni multi-écrans ni layout dual dense. Le chemin Modifier A (réafficher saisie à la place des résultats) prolonge C sans panneau ni édition inline. Le loading A (remplacement immersif) prolonge la même logique empty → loading → succès. Les états erreur / budget A (plein plan immersif) prolongent le même modèle sans bandeau ni overlay. La barre ton erreur/budget humanise sans transformer le public en support corporate. Le secours utile A (budget + template) livre un prompt template sans prétendre à un succès personnalisé. La barre templates (large éventail FE) ne transforme pas le public en catalogue. La barre animation + DA n’autorise pas pour autant le spectaculaire IA (anti-références DA ; reduced motion).
+Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable. Le feedback local B du CTA ne crée ni waitlist ni navigation. Les contrôles d’ajustement A (succès seulement) ne densifient pas le premier viewport. La cohabitation C immersive (saisie cède la place) ne réintroduit ni multi-écrans ni layout dual dense. Le chemin Modifier A (réafficher saisie à la place des résultats) prolonge C sans panneau ni édition inline. Le loading A (remplacement immersif) prolonge la même logique empty → loading → succès. Les états erreur / budget A (plein plan immersif) prolongent le même modèle sans bandeau ni overlay. La barre ton erreur/budget humanise sans transformer le public en support corporate. Le secours utile A (budget + template) livre un prompt template sans prétendre à un succès personnalisé. La pause rassurante A (budget sans template) rassure sans artefact copiable. La barre templates (large éventail FE) ne transforme pas le public en catalogue. L’intention de matching non-IA (déterministe vs lib FE) n’ouvre pas encore la portée succès. La barre animation + DA n’autorise pas pour autant le spectaculaire IA (anti-références DA ; reduced motion).

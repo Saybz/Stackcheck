@@ -38,7 +38,7 @@
 
 **Barre différenciation expérience public v1 (non optionnelle) :** se démarquer par la **qualité d’animation** et la **direction artistique** (expérience immersive, pas une UI d’outil générique). Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md` et `docs/design/ART_DIRECTION.md`.
 
-**États erreur d’analyse et budget épuisé public v1 : A — remplacement immersif dédié (plein plan).** Validé le 2026-12-10. Comme loading / succès (marque + message + action) ; pas de retour saisie + bandeau ni d’overlay. Budget : template ou indisponibilité (atelier 36). Voir `WORKSHOP_DECISIONS.md`.
+**États erreur d’analyse et budget épuisé public v1 : A — remplacement immersif dédié (plein plan).** Validé le 2026-12-10. Comme loading / succès (marque + message + action) ; pas de retour saisie + bandeau ni d’overlay. Budget : template (« secours utile ») ou pause rassurante (atelier 36). Voir `WORKSHOP_DECISIONS.md`.
 
 **Barre ton erreur / budget public v1 (non optionnelle) :** rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation, pas le froid corporate. Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
 
@@ -46,11 +46,15 @@
 
 **Barre préparation templates budget (non optionnelle) :** templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer**. Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
 
+**Contenu budget épuisé (aucun template) public v1 : A — plan immersif « pause rassurante ».** Validé le 2026-12-10. Marque + message rassurant + CTA réessayer plus tard / revenir à la saisie ; **pas** d’artefact copiable. Voir `WORKSHOP_DECISIONS.md`.
+
+**Intention validée — matching non-IA (fallback public v1) :** quand une offre est collée, **préférer un matching déterministe** (mots-clés / règles vs bibliothèque de templates FE) **sans LLM** pour ce matching ; limites vs matching génératif ; barre ton humaine conservée. **Portée exacte ouverte** (fallback budget seul vs aussi enrichir le succès). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **contenu concret de l’état budget épuisé quand aucun template n’est disponible** (indisponibilité atelier 36). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **portée du matching déterministe offre → templates** (uniquement secours budget, ou aussi enrichissement du succès). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : index minimal éventuel sur le secours utile ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : détails d’algo de matching (seuils, multi-match UI) ; index minimal éventuel sur le secours utile ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

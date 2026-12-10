@@ -13,7 +13,7 @@
 Cible de travail : 0,10 USD par simulation complète, non garantie.
 Alerte indicative à 0,07 USD.
 À 0,10 USD : demander explicitement l'accord avant dépassement en privé.
-Public : arrêt strict au plafond. Si budget épuisé et template disponible : **A — « secours utile »** (message rassurant + prompt template copiable). Templates à préparer sur un **large éventail de notions front-end**. Sinon indisponibilité (atelier 36).
+Public : arrêt strict au plafond. Si budget épuisé et template disponible : **A — « secours utile »** (message rassurant + prompt template copiable). Templates à préparer sur un **large éventail de notions front-end**. Sinon **A — « pause rassurante »** (message rassurant + CTA réessayer / saisie, sans artefact). **Intention validée :** pour le fallback, quand une offre est collée, **préférer un matching déterministe** (mots-clés / règles vs bibliothèque FE) **sans LLM** pour proposer des templates proches — limites vs matching génératif ; ton humain ; portée exacte (budget seul vs aussi succès) encore ouverte.
 Répartition indicative :
 - offre/CV 0,01 $
 - préparation 0,01 $

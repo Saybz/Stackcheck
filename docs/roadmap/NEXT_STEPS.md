@@ -11,8 +11,10 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 - **Cohabitation saisie / succès = C immersif** : saisie cède la place aux résultats + chemin Modifier ; pas A (résumé replié) ni B (champs toujours visibles).
 - **Chemin « Modifier » = A** : réafficher la saisie à la place des résultats (même page) ; après nouvelle analyse, les résultats reprennent la place.
 - **Loading = A** : remplacement immersif (marque + progression / statut), puis succès.
-- **Erreur / budget = A** : remplacement immersif dédié (plein plan, comme loading / succès) ; budget = template ou indisponibilité (atelier 36).
+- **Erreur / budget = A** : remplacement immersif dédié (plein plan, comme loading / succès) ; budget = « secours utile » (template) ou « pause rassurante » (sans template).
 - **Budget + template = A « secours utile »** : marque + message rassurant + prompt template copiable.
+- **Budget sans template = A « pause rassurante »** : marque + message rassurant + CTA réessayer / saisie — sans artefact copiable.
+- **Intention matching non-IA (fallback)** : matching déterministe (mots-clés / règles vs lib FE) sans LLM ; portée exacte encore ouverte.
 - **Barre templates budget (non optionnelle)** : large éventail de notions front-end ; continuer à rassurer.
 - **Barre ton erreur / budget (non optionnelle)** : rassurer ; réessayer plus tard ; voix humaine, humour léger — pas corporate froid.
 - **Barre différenciation expérience (non optionnelle)** : qualité d’animation + direction artistique ; expérience immersive, pas UI outil générique.
@@ -58,7 +60,7 @@ Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demand
 **A — remplacement immersif** (2026-12-10). Saisie cède la place à un loading dédié (marque + progression / statut), puis au succès. Pas de saisie figée ni d’overlay.
 
 ## États erreur / budget public v1 validés
-**A — remplacement immersif dédié (plein plan)** (2026-12-10). Comme loading / succès ; erreur → réessayer / revenir à la saisie ; budget → template ou indisponibilité (atelier 36). Pas de bandeau inline ni d’overlay.
+**A — remplacement immersif dédié (plein plan)** (2026-12-10). Comme loading / succès ; erreur → réessayer / revenir à la saisie ; budget → « secours utile » (template) ou « pause rassurante » (sans template). Pas de bandeau inline ni d’overlay.
 
 ## Barre ton erreur / budget public v1 validée (non optionnelle)
 Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation (2026-12-10).
@@ -66,16 +68,22 @@ Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et 
 ## Budget + template disponible validé
 **A — plan immersif « secours utile »** (2026-12-10). Marque + message rassurant + prompt template copiable. Pas message seul ni succès dégradé.
 
+## Budget sans template validé
+**A — plan immersif « pause rassurante »** (2026-12-10). Marque + message rassurant + CTA réessayer / saisie — **sans** artefact copiable.
+
 ## Barre préparation templates budget validée (non optionnelle)
 Templates couvrant un **large éventail de notions front-end** ; continuer à **rassurer** (2026-12-10).
+
+## Intention validée — matching non-IA (fallback public v1)
+Quand une offre est collée : **préférer matching déterministe** (mots-clés / règles vs lib FE) **sans LLM** ; limites vs matching génératif ; ton humain. **Portée exacte ouverte** (budget seul vs aussi succès) (2026-12-10).
 
 ## Barre différenciation expérience public v1 validée (non optionnelle)
 **Qualité d’animation + direction artistique** (2026-12-10) : expérience immersive, pas une UI d’outil générique (reduced motion respecté).
 
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **contenu concret de l’état budget épuisé quand aucun template n’est disponible** (indisponibilité atelier 36) — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; **loading = A** (remplacement immersif marque + progression/statut) ; **erreur / budget = A** (plein plan immersif ; ton humanisé) ; **budget + template = A « secours utile »** (message rassurant + prompt template copiable ; templates large éventail FE) ; **succès immersif** = saisie cède la place aux résultats (prompt env setup + briefs complets + index scannable en tête, puis si CV offre↔CV puis conseils CV) ; **modifier = A** (saisie à la place des résultats ; nouvelle analyse → résultats) ; contrôles d’ajustement **uniquement sur succès près des résultats** ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible » avec feedback local toast/inline) ; **DA + animation soignées** (expérience immersive, pas outil générique) ; exercices utiles / cohérents / pertinents offre + stacks.
-3. Couvrir les deux ajustements max (niveau, langue, complexité) sur succès près des résultats (réutiliser le CV en session memory), et le fallback budget sans template une fois son contenu tranché.
+1. Trancher le prochain arbitrage : **portée du matching déterministe offre → templates** (secours budget seul vs aussi enrichir le succès) — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; **loading = A** (remplacement immersif marque + progression/statut) ; **erreur / budget = A** (plein plan immersif ; ton humanisé) ; **budget + template = A « secours utile »** (message rassurant + prompt template copiable ; templates large éventail FE ; matching déterministe intentionné) ; **budget sans template = A « pause rassurante »** (rassurer + réessayer / saisie ; pas d’artefact) ; **succès immersif** = saisie cède la place aux résultats (prompt env setup + briefs complets + index scannable en tête, puis si CV offre↔CV puis conseils CV) ; **modifier = A** (saisie à la place des résultats ; nouvelle analyse → résultats) ; contrôles d’ajustement **uniquement sur succès près des résultats** ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible » avec feedback local toast/inline) ; **DA + animation soignées** (expérience immersive, pas outil générique) ; exercices utiles / cohérents / pertinents offre + stacks.
+3. Couvrir les deux ajustements max (niveau, langue, complexité) sur succès près des résultats (réutiliser le CV en session memory), et le matching déterministe une fois sa portée tranchée.
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).
 
