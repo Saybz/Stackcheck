@@ -38,9 +38,13 @@
 
 **Barre différenciation expérience public v1 (non optionnelle) :** se démarquer par la **qualité d’animation** et la **direction artistique** (expérience immersive, pas une UI d’outil générique). Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md` et `docs/design/ART_DIRECTION.md`.
 
+**États erreur d’analyse et budget épuisé public v1 : A — remplacement immersif dédié (plein plan).** Validé le 2026-12-10. Comme loading / succès (marque + message + action) ; pas de retour saisie + bandeau ni d’overlay. Budget : template ou indisponibilité (atelier 36). Voir `WORKSHOP_DECISIONS.md`.
+
+**Barre ton erreur / budget public v1 (non optionnelle) :** rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation, pas le froid corporate. Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **composition des états erreur d’analyse et budget épuisé** sous le modèle immersif (remplacement dédié vs retour saisie / overlay). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **contenu concret de l’état budget épuisé quand un template est disponible** (secours utile immersif vs message seul vs succès dégradé). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 

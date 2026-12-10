@@ -43,6 +43,12 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## État loading public v1 (validé)
 **A — remplacement immersif :** saisie cède la place à un loading dédié (marque + progression / statut), puis au succès. Pas de saisie figée ni d’overlay.
 
+## États erreur / budget public v1 (validé)
+**A — remplacement immersif dédié (plein plan) :** comme loading / succès (marque + message + action) ; erreur → réessayer / revenir à la saisie ; budget → template ou indisponibilité (atelier 36). Pas de retour saisie + bandeau ni d’overlay.
+
+## Barre ton erreur / budget public v1 (validé, non optionnelle)
+Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation, pas le froid corporate.
+
 ## Barre différenciation expérience public v1 (validé, non optionnelle)
 Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique.
 

@@ -11,6 +11,8 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 - **Cohabitation saisie / succès = C immersif** : saisie cède la place aux résultats + chemin Modifier ; pas A (résumé replié) ni B (champs toujours visibles).
 - **Chemin « Modifier » = A** : réafficher la saisie à la place des résultats (même page) ; après nouvelle analyse, les résultats reprennent la place.
 - **Loading = A** : remplacement immersif (marque + progression / statut), puis succès.
+- **Erreur / budget = A** : remplacement immersif dédié (plein plan, comme loading / succès) ; budget = template ou indisponibilité (atelier 36).
+- **Barre ton erreur / budget (non optionnelle)** : rassurer ; réessayer plus tard ; voix humaine, humour léger — pas corporate froid.
 - **Barre différenciation expérience (non optionnelle)** : qualité d’animation + direction artistique ; expérience immersive, pas UI outil générique.
 - **Contrôles d’ajustement = A** : uniquement sur succès, près des résultats (niveau / langue / complexité ; max deux) ; pas de pré-réglages sur empty.
 - **B — vitrine éditoriale légère** : courte phrase + CTA secondaire discret.
@@ -53,13 +55,19 @@ Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demand
 ## État loading public v1 validé
 **A — remplacement immersif** (2026-12-10). Saisie cède la place à un loading dédié (marque + progression / statut), puis au succès. Pas de saisie figée ni d’overlay.
 
+## États erreur / budget public v1 validés
+**A — remplacement immersif dédié (plein plan)** (2026-12-10). Comme loading / succès ; erreur → réessayer / revenir à la saisie ; budget → template ou indisponibilité (atelier 36). Pas de bandeau inline ni d’overlay.
+
+## Barre ton erreur / budget public v1 validée (non optionnelle)
+Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et subtil — maximiser l’humanisation (2026-12-10).
+
 ## Barre différenciation expérience public v1 validée (non optionnelle)
 **Qualité d’animation + direction artistique** (2026-12-10) : expérience immersive, pas une UI d’outil générique (reduced motion respecté).
 
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **composition des états erreur d’analyse et budget épuisé** — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; **loading = A** (remplacement immersif marque + progression/statut) ; **succès immersif** = saisie cède la place aux résultats (prompt env setup + briefs complets + index scannable en tête, puis si CV offre↔CV puis conseils CV) ; **modifier = A** (saisie à la place des résultats ; nouvelle analyse → résultats) ; contrôles d’ajustement **uniquement sur succès près des résultats** ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible » avec feedback local toast/inline) ; **DA + animation soignées** (expérience immersive, pas outil générique) ; exercices utiles / cohérents / pertinents offre + stacks.
-3. Couvrir les deux ajustements max (niveau, langue, complexité) sur succès près des résultats (réutiliser le CV en session memory), et le fallback budget (template / indisponibilité).
+1. Trancher le prochain arbitrage : **contenu concret de l’état budget épuisé quand un template est disponible** — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; **loading = A** (remplacement immersif marque + progression/statut) ; **erreur / budget = A** (plein plan immersif ; ton humanisé) ; **succès immersif** = saisie cède la place aux résultats (prompt env setup + briefs complets + index scannable en tête, puis si CV offre↔CV puis conseils CV) ; **modifier = A** (saisie à la place des résultats ; nouvelle analyse → résultats) ; contrôles d’ajustement **uniquement sur succès près des résultats** ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible » avec feedback local toast/inline) ; **DA + animation soignées** (expérience immersive, pas outil générique) ; exercices utiles / cohérents / pertinents offre + stacks.
+3. Couvrir les deux ajustements max (niveau, langue, complexité) sur succès près des résultats (réutiliser le CV en session memory), et le fallback budget (template / indisponibilité) une fois son contenu tranché.
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).
 

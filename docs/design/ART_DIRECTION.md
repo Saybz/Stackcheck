@@ -18,6 +18,9 @@ Une expérience humaine, douce, éditoriale, organique et minimaliste. Le candid
 ## Barre différenciation public v1 (validé 2026-12-10, non optionnelle)
 Le parcours public v1 doit se démarquer par la **qualité d’animation** et la **direction artistique** : une **expérience immersive**, pas une UI d’outil générique. Aligné ateliers 85/100 (expressif aux transitions, discret pendant le travail, reduced motion). Ne justifie ni glow, ni glassmorphism, ni spectaculaire « IA ».
 
+## Barre ton erreur / budget public v1 (validé 2026-12-10, non optionnelle)
+Sur les états erreur d’analyse et budget épuisé (composition **A — plein plan immersif**) : **rassurer** ; **inviter à réessayer plus tard** ; voix **humaine** avec humour **léger et subtil** — maximiser l’humanisation, éviter le froid corporate. Ne justifie ni ironie mordante, ni humour qui minimise le problème, ni ton support automatisé.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
