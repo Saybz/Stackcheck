@@ -67,6 +67,9 @@ Quand une offre est collée : **préférer un matching déterministe** (mots-cl�
 ## Portée du matching déterministe (validé)
 **A — uniquement sur le fallback budget (« secours utile »).** Succès reste génératif (IA). Pas d’enrichissement succès via matching déterministe en v1.
 
+## Multi-match déterministe sur le secours utile (validé)
+**A — meilleur match auto (un seul prompt).** Choix silencieux du template le plus proche ; une seule copie ; pas de liste de choix ni de copies multiples.
+
 ## Barre différenciation expérience public v1 (validé, non optionnelle)
 Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique.
 

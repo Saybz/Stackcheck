@@ -30,6 +30,9 @@ Quand aucun template n’est disponible : plan immersif **A « pause rassurante 
 ## Matching déterministe = A — secours utile seulement (validé 2026-12-10)
 Le matching non-IA (mots-clés / règles vs lib FE) s’applique **uniquement** au fallback budget « secours utile ». Le succès reste une expérience **générative** ; ne pas densifier le succès avec un ancrage template déterministe en v1.
 
+## Multi-match = A — meilleur match auto (validé 2026-12-10)
+Si plusieurs templates matchent : **un seul** prompt copiable (choix silencieux du plus proche). Pas de liste de choix ni de copies multiples — le plan secours reste calme et non catalogue.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
