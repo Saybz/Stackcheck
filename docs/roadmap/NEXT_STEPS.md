@@ -30,10 +30,13 @@ Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demand
 ## Placement vitrine B validé
 **B — pied discret dès empty, aussi sur succès** (2026-12-10). Sur succès : CTA promesse « bientôt disponible ».
 
+## Mémoire du CV optionnel validée
+**B — mémoire de session navigateur** (2026-12-10). Disponible pour les ajustements ; effacée à la fermeture d’onglet / au rechargement ; pas de stockage durable.
+
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **mémoire du CV optionnel pendant la session publique** — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt env (setup + briefs complets) + index scannable en tête, puis (si CV) offre↔CV puis conseils CV ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible ») ; territoire DA public expressif/éditorial ; exercices utiles / cohérents / pertinents offre + stacks.
-3. Couvrir les deux ajustements max (niveau, langue, complexité) **sur place**, et le fallback budget (template / indisponibilité).
+1. Trancher le prochain arbitrage : **interaction exacte du CTA « bientôt disponible »** — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt env (setup + briefs complets) + index scannable en tête, puis (si CV) offre↔CV puis conseils CV ; CV en mémoire de session navigateur pour les ajustements ; vitrine B en pied dès empty + succès (CTA succès = « bientôt disponible ») ; territoire DA public expressif/éditorial ; exercices utiles / cohérents / pertinents offre + stacks.
+3. Couvrir les deux ajustements max (niveau, langue, complexité) **sur place** (réutiliser le CV en session memory), et le fallback budget (template / indisponibilité).
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).
 

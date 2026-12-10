@@ -58,6 +58,9 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Barre qualité exercices public v1 (validé, non optionnelle)
 Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demandés.
 
+## Mémoire du CV optionnel (validé)
+**B — mémoire de session navigateur** : disponible pour les ajustements jusqu’à fermeture d’onglet / rechargement ; **pas de stockage durable**.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.

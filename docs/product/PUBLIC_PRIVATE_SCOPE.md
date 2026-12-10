@@ -17,7 +17,7 @@
 | Objectifs personnalisés | Oui | Non | Oui |
 | Exercices ciblés (banque / post-sim) | Oui | Non — le public génère un **prompt** multi-exercices, pas une banque ni un catalogue | Oui |
 | Compte utilisateur | Oui | Non | Oui |
-| Conservation de données | Oui | Non par défaut (pas de stockage durable) | Oui |
+| Conservation de données | Oui | Non durable ; **mémoire session navigateur (B)** pour CV optionnel (effacée onglet/reload) | Oui |
 | BYOK | Non au MVP | Non | Oui |
 | Contribution volontaire | Opt-in séparé | Opt-in séparé si proposé | Oui |
 
@@ -53,5 +53,8 @@ Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tab
 ## Barre qualité exercices public v1 (validé 2026-12-10, non optionnelle)
 Les exercices doivent être **utiles, cohérents et pertinents** à l’offre d’emploi et aux stacks demandés.
 
+## Mémoire du CV optionnel pendant la session (validé 2026-12-10)
+**B — mémoire de session navigateur** : le CV reste disponible pour les ajustements sur place ; **effacé à la fermeture d’onglet / au rechargement**. Ce n’est **pas** un stockage durable (pas de profil, pas de localStorage persistant, pas de TTL serveur).
+
 ## Amendement public v1 — tension documentée
-Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices.
+Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable.

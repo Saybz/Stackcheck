@@ -24,12 +24,13 @@
 
 **Barre qualité exercices public v1 (non optionnelle) :** exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demandés. Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
 
+**Mémoire du CV optionnel pendant la session publique : B — mémoire de session navigateur.** Validé le 2026-12-10. CV disponible pour les ajustements jusqu’à fermeture d’onglet / rechargement ; **pas de stockage durable**. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **mémoire du CV optionnel pendant la session publique** (requête seule vs mémoire de session navigateur vs TTL serveur éphémère) — sans stockage durable. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **interaction exacte du CTA « bientôt disponible »** (libellé seul vs feedback local vs collecte d’intérêt). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) :
-- Interaction exacte du CTA « bientôt disponible » (libellé seul vs message vs collecte) — ne poser que si le prototype Figma bloque dessus.
+Reportés (non le prochain arbitrage unique) : aucun autre arbitrage UX public v1 immédiat ; tokens / provider / sandbox / Figma privé restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 
