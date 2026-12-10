@@ -30,9 +30,11 @@
 
 **Placement des contrôles d’ajustement (niveau / langue / complexité) : A — uniquement sur succès, visibles près des résultats.** Validé le 2026-12-10. Max deux après génération ; pas de pré-réglages sur empty. Voir `WORKSHOP_DECISIONS.md`.
 
+**Cohabitation saisie / succès public v1 : C — saisie cède la place aux résultats + chemin Modifier (immersif).** Validé le 2026-12-10 (direction utilisateur). Évolution visuelle saisie → résultats ; modifier après succès possible ; **pas A** (résumé replié toujours visible) **ni B** (champs toujours visibles). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **comportement de la zone de saisie (CV optionnel + offre) sur l’état succès** — résumé replié, saisie pleine, ou remplacée. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **mécanique exacte du chemin « Modifier » après succès** (comment la saisie revient sans retomber en layout dual dense). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 

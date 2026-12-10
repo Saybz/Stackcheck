@@ -27,7 +27,10 @@ Le parcours public doit rester une expérience utile et autonome. L’amendement
 Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tableau de capacités reste la référence de périmètre ; seul l’ordre de construction change.
 
 ## Composition public v1 (validé 2026-12-10)
-**A — une seule page outil à états** : saisie + analyse + résultats sur la même page. Ne pas introduire une landing ou un parcours multi-écrans comme exigence v1.
+**A — une seule page outil à états** : saisie + analyse + résultats sur la même page à états. Ne pas introduire une landing ou un parcours multi-écrans comme exigence v1. Pas un layout dual permanent.
+
+## Cohabitation saisie / succès (validé 2026-12-10)
+**C — saisie cède la place aux résultats + chemin Modifier (immersif).** Après l’analyse, la saisie (CV optionnel + offre) laisse place aux résultats avec transition immersive ; l’utilisateur peut modifier après succès. **Pas A** (résumé replié toujours visible) **ni B** (champs complets toujours visibles).
 
 ## Contrôles d’ajustement (validé 2026-12-10)
 **A — uniquement sur succès, visibles près des résultats** (niveau / langue / complexité ; max deux après génération). Pas de pré-réglages sur l’état vide.
@@ -63,4 +66,4 @@ Les exercices doivent être **utiles, cohérents et pertinents** à l’offre d�
 **B — feedback local au clic** (toast / inline) confirmant que le simulateur arrive bientôt. **Pas** de collecte email / waitlist, **pas** de navigation hors page, **pas** d’accès live au MVP privé.
 
 ## Amendement public v1 — tension documentée
-Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable. Le feedback local B du CTA ne crée ni waitlist ni navigation. Les contrôles d’ajustement A (succès seulement) ne densifient pas le premier viewport.
+Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable. Le feedback local B du CTA ne crée ni waitlist ni navigation. Les contrôles d’ajustement A (succès seulement) ne densifient pas le premier viewport. La cohabitation C immersive (saisie cède la place) ne réintroduit ni multi-écrans ni layout dual dense.
