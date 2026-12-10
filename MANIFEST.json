@@ -1,0 +1,29 @@
+{
+  "title": "Frontend Readiness Lab — Cursor Handoff Pack (Dryrun)",
+  "repository": "Saybz/Dryrun",
+  "workshops_covered": "01-103",
+  "last_validated_decision": "Interview layout C (adaptive) + support panel C (contextual adaptive presence)",
+  "next_open_decision": "None for interview support panel; see OPEN_DECISIONS.md for non-blocking items",
+  "source_of_truth": "docs/00_MASTER_CONTEXT.md",
+  "files": [
+    ".cursor/rules/00-project-context.mdc",
+    ".cursor/rules/01-design-system.mdc",
+    ".cursor/rules/02-security.mdc",
+    ".cursor/rules/03-engineering.mdc",
+    "AGENTS.md",
+    "CURSOR_INITIALIZATION_PROMPT.md",
+    "README.md",
+    "docs/00_MASTER_CONTEXT.md",
+    "docs/ai/AI_ARCHITECTURE_AND_COSTS.md",
+    "docs/architecture/TECHNICAL_DIRECTION.md",
+    "docs/decisions/OPEN_DECISIONS.md",
+    "docs/decisions/WORKSHOP_DECISIONS.md",
+    "docs/design/ART_DIRECTION.md",
+    "docs/design/DESIGN_SYSTEM_GOVERNANCE.md",
+    "docs/product/PRODUCT_BRIEF.md",
+    "docs/product/PUBLIC_PRIVATE_SCOPE.md",
+    "docs/roadmap/NEXT_STEPS.md",
+    "docs/security/SECURITY_AND_PROMPT_INJECTION.md",
+    "docs/ux/INTERVIEW_WORKSPACE.md"
+  ]
+}

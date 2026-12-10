@@ -1,0 +1,12 @@
+---
+description: Qualité d'ingénierie et documentation
+globs: ["**/*.{ts,tsx,js,jsx,json,prisma,sql}"]
+---
+Inspecter le code et les conventions avant de modifier.
+Ne pas ajouter de dépendance sans justification.
+Valider les entrées côté serveur.
+Couvrir les états d'erreur, chargement, vide, interruption et reprise.
+Écrire ou adapter les tests.
+Documenter les décisions d'architecture structurantes en ADR.
+Mettre à jour les documents affectés.
+Ne pas prétendre qu'une fonction est terminée sans test ou vérification.

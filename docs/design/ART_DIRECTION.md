@@ -1,0 +1,33 @@
+# Direction artistique
+
+## Intention
+Une expérience humaine, douce, éditoriale, organique et minimaliste. Le candidat doit se sentir dans un espace professionnel confortable et stimulant, pas dans un produit IA spectaculaire.
+
+## Territoire
+- Éditorial + organique.
+- Tons crème, sauge, vert forêt, terracotta/bordeaux, neutres naturels.
+- Typographie serif expressive pour certains titres, sans lisible pour UI, monospace pour code.
+- Formes abstraites et organiques, textures subtiles, annotations et symboles.
+- Illustrations humaines seulement si elles servent une narration précise.
+
+## Contrastes d'expression
+- Public : éditorial, expressif, narratif.
+- Privé : concentré, fonctionnel, calme.
+- ADN commun, intensité différente.
+
+## Anti-références
+- Dégradés violets/bleus, halos, glow, glassmorphism.
+- Robot, avatar artificiel, fausse présence émotionnelle.
+- Dashboard générique, sidebar/card-grid par défaut.
+- Bordures et cartes décoratives en excès.
+- Illustration stock ou assets disparates.
+- Icônes superflues.
+- Apparence shadcn par défaut.
+
+## Principes
+1. Chaque élément doit avoir une fonction.
+2. Le contenu et la hiérarchie priment sur la décoration.
+3. La douceur ne doit jamais dégrader le contraste.
+4. Les transitions expliquent un changement de contexte.
+5. L'accessibilité fait partie de la direction artistique.
+6. Les valeurs chromatiques et polices finales seront extraites après validation de maquettes réelles.

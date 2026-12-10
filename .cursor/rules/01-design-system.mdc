@@ -1,0 +1,9 @@
+---
+description: Gouvernance UX/UI et design system
+globs: ["**/*.{tsx,ts,css,scss}"]
+---
+Respecter `docs/design/ART_DIRECTION.md`, `docs/design/DESIGN_SYSTEM_GOVERNANCE.md` et `docs/ux/INTERVIEW_WORKSPACE.md`.
+Figma est la référence visuelle validée. Ne pas réinventer la DA.
+Direction organique, éditoriale, humaine, crème/sauge/vert forêt/terracotta, sans clichés IA/SaaS.
+Rechercher les composants existants avant d'en créer. Ne pas laisser apparaître les styles par défaut d'une librairie.
+WCAG 2.2 AA : contraste, clavier, focus visible, sémantique, reduced motion.

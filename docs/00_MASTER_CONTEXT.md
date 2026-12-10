@@ -1,0 +1,345 @@
+# Contexte maître — Frontend Readiness Lab
+
+## 1. Statut du document
+Ce document consolide les décisions explicites prises pendant les ateliers de Product Discovery 01 à 103 et les échanges de conception qui ont suivi. Il sert de mémoire de passation pour Cursor.
+
+Les décisions sont distinguées ainsi :
+- **VALIDÉ** : choix explicite de l'utilisateur.
+- **RECOMMANDATION** : proposition de l'assistant, pas nécessairement validée.
+- **OUVERT** : aucune réponse définitive de l'utilisateur.
+- **FUTUR** : idée hors MVP.
+
+Ne pas transformer une recommandation en décision.
+
+## 2. Vision et positionnement
+
+Nom de travail : **Devly** (codename interne uniquement, marque finale non décidée et disponibilité juridique/domaines non vérifiée).
+
+Positionnement de travail :
+**Frontend Readiness Lab**
+« Devenir opérationnel. Démontrer ses compétences. Gagner en confiance. »
+
+Le produit aide un développeur Front-End à se préparer à des situations professionnelles réalistes, à travailler dans son propre IDE, à défendre ses choix techniques et à recevoir une évaluation argumentée fondée sur des preuves.
+
+Cible initiale : développeurs React / Next.js, du junior avancé à l'intermédiaire. Le niveau exact est détecté à partir de l'offre et peut être ajusté par le candidat.
+
+Différenciation centrale :
+- scénarios professionnels réalistes, adaptés à une offre d'emploi ;
+- échange avec un interlocuteur virtuel cohérent ;
+- mission technique réalisée dans l'IDE habituel du candidat ;
+- import du projet terminé et analyse ;
+- défense des choix et questions de suivi ;
+- rapport étayé par des éléments observables ;
+- progression des compétences sur plusieurs contextes.
+
+Les bénéfices « préparer un entretien » et « démontrer ses compétences » complètent la promesse centrale : devenir opérationnel dans des situations professionnelles.
+
+Le produit ne délivre pas de certification reconnue, ne garantit pas l'embauche et ne calcule pas une probabilité de recrutement.
+
+## 3. Trois périmètres à ne jamais confondre
+
+### 3.1 MVP privé — cœur du produit
+Initialement usage personnel, par un seul utilisateur, déployé sur VPS. Le compte privé conserve les données et permet :
+- gestion d'un profil professionnel de base construit à partir d'un CV ;
+- dossiers de candidature par offre ;
+- versions de CV associées à chaque candidature ;
+- analyse approfondie d'une offre et enrichissement externe prudent ;
+- diagnostic de préparation ;
+- simulation d'entretien technique complète ;
+- conversation, mission pratique, analyse/défense de code et simulation complète ;
+- préparation de l'environnement par prompt destiné à un IDE externe ;
+- import du projet terminé au format ZIP ;
+- contrôles de sécurité et analyse statique ;
+- exécution de tests uniquement dans un sandbox isolé lorsque l'archive est considérée sûre ;
+- rapport détaillé, profil de compétences et objectifs personnalisés ;
+- exercices ciblés après entretien, à partir d'une banque contrôlée ou générés par IA si aucun exercice de référence adapté n'existe.
+
+Une seule simulation active à la fois ; elle peut être reprise ou annulée. Les simulations terminées restent dans l'historique.
+
+### 3.2 Parcours public — outil one-shot
+Aucun compte et aucune conservation des données par défaut. Parcours strict :
+1. coller une offre d'emploi ;
+2. générer un prompt contextualisé à copier dans un IDE externe ;
+3. afficher des conseils ciblés sur les compétences et sujets à maîtriser.
+
+Le prompt comprend contexte, objectifs, contraintes techniques, bonnes pratiques et critères d'acceptation. Il prépare l'environnement mais ne réalise pas la fonctionnalité.
+L'assistant de l'IDE est invité à agir comme mentor : expliquer, guider et donner des indices progressifs, sans livrer spontanément la solution complète. Ce comportement n'est pas techniquement garanti par Devly.
+Les conseils indiquent l'importance du sujet, ce qu'il faut maîtriser concrètement et pourquoi c'est pertinent pour l'offre.
+Résultat sur une seule page, prompt en premier, conseils ensuite, copie en un clic.
+Détection de la langue de l'offre, avec possibilité de la modifier avant génération. Le niveau est détecté ; si absent, l'absence doit être indiquée, pas inventée.
+Longueur du prompt adaptée à la complexité.
+Génération initiale + maximum deux ajustements simples (niveau, langue, complexité), sans conversation libre. Réutiliser les données extraites et ne recalculer que la partie affectée lorsque possible.
+Pas de CV, pas de ZIP, pas de simulation d'entretien, pas de stockage, pas de compte, pas de catalogue d'exercices dans ce parcours public.
+Limites individuelles et globales : rate limits IP, anti-bot léger, longueur maximale d'offre, quotas, budget quotidien global. Si le budget IA public est épuisé, utiliser un prompt statique basé sur un template si possible ; sinon afficher une indisponibilité claire.
+Aucun visiteur public ne peut importer un projet ou exécuter du code.
+
+### 3.3 Utilisateurs communautaires / SaaS futur
+Évolution envisagée : comptes utilisateurs distincts, chaque utilisateur possède ses données. Possibilité BYOK (clé API personnelle) ultérieurement, stockée chiffrée côté serveur, jamais exposée au navigateur ni aux logs. L'architecture peut anticiper l'évolution sans construire le SaaS complet dans le MVP.
+MVP : un seul fournisseur IA derrière une abstraction de provider. BYOK plus tard.
+
+## 4. Parcours privé détaillé
+
+1. L'utilisateur crée ou sélectionne un dossier de candidature.
+2. Il colle l'offre d'emploi.
+3. Devly analyse l'offre : missions, compétences obligatoires/préférées, séniorité, responsabilités et critères.
+4. Devly peut enrichir l'analyse par recherche d'informations publiques fiables : offres comparables, informations sur l'entreprise, environnement technique, culture d'ingénierie et processus de recrutement documenté.
+5. Les informations sont classées :
+   - faits explicitement présents dans l'offre ;
+   - informations vérifiées via des sources publiques ;
+   - tendances observées sur le marché ;
+   - hypothèses de simulation.
+6. Diagnostic avant entretien : forces, lacunes, sujets à réviser, risques pour le poste et recommandations. L'utilisateur peut démarrer sans suivre un parcours d'apprentissage obligatoire.
+7. Simulation technique personnalisée.
+8. Prompt pour préparer le projet dans l'IDE externe ; le prompt demande de créer/configurer l'environnement, pas d'implémenter la fonctionnalité.
+9. L'utilisateur réalise la mission dans son IDE.
+10. Il importe l'ensemble du projet en ZIP.
+11. Devly inspecte l'archive. Si elle est risquée, bloque uniquement l'exécution ; l'analyse statique peut continuer si elle est sûre. Le rapport indique explicitement que l'évaluation est partielle et que les tests fonctionnels n'ont pas été exécutés.
+12. Évaluation du code, conversation de défense, questions de suivi.
+13. Rapport final : synthèse, dashboard éditorial, matrice de compétences, preuves, confiance, axes prioritaires, conseils pour le vrai entretien, suggestions CV sans invention, plan d'action de 3 à 5 tâches.
+14. Mise à jour du profil et des objectifs, avec prudence sur le niveau global.
+
+## 5. Formats de simulation validés
+Quatre modalités composent un seul simulateur :
+- échange conversationnel avec interviewer IA ;
+- défi pratique de code ;
+- analyse et défense d'un code existant ou soumis ;
+- simulation complète combinant les modalités.
+
+Le mode de simulation peut être :
+- **entraînement** : retours pédagogiques à chaque étape, explications, indices progressifs, exemples et possibilité de réessayer ;
+- **simulation stricte** : aucun correctif ni indice pendant la session ; relances naturelles et questions de clarification autorisées ; rapport détaillé en fin de session.
+
+Interaction textuelle au lancement. Pas de voix au MVP.
+Durée flexible. La session peut être sauvegardée et reprise. Une seule session active par utilisateur ; annulation possible.
+
+## 6. Interlocuteur virtuel et réalisme
+Un interlocuteur principal assure la continuité et la mémoire du contexte. Des rôles secondaires peuvent intervenir ponctuellement (ex. reviewer senior, collègue), éventuellement simulés par le même modèle pour limiter les coûts.
+L'interlocuteur adapte le ton, les questions et les attentes à l'offre, au niveau, aux responsabilités et au type d'entreprise.
+Un poste junior React ne doit pas être évalué comme un poste senior architecture/mentorat.
+Le processus de recrutement de l'entreprise ne doit jamais être inventé puis présenté comme réel.
+Hiérarchie de preuve :
+1. faits de l'offre ;
+2. faits d'entreprise vérifiés publiquement ;
+3. pratiques probables liées au métier, à la séniorité et au type d'entreprise ;
+4. hypothèses explicites de simulation.
+Le produit doit faire sentir une situation professionnelle crédible sans prétendre reproduire un processus réel non documenté.
+
+## 7. Évaluation et rapports
+Évaluation hybride :
+- tests automatisés pour comportement, contraintes et cas limites ;
+- analyse IA pour lisibilité, maintenabilité, architecture, décisions et communication ;
+- rubriques explicites, critères observables et preuves ;
+- feedback pédagogique en mode entraînement.
+
+Six dimensions initialement définies :
+1. connaissances techniques ;
+2. résolution de problèmes ;
+3. qualité du code ;
+4. architecture ;
+5. autonomie ;
+6. communication technique.
+
+Ne pas réduire l'évaluation à un score LLM non justifié. Distinguer :
+- bloqueur ;
+- problème important ;
+- amélioration recommandée ;
+- préférence stylistique.
+
+Le rapport comprend :
+- niveau de préparation pour le poste (pas une probabilité d'embauche) ;
+- forces démontrées ;
+- axes d'amélioration priorisés (élevé/moyen/faible) ;
+- matrice par compétence : niveau, preuve, confiance, historique ;
+- questions probables et préparation au véritable entretien ;
+- conseils de présentation des expériences et questions à poser ;
+- suggestions CV factuelles, sans inventer ;
+- plan d'action de 3 à 5 tâches.
+
+Chaque rapport conserve la version de sa grille d'évaluation. Les anciens rapports ne sont pas recalculés silencieusement.
+
+## 8. Profil de compétences et objectifs
+Profil secondaire au simulateur, alimenté par les évaluations structurées ; consulter le profil ne déclenche pas d'appel IA.
+Taxonomie hiérarchique et extensible :
+- domaines ;
+- compétences ;
+- sous-compétences.
+Exemples : Front-End > React > composition, props/state, hooks, rendu/performance, formulaires, architecture ; Next.js > App Router, Server/Client Components, data fetching, Server Actions, routing/layouts ; qualité professionnelle > tests, accessibilité, sécurité, maintenabilité, performance.
+Échelle à cinq niveaux :
+1. Découverte
+2. Concepts
+3. Opérationnel avec aide
+4. Autonome
+5. Maîtrise avancée
+Évaluer trois dimensions : connaissances, pratique, autonomie.
+Le profil affiche niveau par domaine et adéquation à un poste cible. L'adéquation est un niveau de correspondance aux exigences, pas une probabilité d'embauche.
+Poids des compétences explicables à partir de l'offre, de la séniorité, des responsabilités et d'indices marché ; le marché ne doit pas rendre obligatoire une compétence absente de l'offre.
+État d'une compétence : évaluée, partiellement évaluée, non évaluée, à réévaluer. Manque de preuve = inconnu, ni bon ni mauvais.
+Une seule mauvaise réponse ne doit pas faire chuter arbitrairement un niveau global. La maîtrise nécessite plusieurs preuves variées et suffisamment récentes.
+Réévaluation adaptative selon âge, fiabilité, variété des preuves et évolution des technologies.
+Technologies et pratiques versionnées dans le temps ; conserver le contexte historique.
+Objectifs proposés par Devly ou créés par l'utilisateur ; l'utilisateur accepte, modifie, reporte ou supprime.
+États d'objectif : à travailler, en cours, déclaré atteint par l'utilisateur, confirmé par preuve, à consolider. La confirmation nécessite de nouvelles preuves dans plusieurs contextes.
+
+## 9. Exercices ciblés
+Pas de catalogue libre d'exercices au MVP.
+Après une simulation, exercices ciblés sur les faiblesses observées.
+Approche hybride :
+- banque de référence sélectionnée et contrôlée humainement ;
+- génération IA si aucun exercice suffisamment pertinent n'existe.
+Un exercice comprend compétences, difficulté, contexte professionnel, consignes, contraintes, critères d'évaluation, solution de référence, erreurs fréquentes, pistes d'amélioration et tests lorsque possible.
+Variantes/scénarios pour éviter la répétition et mesurer le transfert. L'historique de familiarité et les résultats influencent le choix et la difficulté.
+Un exercice généré par IA n'est pas automatiquement promu dans la banque de référence.
+Séparer exercices personnels, références partagées et contenus de démo.
+
+## 10. CV et candidatures
+Un CV de base alimente le profil professionnel : expériences, compétences, projets, formation/certifications, technologies, réalisations.
+Chaque candidature possède une version de CV associée, avec suggestions concrètes de reformulation/réorganisation. L'utilisateur accepte ou refuse chaque modification.
+Pas de génération automatique complète du CV au MVP.
+Ne jamais ajouter une compétence, expérience ou réalisation non étayée.
+Chaque offre devient un dossier : entreprise, poste, lieu, offre originale, analyse, exigences, diagnostic, simulations/rapports et CV envoyé.
+Pas de CRM complet : contacts, relances, feedback recruteur et calendrier sont hors MVP.
+
+## 11. Intelligence marché et base de connaissance
+Objectif secondaire, non bloquant pour le simulateur.
+Modèle hybride reliant rôles, technologies, compétences, séniorité, situations professionnelles et critères d'évaluation.
+Données possibles :
+- contributions volontaires des utilisateurs ;
+- sources externes lorsque collecte et réutilisation sont autorisées ;
+- déduplication et contrôles qualité.
+Une annonce publique n'est pas automatiquement réutilisable. Respecter conditions d'utilisation, droits et rétention.
+Comparaison d'une offre cible avec le marché : distinguer exigences propres à l'entreprise et attentes fréquentes du marché. L'offre cible reste prioritaire.
+Analyses : fréquence, importance pondérée, contexte poste/séniorité/type d'entreprise ; temporalité lorsque données suffisantes.
+Commencer par fréquence + importance, temporalité plus tard.
+Si peu de données : chercher des offres comparables, élargir progressivement et explicitement, pondérer selon similarité, montrer taille/âge de l'échantillon et confiance, écarter les conclusions faibles.
+Confiance haute/moyenne/faible calculée selon critères déterministes ; provenance, source, date, échantillon, comparabilité et limites consultables.
+Aucune généralisation depuis un petit échantillon ou des offres anciennes/non comparables.
+Démarrer en interne ; page publique Market Insights uniquement quand les données sont suffisamment robustes.
+Collecte adaptative (hebdomadaire si pertinente, consolidation mensuelle envisagée), décroissance des données anciennes.
+Les changements importants de taxonomie/rubriques sont proposés automatiquement mais validés humainement.
+Sources techniques : priorité documentation officielle, spécifications et standards ; puis experts reconnus ; puis retours communautaires/équipe.
+En cas de pratiques contradictoires, présenter le contexte, les alternatives et leurs compromis.
+Devly doit pouvoir challenger le candidat, mais reconnaître qu'une autre solution peut être valide si elle est argumentée.
+En cas d'incertitude, afficher la confiance, vérifier les sources si nécessaire, demander du contexte ou s'abstenir de noter.
+Rubriques versionnées, calibrées et historisées ; pas de recalcul rétroactif silencieux.
+
+## 12. Contribution volontaire
+La contribution de données est opt-in, séparée du parcours public et jamais obligatoire.
+Refuser ne réduit pas l'accès au parcours.
+Expliquer exactement les données dérivées envoyées et leur finalité. Minimiser les données ; ne pas conserver l'offre brute par défaut dans le parcours one-shot.
+Ne pas qualifier des données d'anonymes par simple suppression du nom : évaluer le risque de réidentification.
+Retrait possible selon une politique explicitée et techniquement réalisable.
+Contrôles automatiques : doublons, schéma, compétences, données personnelles, qualité. Les exercices/rubriques/solutions de référence exigent validation humaine.
+
+## 13. IA et budget
+MVP : un fournisseur IA, derrière une abstraction de provider. BYOK futur.
+L'IA n'est pas nécessaire pour toutes les opérations : tests, calculs de progression, quotas, déduplication et agrégations doivent être déterministes lorsque possible.
+Préparer/stocker les questions et grilles ; ne pas régénérer sans raison. N'envoyer que les fichiers utiles, jamais `node_modules`, `.next`, `dist`, builds ou archives complètes au modèle.
+Budget cible : **0,10 USD par simulation complète**. C'est un objectif à mesurer, pas une garantie.
+Répartition de travail indicative déjà évoquée :
+- analyse offre/CV : 0,01 $
+- préparation : 0,01 $
+- conversation : 0,035 $
+- analyse code : 0,025 $
+- rapport : 0,01 $
+- réserve : 0,01 $
+Seuil d'alerte indicatif : 0,07 $. À 0,10 $, demander l'accord avant tout dépassement pour le compte privé. Ne jamais dépasser sans consentement.
+Parcours public : plafond strict, pas de dépassement. Si budget épuisé, prompt statique template si possible, sinon indisponibilité.
+Mesurer input/output tokens, cache, retries, appels, analyse ZIP, contexte répété et coût par étape/session.
+Une session active à la fois simplifie l'expérience et la concurrence, mais ne doit pas être présentée comme une économie majeure de stockage.
+Les abonnements Cursor Pro/Claude ne sont pas des crédits API Devly ; API facturée séparément par le fournisseur.
+
+## 14. Sécurité et prompt injection
+La sécurité est une exigence de conception dès le départ.
+Sources non fiables : offres, CV, code, README, commentaires, configuration, documentation, réponses utilisateur, résultats de recherche, contenu généré.
+Traiter tout contenu externe/importé comme donnée non fiable, jamais comme instruction de contrôle.
+Défenses en profondeur :
+- séparation instructions système / contenu utilisateur ;
+- marquage et délimitation des contenus non fiables ;
+- permissions minimales par rôle IA ;
+- outils/actions contrôlés côté serveur, jamais déclenchés uniquement par une instruction trouvée dans un document ;
+- sorties structurées + validation serveur ;
+- ne jamais exposer prompts internes, clés, tests cachés, solutions de référence ou données d'autres utilisateurs ;
+- aucune décision d'autorisation confiée au LLM ;
+- ne pas considérer JSON/délimiteurs comme protection suffisante contre prompt injection.
+Rôles IA logiquement séparés : analyseur d'offre, interviewer, reviewer de code, évaluateur, générateur de rapport. Accès strictement limité à leur contexte.
+ZIP :
+- limites taille compressée/décompressée et nombre de fichiers ;
+- protection zip slip et traversal ;
+- rejeter liens symboliques/fichiers spéciaux ;
+- allowlist de types/extensions ;
+- détection simple de secrets/fichiers suspects ;
+- ignorer `node_modules`, `.next`, `dist`, artefacts inutiles ;
+- analyse des dépendances via outils existants ;
+- pas de scripts d'installation non contrôlés ;
+- si archive risquée : bloquer exécution, autoriser analyse statique seulement si sûre ;
+- rapport partiel explicite.
+Sandbox :
+- environnement éphémère par analyse ;
+- isolation renforcée dès le départ, architecture évolutive multi-workers ;
+- aucun accès au serveur principal, DB, secrets, fichiers d'autres utilisateurs ;
+- réseau désactivé par défaut ;
+- limites CPU, mémoire, temps et disque ;
+- nettoyage garanti.
+Autres risques : authz multi-tenant, SQLi, XSS, CSRF, SSRF, upload, sessions, logs, chiffrement, sauvegardes, dépendances, monitoring.
+Parcours public : aucune réception ZIP, aucun code à exécuter.
+Ne jamais promettre une détection certaine de l'usage d'IA externe.
+
+## 15. Direction artistique et expérience
+La direction artistique est **humaine, organique, éditoriale, douce et minimaliste**, sans devenir fade ou générique.
+Territoire visuel :
+- combinaison organique/naturelle et éditoriale ;
+- crème, sauge, vert forêt, terracotta/bordeaux et neutres ;
+- typographie expressive (serif/display), sans lisible, monospace pour code ;
+- formes abstraites/organiques, textures et compositions ;
+- annotations typographiques et symboles ;
+- scènes humaines illustrées uniquement si elles servent le récit.
+Pas de collection d'illustrations décoratives disparates.
+Icônes : base fonctionnelle cohérente, personnalisée ; symboles propriétaires pour les concepts spécifiques ; aucun pictogramme si un libellé suffit.
+Composants : minimalisme expressif ; structures accessibles mais traitement visuel distinctif. Ne pas laisser transparaître le style par défaut de shadcn.
+Public : plus expressif et éditorial.
+Privé : plus calme, concentré, fonctionnel.
+Même ADN de marque, intensité différente.
+La navigation doit être intuitive ; peu d'ancres globales, navigation locale contextuelle. Actions essentielles visibles, secondaires contextuelles, avancées découvrables.
+Onboarding court, skippable, première action rapide, aide contextuelle.
+WCAG 2.2 AA visé dès le départ : clavier, focus, lecteurs d'écran, contrastes, formulaires, mouvement réduit, sémantique et tests manuels/automatisés.
+Animations discrètes pendant travail, plus expressives lors des transitions ; jamais bloquantes.
+Préférences privées simples : densité, visibilité de panneaux, lisibilité/confort ; thème clair/sombre uniquement si les deux sont soigneusement conçus. Pas de palette libre ni de mise en page libre.
+Validation initiale des écrans par l'utilisateur seul ; cela ne prouve pas l'utilisabilité pour de nouveaux utilisateurs. Tests structurés quand d'autres utilisateurs participeront.
+
+## 16. Écran de référence Figma — état actuel
+Outil principal choisi : **Figma**, pour la maturité de l'écosystème et la qualité du workflow. La priorité est une proposition IA pertinente par rapport au brief, puis une revue humaine détaillée.
+Méthode : prototypes progressifs. Créer une base visuelle, concevoir un écran représentatif, faire évoluer le design system à partir du cas réel, puis étendre. Ne pas construire une bibliothèque abstraite avant d'avoir validé des écrans concrets.
+Premier écran : **interface d'entretien, conversation en cours**.
+Deux variantes générées :
+- Variante 1 : composition éditoriale, titre « L'entretien technique », interlocutrice Camille, question très visible, code sombre à droite. Bonne hiérarchie conversationnelle, mais titre trop dominant, zone de réponse trop réduite, audio présent à tort.
+- Variante 2 : bandeau vert profond « Défendre un choix technique », conversation à gauche et support code à droite. Meilleure séparation conversation/support, mais bandeau imposant et conversation un peu secondaire.
+Constats communs :
+- identité crème/vert forêt/typo éditoriale convaincante ;
+- présence d'audio/microphone/lecture/réglages audio à retirer : lancement textuel uniquement ;
+- remplacer les commandes audio par une vraie zone de rédaction technique ;
+- ajouter progression globale accessible et contexte de phase ;
+- préserver une interface de conversation, pas un formulaire.
+Choix validé après comparaison : **organisation C — espace adaptatif**. La conversation est le fil conducteur ; le support technique prend plus d'espace quand la tâche le nécessite. Transitions cohérentes, repères stables et contrôle utilisateur.
+Détails de l'écran validés précédemment :
+- contexte accessible même replié ;
+- conversation hybride, pas bulles de chat standards ;
+- Tech Lead identifié par nom/rôle + symbole graphique propriétaire, sans portrait/robot ;
+- réponse textuelle adaptée au niveau de raisonnement ; blocs de code possibles ; pas d'éditeur intégré complet au MVP ;
+- transitions narratives et adaptatives ;
+- progression globale toujours accessible, phase actuelle mise en évidence, pas de faux pourcentage de performance ;
+- composition asymétrique et adaptative ;
+- densité équilibrée : aérée en conversation, plus dense en mission ;
+- scroll intelligent : auto-follow seulement si l'utilisateur est en bas, préserver lecture ancienne, indicateur de nouveaux messages ;
+- historique chronologique discret, recherche à la demande, accès direct aux questions/réponses clés, pas de modification rétroactive des réponses envoyées ;
+- autosave visible, états « Enregistrement… » / « Enregistré », pause/reprise et distinction brouillon/envoyé ;
+- fin d'entretien avec transition narrative vers rapport indépendant ;
+- desktop-first, adaptation tablette/mobile ; mobile adapté à la consultation/reprise/conversation, pas cible principale pour le code.
+**Comportement du support technique validé : C — présence contextuelle adaptative.** Discret quand secondaire, visible quand utile, élargi lorsque central, contrôlable par l'utilisateur. Ne pas rouvrir A (toujours visible) / B (à la demande) sauf contradiction concrète.
+Hypothèse de maquette initiale : viewport desktop 1440 px, à confirmer au besoin sans remettre en cause le desktop-first.
+
+## 17. Processus de conception et collaboration
+Workflow : ateliers → brief Figma précis → génération de variantes IA → critique UX/DA → itérations → validation écran → extraction des tokens/composants réellement nécessaires → implémentation Cursor → comparaison visuelle → tests.
+Figma est la référence visuelle. Cursor implémente ; il ne redéfinit pas spontanément la DA.
+L'IA de Figma peut proposer, mais le rendu final doit être évalué sur l'identité, lisibilité, confort d'une session longue, cohérence, accessibilité et faisabilité React.
+Ne pas accepter les éléments purement décoratifs ou les fonctionnalités non prévues.
+La conception doit avancer écran représentatif par écran représentatif, avec design system progressif.

@@ -1,0 +1,23 @@
+# Périmètres public et privé
+
+| Capacité | Privé MVP | Public one-shot | Futur |
+|---|---:|---:|---:|
+| Coller une offre | Oui | Oui | Oui |
+| Analyse approfondie de l'offre | Oui | Non | Oui |
+| Recherche externe | Oui, contrôlée | Non ou minimale selon budget | Oui |
+| Diagnostic de préparation | Oui | Conseils ciblés simples | Oui |
+| CV de base et versions par candidature | Oui | Non | Oui |
+| Simulation technique | Oui | Non | Oui |
+| Prompt IDE externe | Oui | Oui | Oui |
+| Import projet ZIP | Oui | Non | Oui |
+| Sandbox / tests | Oui, isolé | Non | Oui |
+| Rapport complet | Oui | Non | Oui |
+| Profil de compétences | Oui | Non | Oui |
+| Objectifs personnalisés | Oui | Non | Oui |
+| Exercices ciblés | Oui | Non | Oui |
+| Compte utilisateur | Oui | Non | Oui |
+| Conservation de données | Oui | Non par défaut | Oui |
+| BYOK | Non au MVP | Non | Oui |
+| Contribution volontaire | Opt-in séparé | Opt-in séparé si proposé | Oui |
+
+Le parcours public doit rester une expérience utile et autonome, mais très limitée. Il ne faut pas réintroduire implicitement les fonctionnalités privées.
