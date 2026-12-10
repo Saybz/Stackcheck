@@ -40,6 +40,12 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Chemin « Modifier » après succès (validé)
 **A — réafficher la saisie à la place des résultats (même page).** Après nouvelle analyse, les résultats reprennent la place. Pas de panneau/tiroir ni d’édition inline dans le succès.
 
+## État loading public v1 (validé)
+**A — remplacement immersif :** saisie cède la place à un loading dédié (marque + progression / statut), puis au succès. Pas de saisie figée ni d’overlay.
+
+## Barre différenciation expérience public v1 (validé, non optionnelle)
+Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique.
+
 ## Contrôles d’ajustement public v1 (validé)
 **A — uniquement sur succès, visibles près des résultats** (niveau / langue / complexité ; max deux après génération). Pas de pré-réglages sur empty.
 

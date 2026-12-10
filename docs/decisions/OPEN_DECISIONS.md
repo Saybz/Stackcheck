@@ -34,9 +34,13 @@
 
 **Chemin « Modifier » après succès : A — réafficher la saisie à la place des résultats (même page).** Validé le 2026-12-10. Après nouvelle analyse, les résultats reprennent la place. Pas de panneau/tiroir ni d’édition inline dans le succès. Voir `WORKSHOP_DECISIONS.md`.
 
+**État loading public v1 : A — remplacement immersif.** Validé le 2026-12-10. Saisie cède la place à un loading dédié (marque + progression / statut), puis au succès. Pas de saisie figée ni d’overlay. Voir `WORKSHOP_DECISIONS.md`.
+
+**Barre différenciation expérience public v1 (non optionnelle) :** se démarquer par la **qualité d’animation** et la **direction artistique** (expérience immersive, pas une UI d’outil générique). Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md` et `docs/design/ART_DIRECTION.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **composition de l’état loading pendant l’analyse** (premier plan immersif vs saisie figée / overlay). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **composition des états erreur d’analyse et budget épuisé** sous le modèle immersif (remplacement dédié vs retour saisie / overlay). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 

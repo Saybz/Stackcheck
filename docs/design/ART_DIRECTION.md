@@ -15,6 +15,9 @@ Une expérience humaine, douce, éditoriale, organique et minimaliste. Le candid
 - Privé : concentré, fonctionnel, calme.
 - ADN commun, intensité différente.
 
+## Barre différenciation public v1 (validé 2026-12-10, non optionnelle)
+Le parcours public v1 doit se démarquer par la **qualité d’animation** et la **direction artistique** : une **expérience immersive**, pas une UI d’outil générique. Aligné ateliers 85/100 (expressif aux transitions, discret pendant le travail, reduced motion). Ne justifie ni glow, ni glassmorphism, ni spectaculaire « IA ».
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
