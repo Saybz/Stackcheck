@@ -22,7 +22,7 @@ Le parcours public v1 doit se démarquer par la **qualité d’animation** et la
 Sur les états erreur d’analyse et budget épuisé (composition **A — plein plan immersif**) : **rassurer** ; **inviter à réessayer plus tard** ; voix **humaine** avec humour **léger et subtil** — maximiser l’humanisation, éviter le froid corporate. Ne justifie ni ironie mordante, ni humour qui minimise le problème, ni ton support automatisé.
 
 ## Secours utile budget + template (validé 2026-12-10)
-Quand un template est disponible : même plan immersif **A « secours utile »** — marque + message rassurant + prompt template copiable. Le ton reste rassurant ; les templates doivent couvrir un **large éventail de notions front-end**. Ne pas faire passer le secours pour un succès personnalisé.
+Quand un template est disponible : même plan immersif **A « secours utile »** — marque + message rassurant + prompt template copiable. **Présentation = A — prompt seul** (pas d’index scannable titres/objectifs). Le ton reste rassurant ; les templates doivent couvrir un **large éventail de notions front-end**. Ne pas faire passer le secours pour un succès personnalisé ni lui donner la même densité visuelle que le succès génératif.
 
 ## Pause rassurante budget sans template (validé 2026-12-10)
 Quand aucun template n’est disponible : plan immersif **A « pause rassurante »** — marque + message rassurant + CTA « réessayer plus tard » / revenir à la saisie — **sans** artefact copiable. Même barre ton (rassurer, voix humaine légère) ; pas de second canal « utile immédiatement ».

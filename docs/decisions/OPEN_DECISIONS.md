@@ -52,11 +52,13 @@
 
 **Portée du matching déterministe offre → templates : A — uniquement sur le fallback budget (« secours utile »).** Validé le 2026-12-10. Succès reste génératif (IA). Pas d’enrichissement succès via matching déterministe en v1. Voir `WORKSHOP_DECISIONS.md`.
 
+**Présentation du secours utile (budget + template) : A — prompt template seul (pas d’index scannable).** Validé le 2026-12-10. Marque + message rassurant + une copie du prompt ; l’index reste au succès génératif. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **index minimal éventuel sur le secours utile** (prompt template seul vs prompt + index scannable). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **comportement multi-match du matching déterministe sur le secours utile** (meilleur match auto vs liste de choix vs plusieurs prompts). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : détails d’algo de matching (seuils, multi-match UI) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : détails d’algo / seuils de matching (hors UI multi-match) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

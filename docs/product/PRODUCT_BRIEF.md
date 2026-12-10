@@ -52,6 +52,9 @@ Rassurer ; inviter à réessayer plus tard ; voix humaine avec humour léger et 
 ## Budget épuisé + template disponible (validé)
 **A — plan immersif « secours utile » :** marque + message rassurant + **prompt template copiable**. Pas un message seul, pas un succès dégradé.
 
+## Présentation du secours utile (validé)
+**A — prompt template seul (pas d’index scannable).** L’index reste au succès génératif.
+
 ## Budget épuisé sans template (validé)
 **A — plan immersif « pause rassurante » :** marque + message rassurant + CTA « réessayer plus tard » / revenir à la saisie — **sans** artefact copiable.
 
