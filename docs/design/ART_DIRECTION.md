@@ -39,6 +39,9 @@ Si aucun template n’atteint le seuil de pertinence : **même plan** que « auc
 ## Pack succès = B — 3 à 5 exercices (validé 2026-12-10)
 L’index scannable du succès doit **respirer** avec une longueur variable (3 à 5 lignes titres/objectifs) selon l’offre / les stacks — composition adaptative, pas une grille figée à 3 cases ni un mur à 2. Le prompt copié reste un seul bloc ; l’index n’est pas un catalogue.
 
+## Ajustement en cours = B — indicateur local (validé 2026-12-10)
+Pendant un recalcul d’ajustement, le **succès reste le plan principal** ; un indicateur **local** près des contrôles (pas un plein plan, pas un overlay) signale l’affinage. La transition doit rester discrète et lisible (reduced motion) — sentir un raffinement, pas un redémarrage.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

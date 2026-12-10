@@ -79,6 +79,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Contrôles d’ajustement public v1 (validé)
 **A — uniquement sur succès, visibles près des résultats** (niveau / langue / complexité ; max deux après génération). Pas de pré-réglages sur empty.
 
+## État UI pendant un ajustement sur le succès (validé)
+**B — succès reste visible + indicateur local** près des contrôles. Pas de loading immersif plein plan ni d’overlay.
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

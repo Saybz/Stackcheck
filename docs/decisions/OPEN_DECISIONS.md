@@ -60,9 +60,11 @@
 
 **Nombre d’exercices du pack succès génératif public v1 : B — 3 à 5 selon l’offre / les stacks.** Validé le 2026-12-10. Index + prompt C suivent ce nombre. Voir `WORKSHOP_DECISIONS.md`.
 
+**État UI pendant un ajustement sur le succès : B — succès reste visible + indicateur local.** Validé le 2026-12-10. Pas de loading immersif plein plan ni d’overlay. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **état UI pendant un ajustement (niveau / langue / complexité) sur le succès** (loading immersif plein plan vs indicateur local vs overlay). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **échec d’un ajustement sur le succès** (erreur immersif plein plan vs erreur locale près des contrôles vs toast / succès inchangé). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
