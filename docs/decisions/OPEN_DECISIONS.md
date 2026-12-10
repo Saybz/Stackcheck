@@ -28,9 +28,11 @@
 
 **Interaction du CTA « bientôt disponible » : B — feedback local au clic** (toast / inline). Validé le 2026-12-10. Aucune collecte email/waitlist, aucune navigation hors page. Voir `WORKSHOP_DECISIONS.md`.
 
+**Placement des contrôles d’ajustement (niveau / langue / complexité) : A — uniquement sur succès, visibles près des résultats.** Validé le 2026-12-10. Max deux après génération ; pas de pré-réglages sur empty. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **placement des contrôles d’ajustement** (niveau / langue / complexité — max deux après génération) sur la page outil unique. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **comportement de la zone de saisie (CV optionnel + offre) sur l’état succès** — résumé replié, saisie pleine, ou remplacée. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 

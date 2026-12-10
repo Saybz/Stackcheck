@@ -32,7 +32,10 @@ Devenir opérationnel. Démontrer ses compétences. Gagner en confiance.
 Séquençage / priorité : le simulateur reste le cœur produit, livré en second. L’amendement public v1 élargit le one-shot (CV optionnel + sorties enrichies) **sans** le confondre avec le privé.
 
 ## Composition public v1 (validé)
-**A — une seule page outil à états** : saisie et résultat sur la même composition (vide → chargement → succès / erreur / budget) ; ajustements niveau / langue / complexité sur place. Pas de multi-écrans ni de landing obligatoire en v1.
+**A — une seule page outil à états** : saisie et résultat sur la même composition (vide → chargement → succès / erreur / budget). Pas de multi-écrans ni de landing obligatoire en v1.
+
+## Contrôles d’ajustement public v1 (validé)
+**A — uniquement sur succès, visibles près des résultats** (niveau / langue / complexité ; max deux après génération). Pas de pré-réglages sur empty.
 
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
