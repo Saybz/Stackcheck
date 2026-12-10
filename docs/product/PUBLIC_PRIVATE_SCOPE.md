@@ -35,5 +35,8 @@ Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tab
 ## Premier viewport (validé 2026-12-10)
 **Marque + outil** immédiatement à l’état vide ; CV optionnel + collage d’offre.
 
+## Hiérarchie succès public v1 (validé 2026-12-10)
+**A — prompt multi-exercices d’abord, conseils ensuite (conditionnés au CV).** Artefact IDE en tête (copie en un clic) ; puis conseils. Avec CV : offre↔CV + conseils CV. Sans CV : conseils offre seule — pas de blocs CV vides.
+
 ## Amendement public v1 — tension documentée
 Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable.

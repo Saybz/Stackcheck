@@ -11,9 +11,12 @@ Ne pas confondre séquençage et périmètre : le simulateur reste le cœur prod
 - **B — vitrine éditoriale légère** : courte phrase + CTA secondaire discret.
 - **Premier viewport = marque + outil** (reco B confirmée).
 
+## Hiérarchie succès public v1 validée
+**A — prompt multi-exercices d’abord, conseils ensuite (conditionnés au CV)** (2026-12-10). Sans CV : conseils offre seule.
+
 ## Étape immédiate — cadrer puis designer le public v1
-1. Trancher le prochain arbitrage : **hiérarchie et conditionnement des trois sorties** (CV optionnel) — voir Project store `docs/next-framing-question.md`.
-2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; vitrine B discrète ; territoire DA public expressif/éditorial.
+1. Trancher le prochain arbitrage : **structure fine du prompt multi-exercices** — voir Project store `docs/next-framing-question.md`.
+2. Prototyper en Figma **la page outil unique** (états empty / loading / success / error / budget) : import CV optionnel + collage offre ; succès = prompt en tête puis conseils conditionnés ; vitrine B discrète ; territoire DA public expressif/éditorial.
 3. Couvrir les deux ajustements max (niveau, langue, complexité) **sur place**, et le fallback budget (template / indisponibilité).
 4. Extraire tokens/composants réellement nécessaires depuis cette page publique.
 5. Auditer le dépôt avant de figer stack/architecture pour la génération publique (provider, quotas, anti-abus). Traiter le CV comme donnée non fiable (prompt injection).

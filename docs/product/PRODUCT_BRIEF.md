@@ -40,6 +40,9 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## Premier viewport public v1 (validé)
 **Marque + outil** immédiatement à l’état vide.
 
+## Hiérarchie succès public v1 (validé)
+**A — prompt multi-exercices d’abord, conseils ensuite (conditionnés au CV).** Sans CV : conseils offre seule ; pas de blocs CV vides.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.

@@ -12,13 +12,15 @@
 
 **Amendement de périmètre public v1 (direction utilisateur, 2026-12-10) :** CV **optionnel** + offre ; analyse ; résultats = conseils offre↔CV + conseils CV + prompt d’environnement multi-exercices lié à l’offre. **Tension :** amende les ateliers 21/26 (« pas de CV »). Conservé : pas de compte, pas de stockage durable (sauf nouvelle direction), pas de ZIP, pas de simulation. Voir `WORKSHOP_DECISIONS.md` et §3.2 de `00_MASTER_CONTEXT.md`.
 
+**Hiérarchie succès public v1 : A — prompt multi-exercices d’abord, conseils ensuite (conditionnés au CV).** Validé le 2026-12-10. Sans CV : conseils offre seule ; pas de blocs CV vides. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **hiérarchie et conditionnement des trois sorties** sur l’état succès (CV optionnel). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **structure fine du prompt multi-exercices** (pack unique vs prompt + index vs prompts par exercice). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) :
 - Mémoire exacte du CV pendant la session (requête seule vs mémoire de session) — **pas de stockage durable** sauf direction contraire ; ne poser que si cela bloque.
-- Structure fine du prompt multi-exercices (format, nombre, granularité).
+- Ordre interne des deux blocs conseils quand un CV est fourni (offre↔CV puis CV, ou l’inverse).
 - Placement exact de la vitrine B selon les états.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
