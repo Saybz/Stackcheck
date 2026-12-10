@@ -1,8 +1,9 @@
-# Frontend Readiness Lab (Dryrun)
+# Stackcheck
 
-Dépôt public de framing / décisions produit pour le **Frontend Readiness Lab**.
+Dépôt public de framing / décisions produit pour **Stackcheck**.
 
-- **Codename interne :** Dryrun (et historiquement Devly — nom de travail non validé comme marque)
+- **Produit / dépôt :** Stackcheck (`Saybz/Stackcheck`)
+- **Noms de travail antérieurs :** Frontend Readiness Lab, Dryrun, Devly (interne — pas une marque validée)
 - **Contenu :** passation Product Discovery (ateliers 01–103), contraintes UX/DA/sécurité/IA, instructions agents Cursor
 - **Hors périmètre de ce dépôt pour l’instant :** implémentation de l’application produit
 
@@ -28,7 +29,7 @@ En cas de contradiction, ne pas choisir silencieusement : signaler le conflit, c
 
 ## Important
 
-- Le nom **Devly** est un nom de travail interne, pas une marque validée.
+- **Stackcheck** est le nom produit/dépôt actuel. Les mentions **Devly**, **Dryrun** ou **Frontend Readiness Lab** dans les journaux d’ateliers sont historiques.
 - Le produit n’est pas une certification reconnue et ne garantit pas un recrutement.
 - Le périmètre MVP privé est personnel, utilisé initialement par une seule personne.
 - Le parcours public est volontairement très limité : une offre d’emploi → un prompt pour IDE externe + des conseils ciblés. Aucun compte, CV, ZIP ou entretien public dans ce parcours.

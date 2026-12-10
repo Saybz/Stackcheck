@@ -1,6 +1,7 @@
 {
-  "title": "Frontend Readiness Lab — Cursor Handoff Pack (Dryrun)",
-  "repository": "Saybz/Dryrun",
+  "title": "Stackcheck — Cursor Handoff Pack",
+  "repository": "Saybz/Stackcheck",
+  "prior_working_names": ["Frontend Readiness Lab", "Dryrun", "Devly"],
   "workshops_covered": "01-103",
   "last_validated_decision": "Interview layout C (adaptive) + support panel C (contextual adaptive presence)",
   "next_open_decision": "None for interview support panel; see OPEN_DECISIONS.md for non-blocking items",

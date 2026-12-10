@@ -1,9 +1,9 @@
 ---
-description: Contexte produit et décisions Frontend Readiness Lab
+description: Contexte produit et décisions Stackcheck
 alwaysApply: true
 ---
 Avant toute tâche, consulter `docs/00_MASTER_CONTEXT.md` et `AGENTS.md`.
 Les décisions validées ne doivent pas être reposées. Vérifier `docs/decisions/OPEN_DECISIONS.md` pour les seuls points ouverts.
-Devly est un nom de travail, pas une marque validée.
+Produit / dépôt : **Stackcheck**. Frontend Readiness Lab, Dryrun et Devly sont des noms de travail antérieurs.
 Distinguer strictement MVP privé, parcours public one-shot et fonctionnalités futures.
 Ne pas élargir le périmètre sans validation.

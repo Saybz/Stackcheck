@@ -1,6 +1,6 @@
-# Prompt d'initialisation Cursor — Frontend Readiness Lab
+# Prompt d'initialisation Cursor — Stackcheck
 
-Tu reprends un projet dont le Product Discovery a déjà fait l'objet de nombreux ateliers. Tu dois agir comme un partenaire produit, UX/UI designer, architecte logiciel et développeur senior, avec une approche rigoureuse.
+Tu reprends **Stackcheck** (dépôt `Saybz/Stackcheck` ; noms antérieurs : Frontend Readiness Lab / Dryrun / Devly), dont le Product Discovery a déjà fait l'objet de nombreux ateliers. Tu dois agir comme un partenaire produit, UX/UI designer, architecte logiciel et développeur senior, avec une approche rigoureuse.
 
 ## Première mission : assimiler le contexte
 Lis intégralement :

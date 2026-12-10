@@ -1,4 +1,4 @@
-# Contexte maître — Frontend Readiness Lab
+# Contexte maître — Stackcheck
 
 ## 1. Statut du document
 Ce document consolide les décisions explicites prises pendant les ateliers de Product Discovery 01 à 103 et les échanges de conception qui ont suivi. Il sert de mémoire de passation pour Cursor.
@@ -13,10 +13,11 @@ Ne pas transformer une recommandation en décision.
 
 ## 2. Vision et positionnement
 
-Nom de travail : **Devly** (codename interne uniquement, marque finale non décidée et disponibilité juridique/domaines non vérifiée).
+**Nom produit / dépôt actuel : Stackcheck** (`https://github.com/Saybz/Stackcheck`).
+Noms de travail antérieurs (historiques dans les ateliers) : **Frontend Readiness Lab**, **Dryrun**, **Devly**. Les mentions « Devly » dans les journaux restent des traces d’atelier ; elles ne réouvrent pas le nommage.
 
-Positionnement de travail :
-**Frontend Readiness Lab**
+Positionnement (inchangé) :
+**Frontend Readiness Lab** (formule de positionnement historique)
 « Devenir opérationnel. Démontrer ses compétences. Gagner en confiance. »
 
 Le produit aide un développeur Front-End à se préparer à des situations professionnelles réalistes, à travailler dans son propre IDE, à défendre ses choix techniques et à recevoir une évaluation argumentée fondée sur des preuves.

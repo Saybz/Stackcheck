@@ -5,7 +5,7 @@
 Le comportement du panneau de support technique (ex-O1) est **validé** : **C — présence contextuelle adaptative**. Voir `WORKSHOP_DECISIONS.md`.
 
 ## Autres éléments à ne pas surinterpréter
-- Nom public final et disponibilité juridique de Devly : non décidés.
+- Nom produit/dépôt actuel : **Stackcheck**. Disponibilité juridique / marque / domaines : à vérifier si besoin ; les anciens noms (Frontend Readiness Lab, Dryrun, Devly) restent historiques.
 - Palette avec valeurs hexadécimales, polices exactes et tokens finaux : pas encore figés.
 - Les deux captures Figma ont été vues dans la conversation d'origine, mais ne sont pas incluses automatiquement dans ce pack. Les importer dans le fichier Figma ou le dépôt pour une référence visuelle persistante.
 - Viewport exact de référence proposé à 1440 px, à confirmer si utile.

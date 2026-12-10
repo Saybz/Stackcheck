@@ -1,4 +1,6 @@
-# Product Brief — Frontend Readiness Lab
+# Product Brief — Stackcheck
+
+Noms de travail antérieurs : Frontend Readiness Lab, Dryrun, Devly.
 
 ## Problème
 Les développeurs Front-End qui préparent une candidature ont besoin de savoir s'ils sont réellement capables d'assumer les situations professionnelles décrites dans une offre, pas seulement de mémoriser des réponses d'entretien.
