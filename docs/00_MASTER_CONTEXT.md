@@ -67,6 +67,7 @@ Le prompt comprend contexte, objectifs, contraintes techniques, bonnes pratiques
 L'assistant de l'IDE est invité à agir comme mentor : expliquer, guider et donner des indices progressifs, sans livrer spontanément la solution complète. Ce comportement n'est pas techniquement garanti par Devly.
 Les conseils indiquent l'importance du sujet, ce qu'il faut maîtriser concrètement et pourquoi c'est pertinent pour l'offre.
 Résultat sur une seule page, prompt en premier, conseils ensuite, copie en un clic.
+**VALIDÉ (2026-12-10) — composition v1 = A :** une seule page outil à états (vide → chargement → succès / erreur / budget) ; saisie de l’offre et résultat cohabitent sur la même composition ; les ajustements (niveau, langue, complexité) se font sur place. Pas de parcours multi-écrans ni de landing éditoriale obligatoire en v1.
 Détection de la langue de l'offre, avec possibilité de la modifier avant génération. Le niveau est détecté ; si absent, l'absence doit être indiquée, pas inventée.
 Longueur du prompt adaptée à la complexité.
 Génération initiale + maximum deux ajustements simples (niveau, langue, complexité), sans conversation libre. Réutiliser les données extraites et ne recalculer que la partie affectée lorsque possible.
@@ -320,7 +321,7 @@ Validation initiale des écrans par l'utilisateur seul ; cela ne prouve pas l'ut
 ## 16. Écran de référence Figma — état actuel
 Outil principal choisi : **Figma**, pour la maturité de l'écosystème et la qualité du workflow. La priorité est une proposition IA pertinente par rapport au brief, puis une revue humaine détaillée.
 Méthode : prototypes progressifs. Créer une base visuelle, concevoir un écran représentatif, faire évoluer le design system à partir du cas réel, puis étendre. Ne pas construire une bibliothèque abstraite avant d'avoir validé des écrans concrets.
-**Séquençage design (validé 2026-12-10) :** prototyper d’abord les écrans du **parcours public v1** ; reprendre le workspace d’entretien privé ensuite. Les paragraphes suivants documentent l’état acquis du workspace privé pour y revenir sans revalider.
+**Séquençage design (validé 2026-12-10) :** prototyper d’abord le **parcours public v1** ; reprendre le workspace d’entretien privé ensuite. **Composition public v1 validée = A — une seule page outil à états** (saisie + résultat + ajustements sur place). Les paragraphes suivants documentent l’état acquis du workspace privé pour y revenir sans revalider.
 Premier écran privé (quand on y revient) : **interface d'entretien, conversation en cours**.
 Deux variantes générées :
 - Variante 1 : composition éditoriale, titre « L'entretien technique », interlocutrice Camille, question très visible, code sombre à droite. Bonne hiérarchie conversationnelle, mais titre trop dominant, zone de réponse trop réduite, audio présent à tort.

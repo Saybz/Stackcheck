@@ -24,3 +24,6 @@ Le parcours public doit rester une expérience utile et autonome, mais très lim
 
 ## Ordre de livraison (validé 2026-12-10)
 Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tableau de capacités reste la référence de périmètre ; seul l’ordre de construction change.
+
+## Composition public v1 (validé 2026-12-10)
+**A — une seule page outil à états** : offre + prompt + conseils sur la même page, avec états et ajustements in-place. Ne pas introduire une landing ou un parcours multi-écrans comme exigence v1.

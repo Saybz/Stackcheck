@@ -31,6 +31,9 @@ Devenir opérationnel. Démontrer ses compétences. Gagner en confiance.
 
 Séquençage / priorité uniquement : les frontières public vs privé ne changent pas. Le simulateur reste le cœur produit, livré en second.
 
+## Composition public v1 (validé)
+**A — une seule page outil à états** : saisie et résultat sur la même composition (vide → chargement → succès / erreur / budget) ; ajustements niveau / langue / complexité sur place. Pas de multi-écrans ni de landing obligatoire en v1.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.
