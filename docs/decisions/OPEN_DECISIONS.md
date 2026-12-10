@@ -26,11 +26,13 @@
 
 **Mémoire du CV optionnel pendant la session publique : B — mémoire de session navigateur.** Validé le 2026-12-10. CV disponible pour les ajustements jusqu’à fermeture d’onglet / rechargement ; **pas de stockage durable**. Voir `WORKSHOP_DECISIONS.md`.
 
+**Interaction du CTA « bientôt disponible » : B — feedback local au clic** (toast / inline). Validé le 2026-12-10. Aucune collecte email/waitlist, aucune navigation hors page. Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **interaction exacte du CTA « bientôt disponible »** (libellé seul vs feedback local vs collecte d’intérêt). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **placement des contrôles d’ajustement** (niveau / langue / complexité — max deux après génération) sur la page outil unique. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : aucun autre arbitrage UX public v1 immédiat ; tokens / provider / sandbox / Figma privé restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

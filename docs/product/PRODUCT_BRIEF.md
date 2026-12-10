@@ -61,6 +61,9 @@ Exercices **utiles, cohérents et pertinents** à l’offre et aux stacks demand
 ## Mémoire du CV optionnel (validé)
 **B — mémoire de session navigateur** : disponible pour les ajustements jusqu’à fermeture d’onglet / rechargement ; **pas de stockage durable**.
 
+## Interaction CTA « bientôt disponible » (validé)
+**B — feedback local au clic** (toast / inline) ; pas d’email, waitlist ni navigation hors page.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.

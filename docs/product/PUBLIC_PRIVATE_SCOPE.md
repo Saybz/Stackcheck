@@ -56,5 +56,8 @@ Les exercices doivent être **utiles, cohérents et pertinents** à l’offre d�
 ## Mémoire du CV optionnel pendant la session (validé 2026-12-10)
 **B — mémoire de session navigateur** : le CV reste disponible pour les ajustements sur place ; **effacé à la fermeture d’onglet / au rechargement**. Ce n’est **pas** un stockage durable (pas de profil, pas de localStorage persistant, pas de TTL serveur).
 
+## Interaction du CTA « bientôt disponible » (validé 2026-12-10)
+**B — feedback local au clic** (toast / inline) confirmant que le simulateur arrive bientôt. **Pas** de collecte email / waitlist, **pas** de navigation hors page, **pas** d’accès live au MVP privé.
+
 ## Amendement public v1 — tension documentée
-Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable.
+Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable. Les briefs complets dans le prompt (C) ne font pas du public un catalogue d’exercices. La mémoire de session B ne crée pas non plus de conservation durable. Le feedback local B du CTA ne crée ni waitlist ni navigation.
