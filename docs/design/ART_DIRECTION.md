@@ -54,6 +54,9 @@ Après Modifier → nouvelle analyse réussie : le quota repasse à deux **seule
 ## Égalité offre / CV = B — normalisation légère (validé 2026-12-10)
 La règle « changé » est **déterministe et invisible** (trim + collapse whitespace) : pas de badge UI, pas de score de similarité affiché. Si un message explique pourquoi le quota n’est pas remis, rester dans la **zone locale** déjà validée (calme, lisible) — pas de panneau technique ni de jargon « hash / fingerprint ».
 
+## Mêmes entrées après Modifier = B — bloquer ; succès + message local (validé 2026-12-10)
+Pas de loading ni de re-génération : le **succès précédent** reste ; un **message local** (même esprit que quota / erreur locale) dit calmement que rien n’a changé. Pas de dialog de confirmation ni de second tirage à entrées égales. Ton lisible, reduced motion — la limite se lit sans quitter le succès.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

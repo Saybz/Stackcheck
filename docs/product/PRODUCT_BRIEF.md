@@ -94,6 +94,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Critère d’égalité offre / CV pour la remise du quota C (validé)
 **B — comparaison normalisée légère** (trim + collapse whitespace). Pas A (stricte) ni C (sémantique / empreinte).
 
+## Modifier → analyse avec offre/CV inchangés (validé)
+**B — bloquer ; garder le succès précédent + message local.** Pas de nouvelle analyse ; succès précédent conservé ; message local (esprit quota/erreur locale). Pas A (re-tirage) ni C (confirmation).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
