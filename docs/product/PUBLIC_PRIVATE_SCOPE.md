@@ -1,32 +1,39 @@
 # Périmètres public et privé
 
-| Capacité | Privé MVP | Public one-shot | Futur |
+| Capacité | Privé MVP | Public one-shot (v1 amendé) | Futur |
 |---|---:|---:|---:|
 | Coller une offre | Oui | Oui | Oui |
-| Analyse approfondie de l'offre | Oui | Non | Oui |
+| Import CV | Oui (profil + versions) | **Optionnel** (amendement 2026-12-10) | Oui |
+| Analyse approfondie de l'offre | Oui | Conseils offre↔CV (si CV) / ciblés | Oui |
 | Recherche externe | Oui, contrôlée | Non ou minimale selon budget | Oui |
-| Diagnostic de préparation | Oui | Conseils ciblés simples | Oui |
-| CV de base et versions par candidature | Oui | Non | Oui |
+| Diagnostic de préparation | Oui | Conseils ciblés (offre↔CV, CV) | Oui |
+| CV de base et versions par candidature | Oui | Non (pas de profil ni versions) | Oui |
 | Simulation technique | Oui | Non | Oui |
-| Prompt IDE externe | Oui | Oui | Oui |
+| Prompt IDE / environnement d’exercices | Oui (mission) | Oui — **prompt multi-exercices** lié à l’offre | Oui |
 | Import projet ZIP | Oui | Non | Oui |
 | Sandbox / tests | Oui, isolé | Non | Oui |
 | Rapport complet | Oui | Non | Oui |
 | Profil de compétences | Oui | Non | Oui |
 | Objectifs personnalisés | Oui | Non | Oui |
-| Exercices ciblés | Oui | Non | Oui |
+| Exercices ciblés (banque / post-sim) | Oui | Non — le public génère un **prompt** multi-exercices, pas une banque ni un catalogue | Oui |
 | Compte utilisateur | Oui | Non | Oui |
-| Conservation de données | Oui | Non par défaut | Oui |
+| Conservation de données | Oui | Non par défaut (pas de stockage durable) | Oui |
 | BYOK | Non au MVP | Non | Oui |
 | Contribution volontaire | Opt-in séparé | Opt-in séparé si proposé | Oui |
 
-Le parcours public doit rester une expérience utile et autonome, mais très limitée. Il ne faut pas réintroduire implicitement les fonctionnalités privées.
+Le parcours public doit rester une expérience utile et autonome. L’amendement 2026-12-10 (CV optionnel + conseils CV + prompt multi-exercices) **ne réintroduit pas** le simulateur, le ZIP, le compte ni le stockage durable.
 
 ## Ordre de livraison (validé 2026-12-10)
 Livrer d’abord le **public one-shot comme v1**, puis le **MVP privé**. Ce tableau de capacités reste la référence de périmètre ; seul l’ordre de construction change.
 
 ## Composition public v1 (validé 2026-12-10)
-**A — une seule page outil à états** : offre + prompt + conseils sur la même page, avec états et ajustements in-place. Ne pas introduire une landing ou un parcours multi-écrans comme exigence v1.
+**A — une seule page outil à états** : saisie + analyse + résultats sur la même page, avec états et ajustements in-place. Ne pas introduire une landing ou un parcours multi-écrans comme exigence v1.
 
 ## Vitrine du simulateur privé (validé 2026-12-10)
 **B — présence éditoriale légère** sur la page outil publique : courte phrase + CTA secondaire discret. Pas de bloc marketing dédié ; le public reste utile seul (atelier 37) sans se transformer en landing du privé.
+
+## Premier viewport (validé 2026-12-10)
+**Marque + outil** immédiatement à l’état vide ; CV optionnel + collage d’offre.
+
+## Amendement public v1 — tension documentée
+Les ateliers 21/26 (« pas de CV » sur le public) sont **amendés** pour le v1 par direction utilisateur. Ne pas réappliquer l’ancienne règle par inertie ; ne pas inventer de compte ni de conservation durable.

@@ -58,23 +58,24 @@ Initialement usage personnel, par un seul utilisateur, déployé sur VPS. Le com
 Une seule simulation active à la fois ; elle peut être reprise ou annulée. Les simulations terminées restent dans l'historique.
 
 ### 3.2 Parcours public — outil one-shot
-Aucun compte et aucune conservation des données par défaut. Parcours strict :
-1. coller une offre d'emploi ;
-2. générer un prompt contextualisé à copier dans un IDE externe ;
-3. afficher des conseils ciblés sur les compétences et sujets à maîtriser.
+Aucun compte et **aucune conservation durable des données** par défaut (sauf nouvelle direction explicite).
 
-Le prompt comprend contexte, objectifs, contraintes techniques, bonnes pratiques et critères d'acceptation. Il prépare l'environnement mais ne réalise pas la fonctionnalité.
-L'assistant de l'IDE est invité à agir comme mentor : expliquer, guider et donner des indices progressifs, sans livrer spontanément la solution complète. Ce comportement n'est pas techniquement garanti par Devly.
-Les conseils indiquent l'importance du sujet, ce qu'il faut maîtriser concrètement et pourquoi c'est pertinent pour l'offre.
-Résultat sur une seule page, prompt en premier, conseils ensuite, copie en un clic.
-**VALIDÉ (2026-12-10) — composition v1 = A :** une seule page outil à états (vide → chargement → succès / erreur / budget) ; saisie de l’offre et résultat cohabitent sur la même composition ; les ajustements (niveau, langue, complexité) se font sur place. Pas de parcours multi-écrans ni de landing éditoriale obligatoire en v1.
+**VALIDÉ (2026-12-10) — amendement de périmètre public v1 (direction utilisateur) :**
+1. **État vide / premier viewport :** marque + outil immédiatement (composition marque + outil ; reco B antérieure validée). L’utilisateur peut **optionnellement importer un CV** et **coller une offre d’emploi**.
+2. **Analyse en cours.**
+3. **Résultats** qui incluent :
+   - conseils sur l’offre **relativement au CV** ;
+   - conseils sur le **CV** ;
+   - génération d’un **prompt** pour configurer un **environnement d’exercices** lié à l’offre — **plusieurs exercices** couvrant des notions adaptées.
+
+**Tension avec l’historique d’atelier :** les ateliers 21/26 et le libellé « pas de CV / pas de catalogue d’exercices » sur le public sont **explicitement amendés** pour ce public v1. Ne pas réappliquer l’ancienne règle « aucun CV » par inertie. Ce qui reste inchangé : pas de compte, pas de stockage durable (sauf nouvelle direction), pas de ZIP, pas de simulation d’entretien, pas d’exécution de code côté public.
+
+**VALIDÉ (2026-12-10) — composition v1 = A :** une seule page outil à états (vide → chargement → succès / erreur / budget) ; saisie et résultats cohabitent sur la même composition ; les ajustements (niveau, langue, complexité) se font sur place. Pas de parcours multi-écrans ni de landing éditoriale obligatoire en v1.
 **VALIDÉ (2026-12-10) — vitrine v1 = B :** présence éditoriale légère du simulateur privé (courte phrase + CTA secondaire discret) ; pas de bloc marketing dédié.
-Détection de la langue de l'offre, avec possibilité de la modifier avant génération. Le niveau est détecté ; si absent, l'absence doit être indiquée, pas inventée.
-Longueur du prompt adaptée à la complexité.
-Génération initiale + maximum deux ajustements simples (niveau, langue, complexité), sans conversation libre. Réutiliser les données extraites et ne recalculer que la partie affectée lorsque possible.
-Pas de CV, pas de ZIP, pas de simulation d'entretien, pas de stockage, pas de compte, pas de catalogue d'exercices dans ce parcours public.
-Limites individuelles et globales : rate limits IP, anti-bot léger, longueur maximale d'offre, quotas, budget quotidien global. Si le budget IA public est épuisé, utiliser un prompt statique basé sur un template si possible ; sinon afficher une indisponibilité claire.
-Aucun visiteur public ne peut importer un projet ou exécuter du code.
+**VALIDÉ (2026-12-10) — premier viewport = marque + outil.**
+
+Historique (ateliers 26–30, encore utile pour les garde-fous non amendés) : le prompt prépare un environnement (contexte, objectifs, contraintes, bonnes pratiques, critères) sans réaliser la fonctionnalité ; l’assistant IDE est invité à agir comme mentor progressif (comportement non garanti techniquement) ; détection langue / niveau sans invention ; génération initiale + max deux ajustements simples ; rate limits, anti-bot, quotas, budget journalier ; fallback template ou indisponibilité si budget épuisé. L’ordre exact des blocs résultat (prompt vs conseils) et le comportement si le CV optionnel est absent restent à cadrer — voir `OPEN_DECISIONS.md`.
+Aucun visiteur public ne peut importer un projet ZIP ou exécuter du code.
 
 ### 3.3 Utilisateurs communautaires / SaaS futur
 Évolution envisagée : comptes utilisateurs distincts, chaque utilisateur possède ses données. Possibilité BYOK (clé API personnelle) ultérieurement, stockée chiffrée côté serveur, jamais exposée au navigateur ni aux logs. L'architecture peut anticiper l'évolution sans construire le SaaS complet dans le MVP.
@@ -84,7 +85,7 @@ MVP : un seul fournisseur IA derrière une abstraction de provider. BYOK plus ta
 **VALIDÉ (2026-12-10) :** livrer d’abord l’expérience publique one-shot comme **v1**, puis construire le **MVP privé** ensuite.
 
 - Ce choix change la **priorité / le séquençage**, pas les frontières produit.
-- Public v1 = §3.2 (offre → prompt IDE + conseils ; pas de compte, pas de stockage, pas de ZIP).
+- Public v1 = §3.2 amendé (marque + outil ; CV optionnel + offre → analyse → conseils offre↔CV, conseils CV, prompt multi-exercices ; pas de compte, pas de stockage durable, pas de ZIP).
 - Privé = §3.1, après v1 public.
 - Le simulateur reste le cœur du produit ; il n’est simplement pas le premier livrable.
 - Ne pas rouvrir sans risque concret (dérive de périmètre, contradiction atelier, ou blocage technique majeur).

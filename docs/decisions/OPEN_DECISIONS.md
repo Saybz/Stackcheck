@@ -1,16 +1,25 @@
 # Points ouverts — ne pas confondre avec les décisions acquises
 
-## Séquençage, composition et vitrine public v1 (validés — ne pas rouvrir)
+## Séquençage, composition, vitrine et périmètre public v1 (validés — ne pas rouvrir)
 
-**Livraison : public one-shot en v1, puis MVP privé.** Validé le 2026-12-10. Ce n’est pas un changement de frontières produit. Voir `WORKSHOP_DECISIONS.md`.
+**Livraison : public one-shot en v1, puis MVP privé.** Validé le 2026-12-10. Voir `WORKSHOP_DECISIONS.md`.
 
-**Composition public v1 : A — une seule page outil à états.** Validé le 2026-12-10. Saisie + résultat (prompt puis conseils) + ajustements sur place ; états vide → chargement → succès / erreur / budget. Pas de parcours multi-écrans ni de landing obligatoire en v1.
+**Composition public v1 : A — une seule page outil à états.** Validé le 2026-12-10. Pas de parcours multi-écrans ni de landing obligatoire en v1.
 
-**Vitrine simulateur privé sur public v1 : B — présence éditoriale légère.** Validé le 2026-12-10. Courte phrase + CTA secondaire discret ; pas de bloc marketing dédié. Voir `WORKSHOP_DECISIONS.md`.
+**Vitrine simulateur privé sur public v1 : B — présence éditoriale légère.** Validé le 2026-12-10. Courte phrase + CTA secondaire discret ; pas de bloc marketing dédié.
+
+**Premier viewport / état vide : marque + outil.** Validé le 2026-12-10 (reco B antérieure confirmée).
+
+**Amendement de périmètre public v1 (direction utilisateur, 2026-12-10) :** CV **optionnel** + offre ; analyse ; résultats = conseils offre↔CV + conseils CV + prompt d’environnement multi-exercices lié à l’offre. **Tension :** amende les ateliers 21/26 (« pas de CV »). Conservé : pas de compte, pas de stockage durable (sauf nouvelle direction), pas de ZIP, pas de simulation. Voir `WORKSHOP_DECISIONS.md` et §3.2 de `00_MASTER_CONTEXT.md`.
 
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : hiérarchie visuelle fine de la page outil (marque / saisie / résultat) sous composition A + vitrine B. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **hiérarchie et conditionnement des trois sorties** sur l’état succès (CV optionnel). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+
+Reportés (non le prochain arbitrage unique) :
+- Mémoire exacte du CV pendant la session (requête seule vs mémoire de session) — **pas de stockage durable** sauf direction contraire ; ne poser que si cela bloque.
+- Structure fine du prompt multi-exercices (format, nombre, granularité).
+- Placement exact de la vitrine B selon les états.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

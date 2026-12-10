@@ -26,10 +26,10 @@ Devenir opérationnel. Démontrer ses compétences. Gagner en confiance.
 - Profil de compétences évolutif mais secondaire.
 
 ## Ordre de livraison (validé)
-1. **v1 — public one-shot** : coller une offre → prompt IDE contextualisé + conseils ciblés ; pas de compte, pas de stockage, pas de ZIP.
+1. **v1 — public one-shot** (périmètre amendé 2026-12-10) : marque + outil ; CV **optionnel** + offre → analyse → conseils offre↔CV, conseils CV, prompt d’environnement multi-exercices ; pas de compte, pas de stockage durable, pas de ZIP.
 2. **Ensuite — MVP privé** : simulateur technique, import ZIP, rapport, profil.
 
-Séquençage / priorité uniquement : les frontières public vs privé ne changent pas. Le simulateur reste le cœur produit, livré en second.
+Séquençage / priorité : le simulateur reste le cœur produit, livré en second. L’amendement public v1 élargit le one-shot (CV optionnel + sorties enrichies) **sans** le confondre avec le privé.
 
 ## Composition public v1 (validé)
 **A — une seule page outil à états** : saisie et résultat sur la même composition (vide → chargement → succès / erreur / budget) ; ajustements niveau / langue / complexité sur place. Pas de multi-écrans ni de landing obligatoire en v1.
@@ -37,10 +37,13 @@ Séquençage / priorité uniquement : les frontières public vs privé ne change
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
+## Premier viewport public v1 (validé)
+**Marque + outil** immédiatement à l’état vide.
+
 ## Non-objectifs MVP
 - Certification officielle.
 - Garantie d'embauche.
-- Catalogue libre d'exercices.
+- Catalogue libre d'exercices (le public v1 génère un **prompt** multi-exercices, pas une banque navigable).
 - Éditeur de code intégré complet.
 - CRM de recrutement.
 - Application mobile de codage.
@@ -48,8 +51,8 @@ Séquençage / priorité uniquement : les frontières public vs privé ne change
 - BYOK dès le premier MVP.
 - Analyse de ZIP dans le parcours public.
 - Voix au lancement.
-- Élargir le public v1 vers simulation, CV, compte ou stockage.
+- Élargir le public v1 vers simulation, compte ou **stockage durable** (le CV optionnel est **dans** le périmètre amendé ; pas de profil permanent ni de versions de candidature).
 
 ## Indicateur de réussite produit
-**Public v1 :** face à une offre, le candidat obtient rapidement un prompt IDE actionnable et des conseils ciblés (importance, maîtrise, pertinence), sans friction de compte.
+**Public v1 :** face à une offre (et un CV optionnel), le candidat obtient rapidement des conseils actionnables (offre↔CV, CV) et un prompt d’environnement multi-exercices, sans friction de compte ni conservation durable.
 **MVP privé (plus tard) :** le candidat comprend mieux ses capacités réelles face à une offre, sait ce qu'il doit améliorer, et peut justifier ses choix techniques avec des preuves concrètes.
