@@ -57,6 +57,9 @@ La règle « changé » est **déterministe et invisible** (trim + collapse whit
 ## Mêmes entrées après Modifier = B — bloquer ; succès + message local (validé 2026-12-10)
 Pas de loading ni de re-génération : le **succès précédent** reste ; un **message local** (même esprit que quota / erreur locale) dit calmement que rien n’a changé. Pas de dialog de confirmation ni de second tirage à entrées égales. Ton lisible, reduced motion — la limite se lit sans quitter le succès.
 
+## Affordance CTA analyse sur Modifier (inchangé) = B — désactivé + hint anticipé (validé 2026-12-10)
+Sur l’écran Modifier : tant que l’offre et le CV sont **inchangés** (égalité B), le CTA d’analyse est **visiblement désactivé** avec un **hint local anticipé** près du bouton (calme, lisible). Dès qu’une entrée change, le CTA se réactive sans spectacle. Cohérent avec quota épuisé B (contrôles désactivés) ; pas de « clic mort » ni de dialog de confirmation. Reduced motion.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

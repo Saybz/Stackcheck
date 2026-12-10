@@ -72,9 +72,11 @@
 
 **Modifier → analyse avec offre/CV inchangés (après égalité B) : B — bloquer ; garder le succès précédent + message local.** Validé le 2026-12-10. Pas de nouvelle analyse ; succès précédent conservé ; message local (esprit quota/erreur locale). Pas A (re-tirage autorisé) ni C (confirmation avant appel). Voir `WORKSHOP_DECISIONS.md`.
 
+**Affordance du CTA d’analyse sur Modifier (entrées inchangées) : B — CTA désactivé + hint local anticipé.** Validé le 2026-12-10. Tant que l’égalité B dit « inchangé », CTA désactivé + hint près du bouton ; réactivation dès qu’offre et/ou CV changent. Pas A (cliquable puis blocage) ni C (confirmation). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **affordance du CTA d’analyse sur Modifier tant que offre/CV sont inchangés (après blocage B)** (cliquable puis bloquer vs désactivé anticipé vs confirmation). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **quitter l’écran Modifier sans lancer une nouvelle analyse** (retour succès précédent vs pas de geste vs autre). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
