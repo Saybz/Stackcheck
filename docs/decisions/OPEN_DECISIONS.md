@@ -56,11 +56,13 @@
 
 **Comportement multi-match du matching déterministe (secours utile) : A — meilleur match auto (un seul prompt).** Validé le 2026-12-10. Si plusieurs templates matchent, choix silencieux du plus proche ; une seule copie ; pas de liste de choix. Voir `WORKSHOP_DECISIONS.md`.
 
+**Aucun match sous le seuil de pertinence : A — pause rassurante (comme « aucun template »).** Validé le 2026-12-10. Lib présente mais aucun template au-dessus du seuil → même plan pause (sans artefact) ; pas de template générique forcé ni de secours « match faible ». Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **comportement quand aucun template n’atteint un seuil de pertinence** (pause rassurante vs template générique forcé vs secours « match faible »). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **nombre cible d’exercices dans le prompt multi-exercices du succès public v1** (3 fixes vs 3–5 adaptatif vs 2 légers). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations hors ce seuil UX ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations (seuil UX clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

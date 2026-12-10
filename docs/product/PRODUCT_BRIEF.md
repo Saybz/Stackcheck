@@ -70,6 +70,9 @@ Quand une offre est collée : **préférer un matching déterministe** (mots-cl�
 ## Multi-match déterministe sur le secours utile (validé)
 **A — meilleur match auto (un seul prompt).** Choix silencieux du template le plus proche ; une seule copie ; pas de liste de choix ni de copies multiples.
 
+## Aucun match sous le seuil de pertinence (validé)
+**A — pause rassurante (comme « aucun template »).** Sans artefact copiable ; pas de template générique forcé ni de secours « match faible ».
+
 ## Barre différenciation expérience public v1 (validé, non optionnelle)
 Se démarquer par la **qualité d’animation** et la **direction artistique** : expérience immersive, pas une UI d’outil générique.
 

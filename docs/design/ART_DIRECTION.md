@@ -33,6 +33,9 @@ Le matching non-IA (mots-clés / règles vs lib FE) s’applique **uniquement** 
 ## Multi-match = A — meilleur match auto (validé 2026-12-10)
 Si plusieurs templates matchent : **un seul** prompt copiable (choix silencieux du plus proche). Pas de liste de choix ni de copies multiples — le plan secours reste calme et non catalogue.
 
+## Seuil aucun match = A — pause rassurante (validé 2026-12-10)
+Si aucun template n’atteint le seuil de pertinence : **même plan** que « aucun template » — marque + message rassurant + CTA réessayer / saisie, **sans** artefact. Pas de prompt générique ni de nuance « match faible » qui densifie le message.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
