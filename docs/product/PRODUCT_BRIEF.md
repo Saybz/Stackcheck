@@ -109,6 +109,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Placement du geste « Modifier » sur le succès (validé)
 **A — en tête des résultats / chrome du succès.** Escape hatch toujours visible sans scroll. Pas B (groupé avec ajustements) ni C (en bas après conseils).
 
+## Feedback après copie réussie du prompt (validé)
+**A — état du bouton seul.** « Copier » → « Copié » / check temporaire ; succès génératif et secours utile. Pas B (toast/inline) ni C (bouton + toast).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
