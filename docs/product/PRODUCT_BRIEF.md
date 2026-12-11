@@ -130,6 +130,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Import CV réussi si texte déjà présent (validé)
 **A — remplace systématiquement** sans confirmation ; **import prioritaire** — un import fichier explicite gagne toujours sur collage/édition déjà présents ; empty et Modifier. Pas B (confirmation si non vide) ni C (ne jamais écraser).
 
+## CTA d’analyse tant que l’offre est vide (validé)
+**B — CTA désactivé + hint local anticipé.** Tant que l’offre est vide après égalité B : CTA désactivé + hint près du bouton ; réactivation dès qu’offre non vide ; **CV reste optionnel** ; empty et Modifier. Pas A (cliquable puis message) ni C (erreur plein plan).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

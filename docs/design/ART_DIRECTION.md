@@ -90,6 +90,9 @@ Pendant l’extraction PDF/DOCX : **indicateur local** près du geste d’import
 ## Import CV réussi = A — remplace + import prioritaire (validé 2026-12-11)
 Quand l’extraction réussit : le texte extrait **remplace** la source de vérité **sans confirmation** — **import prioritaire** (fichier explicite gagne sur collage/édition). Pas de modal ni de second canal de confirm. Transition calme vers le texte mis à jour ; reduced motion.
 
+## CTA analyse si offre vide = B — désactivé + hint anticipé (validé 2026-12-11)
+Sur empty et Modifier : tant que l’offre est **vide** (égalité B), le CTA d’analyse est **visiblement désactivé** avec un **hint local anticipé** près du bouton (calme, lisible — inviter à coller une offre). Dès que l’offre est non vide, le CTA se réactive. **CV optionnel** : un CV vide ne grise pas le CTA. Cohérent avec Modifier CTA B ; pas de clic mort ni d’emprunt de l’erreur plein plan. Reduced motion.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
