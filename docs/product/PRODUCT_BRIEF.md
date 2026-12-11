@@ -127,6 +127,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## État UI pendant l’extraction d’un fichier CV (validé)
 **A — indicateur local près du geste d’import** ; empty / Modifier visibles ; import désactivé pendant l’extraction ; texte inchangé jusqu’au succès ou erreur A ; transition **immersive DA-cohérente** (pas spinner plat ; ne rouvre pas le loading plein plan). Pas B (figer zone CV) ni C (extraction silencieuse).
 
+## Import CV réussi si texte déjà présent (validé)
+**A — remplace systématiquement** sans confirmation ; **import prioritaire** — un import fichier explicite gagne toujours sur collage/édition déjà présents ; empty et Modifier. Pas B (confirmation si non vide) ni C (ne jamais écraser).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

@@ -87,6 +87,9 @@ Refus type/taille et échec d’extraction : **message local** près de « Impor
 ## Extraction fichier CV = A — indicateur local + transition DA (validé 2026-12-11)
 Pendant l’extraction PDF/DOCX : **indicateur local** près du geste d’import ; empty / Modifier restent visibles ; import désactivé ; texte inchangé jusqu’au résultat. La transition de l’indicateur doit être **immersive et cohérente à la DA** (même barre qualité animation + DA) — **pas** un spinner statique plat. **Ne pas** rejouer le loading immersif plein plan (réservé analyse / budget). Reduced motion.
 
+## Import CV réussi = A — remplace + import prioritaire (validé 2026-12-11)
+Quand l’extraction réussit : le texte extrait **remplace** la source de vérité **sans confirmation** — **import prioritaire** (fichier explicite gagne sur collage/édition). Pas de modal ni de second canal de confirm. Transition calme vers le texte mis à jour ; reduced motion.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

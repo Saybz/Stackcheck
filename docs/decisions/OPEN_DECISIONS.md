@@ -92,9 +92,11 @@
 
 **État UI pendant l’extraction d’un fichier CV (empty / Modifier) : A — indicateur local près du geste d’import.** Validé le 2026-12-11. Empty / Modifier visibles ; import désactivé pendant l’extraction ; texte inchangé jusqu’au succès ou erreur A. Transition **immersive DA-cohérente** sur l’indicateur local (pas spinner plat) — **ne rouvre pas** le loading plein plan A. Pas B (figer zone CV) ni C (extraction silencieuse). Voir `WORKSHOP_DECISIONS.md`.
 
+**Import CV réussi si texte déjà présent (empty / Modifier) : A — remplace systématiquement.** Validé le 2026-12-11. Texte extrait écrase sans confirmation. **Import prioritaire** : un import fichier explicite gagne toujours sur collage/édition déjà présents. Pas B (confirmation si non vide) ni C (ne jamais écraser). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **import réussi si texte CV déjà présent (remplacement)** (empty / Modifier). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **affordance du CTA d’analyse tant que l’offre est vide** (empty / Modifier). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : plafond Mo exact (implémentation) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
