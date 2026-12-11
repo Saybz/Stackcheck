@@ -82,11 +82,13 @@
 
 **Feedback après copie réussie du prompt : A — état du bouton seul.** Validé le 2026-12-11. « Copier » → « Copié » / check temporaire ; succès génératif et secours utile. Pas B (toast/inline) ni C (bouton + toast). Voir `WORKSHOP_DECISIONS.md`.
 
+**Feedback après échec de copie du prompt : A — état d’échec sur le bouton seul.** Validé le 2026-12-11. « Impossible de copier » temporaire ; clic suivant = réessai ; succès génératif et secours utile. Pas B (toast/inline) ni C (bouton + toast). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **feedback après échec de copie du prompt** (succès génératif et secours utile). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **modalité d’apport du CV optionnel** (texte / fichier / les deux — empty / Modifier). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : modalité d’apport du CV optionnel ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

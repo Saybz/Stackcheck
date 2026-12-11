@@ -112,6 +112,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Feedback après copie réussie du prompt (validé)
 **A — état du bouton seul.** « Copier » → « Copié » / check temporaire ; succès génératif et secours utile. Pas B (toast/inline) ni C (bouton + toast).
 
+## Feedback après échec de copie du prompt (validé)
+**A — état d’échec sur le bouton seul.** « Impossible de copier » temporaire ; clic suivant = réessai ; succès génératif et secours utile. Pas B (toast/inline) ni C (bouton + toast).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

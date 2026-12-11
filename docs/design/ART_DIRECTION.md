@@ -72,6 +72,9 @@ Geste « Modifier » ancré **en tête des résultats / chrome du succès** — 
 ## Feedback copie réussie = A — état du bouton seul (validé 2026-12-11)
 Après une copie réussie du prompt (succès génératif **et** secours utile) : le contrôle « Copier » bascule temporairement en « Copié » / check — **sur le bouton seul**. Pas de toast / inline ni de double confirmation. Calme, collé à l’action primaire ; distinct du feedback vitrine B ; reduced motion.
 
+## Feedback échec copie = A — état d’échec sur le bouton seul (validé 2026-12-11)
+Si la copie échoue (succès génératif **et** secours utile) : le même contrôle bascule temporairement en « Impossible de copier » — **sur le bouton seul** ; le clic suivant réessaie. Pas de toast / inline ni de double signal. Symétrie avec le succès copie A ; calme ; reduced motion.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
