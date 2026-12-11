@@ -84,6 +84,9 @@ Textarea primaire ; geste secondaire « Importer un fichier » ; le fichier remp
 ## Erreur import CV = A — message local près du geste (validé 2026-12-11)
 Refus type/taille et échec d’extraction : **message local** près de « Importer un fichier » ; **texte déjà présent conservé** ; réessai possible. Pas de toast/bandeau ni de faux plein plan sur la zone CV. Cluster local calme ; reduced motion.
 
+## Extraction fichier CV = A — indicateur local + transition DA (validé 2026-12-11)
+Pendant l’extraction PDF/DOCX : **indicateur local** près du geste d’import ; empty / Modifier restent visibles ; import désactivé ; texte inchangé jusqu’au résultat. La transition de l’indicateur doit être **immersive et cohérente à la DA** (même barre qualité animation + DA) — **pas** un spinner statique plat. **Ne pas** rejouer le loading immersif plein plan (réservé analyse / budget). Reduced motion.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

@@ -124,6 +124,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Erreur import CV — refus type/taille + échec extraction (validé)
 **A — message local près du geste d’import** ; texte déjà présent conservé ; réessai possible ; empty et Modifier. Pas B (toast/bandeau) ni C (état d’erreur dédié / faux plein plan).
 
+## État UI pendant l’extraction d’un fichier CV (validé)
+**A — indicateur local près du geste d’import** ; empty / Modifier visibles ; import désactivé pendant l’extraction ; texte inchangé jusqu’au succès ou erreur A ; transition **immersive DA-cohérente** (pas spinner plat ; ne rouvre pas le loading plein plan). Pas B (figer zone CV) ni C (extraction silencieuse).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
