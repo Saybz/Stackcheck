@@ -121,6 +121,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Présentation UI des deux canaux CV (validé)
 **A — zone texte + geste secondaire « Importer un fichier »** ; fichier remplit la même source de vérité texte ; empty et Modifier. Pas B (deux zones) ni C (surface unifiée).
 
+## Erreur import CV — refus type/taille + échec extraction (validé)
+**A — message local près du geste d’import** ; texte déjà présent conservé ; réessai possible ; empty et Modifier. Pas B (toast/bandeau) ni C (état d’erreur dédié / faux plein plan).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
