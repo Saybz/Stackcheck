@@ -74,9 +74,11 @@
 
 **Affordance du CTA d’analyse sur Modifier (entrées inchangées) : B — CTA désactivé + hint local anticipé.** Validé le 2026-12-10. Tant que l’égalité B dit « inchangé », CTA désactivé + hint près du bouton ; réactivation dès qu’offre et/ou CV changent. Pas A (cliquable puis blocage) ni C (confirmation). Voir `WORKSHOP_DECISIONS.md`.
 
+**Quitter Modifier sans nouvelle analyse : A — geste « Annuler / Retour » qui réaffiche le succès précédent.** Validé le 2026-12-11. Contrôle secondaire ; transition immersive inverse ; éditions non analysées abandonnées. Pas B (pas de geste dédié) ni C (auto-retour). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **quitter l’écran Modifier sans lancer une nouvelle analyse** (retour succès précédent vs pas de geste vs autre). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **Annuler / Retour dirty — confirmer l’abandon des éditions ?** (immédiat vs confirm si dirty vs soft undo). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
 Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 

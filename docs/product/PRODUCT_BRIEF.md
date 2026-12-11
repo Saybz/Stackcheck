@@ -100,6 +100,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Affordance CTA analyse sur Modifier (entrées inchangées) (validé)
 **B — CTA désactivé + hint local anticipé.** Tant que l’égalité B dit « inchangé », CTA désactivé + hint près du bouton ; réactivation dès qu’offre et/ou CV changent. Pas A (cliquable puis blocage) ni C (confirmation).
 
+## Quitter Modifier sans nouvelle analyse (validé)
+**A — geste « Annuler / Retour » qui réaffiche le succès précédent.** Contrôle secondaire ; transition immersive inverse ; éditions non analysées abandonnées. Pas B (pas de geste dédié) ni C (auto-retour).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

@@ -60,6 +60,9 @@ Pas de loading ni de re-génération : le **succès précédent** reste ; un **m
 ## Affordance CTA analyse sur Modifier (inchangé) = B — désactivé + hint anticipé (validé 2026-12-10)
 Sur l’écran Modifier : tant que l’offre et le CV sont **inchangés** (égalité B), le CTA d’analyse est **visiblement désactivé** avec un **hint local anticipé** près du bouton (calme, lisible). Dès qu’une entrée change, le CTA se réactive sans spectacle. Cohérent avec quota épuisé B (contrôles désactivés) ; pas de « clic mort » ni de dialog de confirmation. Reduced motion.
 
+## Quitter Modifier sans analyse = A — Annuler / Retour → succès (validé 2026-12-11)
+Contrôle **secondaire** « Annuler / Retour » sur Modifier : **transition immersive inverse** vers le pack succès précédent (même page). Les éditions non analysées sont abandonnées — pas de magie temporelle ni d’auto-retour. Ton calme, reduced motion ; complète Modifier A sans second écran.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
