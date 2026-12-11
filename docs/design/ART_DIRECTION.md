@@ -76,7 +76,10 @@ Après une copie réussie du prompt (succès génératif **et** secours utile) :
 Si la copie échoue (succès génératif **et** secours utile) : le même contrôle bascule temporairement en « Impossible de copier » — **sur le bouton seul** ; le clic suivant réessaie. Pas de toast / inline ni de double signal. Symétrie avec le succès copie A ; calme ; reduced motion.
 
 ## Apport CV optionnel = C — coller et/ou fichier (validé 2026-12-11)
-Sur empty et Modifier : collage **et/ou** import PDF/DOCX (texte extrait) — **une** source de vérité texte. Chrome calme, pas de second modèle fichier ; pas de densification ZIP-like. Reduced motion ; la présentation exacte des deux canaux reste le prochain arbitrage Figma.
+Sur empty et Modifier : collage **et/ou** import PDF/DOCX (texte extrait) — **une** source de vérité texte. Chrome calme, pas de second modèle fichier ; pas de densification ZIP-like. Reduced motion.
+
+## Présentation canaux CV = A — zone texte + Importer secondaire (validé 2026-12-11)
+Textarea primaire ; geste secondaire « Importer un fichier » ; le fichier remplit le **même** texte. Empty / Modifier restent calmes — pas deux zones (B) ni surface dropzone unifiée (C). Hiérarchie claire pour un CV optionnel ; reduced motion.
 
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.

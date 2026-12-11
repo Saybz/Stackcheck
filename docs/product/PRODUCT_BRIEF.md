@@ -118,6 +118,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Apport du CV optionnel (validé)
 **C — coller et/ou fichier** (PDF/DOCX → texte) ; une seule source de vérité texte pour mémoire B / égalité B ; empty et Modifier. Pas A (texte seul) ni B (fichier seul).
 
+## Présentation UI des deux canaux CV (validé)
+**A — zone texte + geste secondaire « Importer un fichier »** ; fichier remplit la même source de vérité texte ; empty et Modifier. Pas B (deux zones) ni C (surface unifiée).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
