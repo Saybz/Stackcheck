@@ -66,6 +66,9 @@ Contrôle **secondaire** « Annuler / Retour » sur Modifier : **transition imme
 ## Annuler / Retour dirty = A — abandon immédiat (validé 2026-12-11)
 Même si l’offre et/ou le CV ont changé (égalité B) : **un geste, zéro modal** — retour immersif inverse ; brouillons perdus sans dialog ni toast « Reprendre ». Pas de friction de confirmation ; le pack succès précédent reste l’ancre. Reduced motion.
 
+## Placement Modifier sur succès = A — tête / chrome (validé 2026-12-11)
+Geste « Modifier » ancré **en tête des résultats / chrome du succès** — escape hatch **toujours visible sans scroll**. Pas de regroupement avec les contrôles d’ajustement ni d’enterrement en bas après les conseils. Distingue sortie d’état et affinage local ; chrome calme, reduced motion.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

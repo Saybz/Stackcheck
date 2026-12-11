@@ -106,6 +106,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Annuler / Retour dirty (validé)
 **A — abandon immédiat sans confirmation.** Même si dirty (égalité B = changé) : retour immersif inverse au succès précédent ; brouillons perdus sans dialog. Pas B (confirmation locale si dirty) ni C (soft undo / toast Reprendre).
 
+## Placement du geste « Modifier » sur le succès (validé)
+**A — en tête des résultats / chrome du succès.** Escape hatch toujours visible sans scroll. Pas B (groupé avec ajustements) ni C (en bas après conseils).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
