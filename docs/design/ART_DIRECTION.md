@@ -63,6 +63,9 @@ Sur l’écran Modifier : tant que l’offre et le CV sont **inchangés** (égal
 ## Quitter Modifier sans analyse = A — Annuler / Retour → succès (validé 2026-12-11)
 Contrôle **secondaire** « Annuler / Retour » sur Modifier : **transition immersive inverse** vers le pack succès précédent (même page). Les éditions non analysées sont abandonnées — pas de magie temporelle ni d’auto-retour. Ton calme, reduced motion ; complète Modifier A sans second écran.
 
+## Annuler / Retour dirty = A — abandon immédiat (validé 2026-12-11)
+Même si l’offre et/ou le CV ont changé (égalité B) : **un geste, zéro modal** — retour immersif inverse ; brouillons perdus sans dialog ni toast « Reprendre ». Pas de friction de confirmation ; le pack succès précédent reste l’ancre. Reduced motion.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

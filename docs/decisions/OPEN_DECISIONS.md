@@ -76,11 +76,13 @@
 
 **Quitter Modifier sans nouvelle analyse : A — geste « Annuler / Retour » qui réaffiche le succès précédent.** Validé le 2026-12-11. Contrôle secondaire ; transition immersive inverse ; éditions non analysées abandonnées. Pas B (pas de geste dédié) ni C (auto-retour). Voir `WORKSHOP_DECISIONS.md`.
 
+**Annuler / Retour dirty : A — abandon immédiat sans confirmation.** Validé le 2026-12-11. Même si dirty (égalité B = changé) : retour immersif inverse au succès précédent ; brouillons perdus sans dialog. Pas B (confirmation locale si dirty) ni C (soft undo / toast Reprendre). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **Annuler / Retour dirty — confirmer l’abandon des éditions ?** (immédiat vs confirm si dirty vs soft undo). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **placement du geste « Modifier » sur le succès** (tête/chrome vs près des ajustements vs en bas après conseils). Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : feedback après copie réussie du prompt ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

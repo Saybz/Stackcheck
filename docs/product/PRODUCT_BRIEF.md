@@ -103,6 +103,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Quitter Modifier sans nouvelle analyse (validé)
 **A — geste « Annuler / Retour » qui réaffiche le succès précédent.** Contrôle secondaire ; transition immersive inverse ; éditions non analysées abandonnées. Pas B (pas de geste dédié) ni C (auto-retour).
 
+## Annuler / Retour dirty (validé)
+**A — abandon immédiat sans confirmation.** Même si dirty (égalité B = changé) : retour immersif inverse au succès précédent ; brouillons perdus sans dialog. Pas B (confirmation locale si dirty) ni C (soft undo / toast Reprendre).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
