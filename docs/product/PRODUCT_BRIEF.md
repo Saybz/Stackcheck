@@ -145,6 +145,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Placement du geste « Ajouter un CV » (replié) (validé)
 **A — Entre offre et CTA (rangée compacte à l’emplacement CV).** Empty sans CV : offre → « Ajouter un CV » → CTA ; déplier → offre → CV → CTA. Empty et Modifier. Pas B (sous le CTA) ni C (chrome offre).
 
+## Re-collapse / clear CV déplié (validé)
+**A — Auto-repli si texte vidé (égalité B) + « Retirer » si texte présent** (efface + replie). Empty et Modifier. Pas B (Retirer seul ; zone vide reste ouverte) ni C (reste déplié pour la visite).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

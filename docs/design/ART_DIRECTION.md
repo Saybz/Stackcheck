@@ -103,7 +103,10 @@ Sur empty et Modifier : pile **offre → CV → CTA** ; pas de CTA entre offre e
 Sur empty et Modifier : CV **replié par défaut** (« Ajouter un CV ») ; **déplié** si texte déjà présent (mémoire session B / Modifier). Une fois déplié : pile offre → CV → CTA (canaux A). Pas de zone CV toujours ouverte ni de ligne compacte hybride. Fold calme, anti-dashboard ; reduced motion.
 
 ## Placement « Ajouter un CV » (replié) = A — entre offre et CTA (validé 2026-12-12)
-Sur empty et Modifier : geste replié en **rangée compacte à l’emplacement CV** entre offre et CTA ; pas sous le CTA ni dans le chrome offre. À l’expansion, la pile reste stable (offre → CV → CTA). Fold calme ; reduced motion. Re-collapse / clear = prochain cadrage.
+Sur empty et Modifier : geste replié en **rangée compacte à l’emplacement CV** entre offre et CTA ; pas sous le CTA ni dans le chrome offre. À l’expansion, la pile reste stable (offre → CV → CTA). Fold calme ; reduced motion.
+
+## Re-collapse / clear CV = A — auto-repli + Retirer (validé 2026-12-12)
+Sur empty et Modifier : texte CV **vidé** (égalité B) → **repli** automatique sur « Ajouter un CV » ; si texte présent : geste **« Retirer »** près de la zone (efface + replie). Pas de zone vide ouverte ni de CV resté déplié. Fold calme ; reduced motion. Microcopie / icône = maquette.
 
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
