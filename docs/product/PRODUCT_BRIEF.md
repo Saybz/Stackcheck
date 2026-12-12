@@ -43,6 +43,9 @@ Séquençage / priorité : le simulateur reste le cœur produit, livré en secon
 ## État loading public v1 (validé)
 **A — remplacement immersif :** saisie cède la place à un loading dédié (marque + progression / statut), puis au succès. Pas de saisie figée ni d’overlay.
 
+## Interruption pendant le loading immersif (validé)
+**B — Geste secondaire « Annuler ».** Abandonne l’analyse ; **retour saisie (empty)** si première analyse ; **retour succès précédent** si depuis Modifier ; pas de dialog. Pas A (pas d’interruption) ni C (Annuler seulement après délai).
+
 ## États erreur / budget public v1 (validé)
 **A — remplacement immersif dédié (plein plan) :** comme loading / succès (marque + message + action) ; erreur → réessayer / revenir à la saisie ; budget → « secours utile » (template) ou « pause rassurante » (sans template). Pas de retour saisie + bandeau ni d’overlay.
 

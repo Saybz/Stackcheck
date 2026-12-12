@@ -108,11 +108,13 @@
 
 **Disposition Annuler / CTA sur Modifier : A — Rangée bas de pile** (Annuler secondaire + CTA primaire côte à côte ; empty = CTA seul). Validé le 2026-12-12. Pas B (empilés) ni C (Annuler en tête). Voir `WORKSHOP_DECISIONS.md`.
 
+**Interruption pendant le loading immersif : B — Geste secondaire « Annuler ».** Validé le 2026-12-12. Abandonne l’analyse ; **retour saisie (empty)** si première analyse ; **retour succès précédent** si depuis Modifier ; pas de dialog. Pas A (pas d’interruption) ni C (Annuler seulement après délai). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **interruption pendant le loading immersif** (analyse en cours) — escape hatch sur le dernier plein plan avant Figma. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **disposition dual-actions erreur / pause** (Réessayer + Retour saisie) — chrome d’actions des plans immersifs avant Figma. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : disposition dual-actions erreur/pause (peut réutiliser rangée A en maquette) ; hauteurs / poids exacts / breakpoints / wrap mobile (maquette) ; plafond Mo exact (implémentation) ; seuil « offre trop courte » au-delà du vide (algo / impl) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : placement exact Annuler sur le plan loading (geste B clos ; peut suivre secondaire bas / maquette) ; hauteurs / poids exacts / breakpoints / wrap mobile (maquette) ; plafond Mo exact (implémentation) ; seuil « offre trop courte » au-delà du vide (algo / impl) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

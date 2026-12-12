@@ -111,6 +111,9 @@ Sur empty et Modifier : texte CV **vidé** (égalité B) → **repli** automatiq
 ## Disposition Annuler / CTA Modifier = A — rangée bas de pile (validé 2026-12-12)
 Sur Modifier : **Annuler** (secondaire) + **CTA** (primaire) **côte à côte** en bas de pile ; empty = CTA seul. Pas d’empilement vertical ni d’Annuler en tête. Cluster d’actions calme, lisible près du hint CTA B ; reduced motion. Wrap mobile = maquette.
 
+## Interruption loading immersif = B — Annuler secondaire (validé 2026-12-12)
+Sur le plan loading immersif : geste secondaire **« Annuler »** — abandon immédiat **sans dialog** ; retour saisie (empty) ou succès précédent selon l’origine. Escape hatch calme sur le plein plan ; reduced motion. Placement exact = maquette.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
