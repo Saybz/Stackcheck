@@ -139,6 +139,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Placement du CTA d’analyse (validé)
 **A — Après les deux champs** (offre → CV → CTA) sur empty et Modifier. Pas B (après offre avant CV) ni C (sticky).
 
+## Présence / disclosure du CV optionnel (validé)
+**B — Replié par défaut (« Ajouter un CV »), déplié si texte présent** (mémoire session B / Modifier). Une fois déplié : offre → CV → CTA. Empty et Modifier. Pas A (toujours visible) ni C (ligne compacte).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

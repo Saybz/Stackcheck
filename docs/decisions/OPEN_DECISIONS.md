@@ -100,11 +100,13 @@
 
 **Placement du CTA d’analyse (empty / Modifier) : A — Après les deux champs** (offre → CV → CTA). Validé le 2026-12-12. Pas B (après offre avant CV) ni C (sticky). Voir `WORKSHOP_DECISIONS.md`.
 
+**Présence / disclosure du CV optionnel (empty / Modifier) : B — Replié par défaut (« Ajouter un CV »), déplié si texte présent.** Validé le 2026-12-12. Une fois déplié : offre → CV → CTA. Pas A (toujours visible) ni C (ligne compacte). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **présence / disclosure du CV optionnel** (toujours visible secondaire vs replié par défaut) sur empty / Modifier — suite au placement CTA A. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **placement du geste « Ajouter un CV » (état replié)** vs offre / CTA sur empty / Modifier — suite à la disclosure B. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : hauteurs / poids exacts / breakpoints ; cluster relatif Annuler vs CTA (maquette) ; plafond Mo exact (implémentation) ; seuil « offre trop courte » au-delà du vide (algo / impl) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : re-collapse / clear CV ; hauteurs / poids exacts / breakpoints ; cluster relatif Annuler vs CTA (maquette) ; plafond Mo exact (implémentation) ; seuil « offre trop courte » au-delà du vide (algo / impl) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 
