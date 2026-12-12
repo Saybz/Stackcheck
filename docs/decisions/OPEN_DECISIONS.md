@@ -96,11 +96,13 @@
 
 **CTA d’analyse tant que l’offre est vide (empty / Modifier) : B — CTA désactivé + hint local anticipé.** Validé le 2026-12-11. Tant que l’offre est vide après égalité B : CTA désactivé + hint près du bouton ; réactivation dès qu’offre non vide ; **CV reste optionnel**. Pas A (cliquable puis message) ni C (erreur plein plan). Voir `WORKSHOP_DECISIONS.md`.
 
+**Hiérarchie visuelle offre / CV (empty / Modifier) : A — Offre d’abord (primaire), CV ensuite (secondaire).** Validé le 2026-12-12. Même ordre empty / Modifier. Pas B (CV d’abord) ni C (côte à côte, poids égal). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **ordre / hiérarchie visuelle des champs offre (requise) vs CV (optionnel)** sur empty / Modifier. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **placement du CTA d’analyse** par rapport à la pile offre (primaire) → CV (secondaire) sur empty / Modifier. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : plafond Mo exact (implémentation) ; seuil « offre trop courte » au-delà du vide (algo / impl) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : présentation détaillée du poids / hauteur CV (maquette) ; plafond Mo exact (implémentation) ; seuil « offre trop courte » au-delà du vide (algo / impl) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

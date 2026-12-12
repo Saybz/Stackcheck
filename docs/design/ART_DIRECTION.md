@@ -93,6 +93,9 @@ Quand l’extraction réussit : le texte extrait **remplace** la source de véri
 ## CTA analyse si offre vide = B — désactivé + hint anticipé (validé 2026-12-11)
 Sur empty et Modifier : tant que l’offre est **vide** (égalité B), le CTA d’analyse est **visiblement désactivé** avec un **hint local anticipé** près du bouton (calme, lisible — inviter à coller une offre). Dès que l’offre est non vide, le CTA se réactive. **CV optionnel** : un CV vide ne grise pas le CTA. Cohérent avec Modifier CTA B ; pas de clic mort ni d’emprunt de l’erreur plein plan. Reduced motion.
 
+## Hiérarchie visuelle offre / CV = A — offre primaire, CV secondaire (validé 2026-12-12)
+Sur empty et Modifier : **offre d’abord** (poids primaire), **CV ensuite** (secondaire / discret). Pas de CV en tête ni de colonnes à poids égal. Hiérarchie calme, anti-dashboard ; reduced motion. Hauteurs / breakpoints = maquette.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.

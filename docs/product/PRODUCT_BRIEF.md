@@ -133,6 +133,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## CTA d’analyse tant que l’offre est vide (validé)
 **B — CTA désactivé + hint local anticipé.** Tant que l’offre est vide après égalité B : CTA désactivé + hint près du bouton ; réactivation dès qu’offre non vide ; **CV reste optionnel** ; empty et Modifier. Pas A (cliquable puis message) ni C (erreur plein plan).
 
+## Hiérarchie visuelle offre / CV (validé)
+**A — Offre d’abord (primaire), CV ensuite (secondaire).** Même ordre empty / Modifier. Pas B (CV d’abord) ni C (côte à côte, poids égal).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
