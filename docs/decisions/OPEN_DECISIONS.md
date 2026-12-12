@@ -102,11 +102,13 @@
 
 **Présence / disclosure du CV optionnel (empty / Modifier) : B — Replié par défaut (« Ajouter un CV »), déplié si texte présent.** Validé le 2026-12-12. Une fois déplié : offre → CV → CTA. Pas A (toujours visible) ni C (ligne compacte). Voir `WORKSHOP_DECISIONS.md`.
 
+**Placement du geste « Ajouter un CV » (replié) (empty / Modifier) : A — Entre offre et CTA (rangée compacte à l’emplacement CV).** Validé le 2026-12-12. Empty sans CV : offre → « Ajouter un CV » → CTA ; déplier → offre → CV → CTA. Pas B (sous le CTA) ni C (chrome offre). Voir `WORKSHOP_DECISIONS.md`.
+
 ## Arbitrage UX immédiat (public v1)
 
-Prochain sujet de cadrage : **placement du geste « Ajouter un CV » (état replié)** vs offre / CTA sur empty / Modifier — suite à la disclosure B. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
+Prochain sujet de cadrage : **re-collapse / clear CV** sur empty / Modifier — suite à disclosure B + placement A. Voir `docs/next-framing-question.md` dans le Project store et `docs/roadmap/NEXT_STEPS.md`.
 
-Reportés (non le prochain arbitrage unique) : re-collapse / clear CV ; hauteurs / poids exacts / breakpoints ; cluster relatif Annuler vs CTA (maquette) ; plafond Mo exact (implémentation) ; seuil « offre trop courte » au-delà du vide (algo / impl) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
+Reportés (non le prochain arbitrage unique) : hauteurs / poids exacts / breakpoints ; cluster relatif Annuler vs CTA (maquette) ; plafond Mo exact (implémentation) ; seuil « offre trop courte » au-delà du vide (algo / impl) ; détails techniques d’algo / pondérations / règle exacte 3 vs 4 vs 5 (seuil UX et fourchette B clos) ; tokens / provider / sandbox / Figma privé / marque-domaines restent hors de ce tour.
 
 L’itération Figma du workspace d’entretien privé (base visuelle variante 1 / 2 / recomposition ; reco historique A) reste **reportée** : les écrans publics v1 sont distincts.
 

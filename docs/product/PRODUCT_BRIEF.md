@@ -142,6 +142,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Présence / disclosure du CV optionnel (validé)
 **B — Replié par défaut (« Ajouter un CV »), déplié si texte présent** (mémoire session B / Modifier). Une fois déplié : offre → CV → CTA. Empty et Modifier. Pas A (toujours visible) ni C (ligne compacte).
 
+## Placement du geste « Ajouter un CV » (replié) (validé)
+**A — Entre offre et CTA (rangée compacte à l’emplacement CV).** Empty sans CV : offre → « Ajouter un CV » → CTA ; déplier → offre → CV → CTA. Empty et Modifier. Pas B (sous le CTA) ni C (chrome offre).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 
