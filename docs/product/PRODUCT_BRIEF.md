@@ -136,6 +136,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 ## Hiérarchie visuelle offre / CV (validé)
 **A — Offre d’abord (primaire), CV ensuite (secondaire).** Même ordre empty / Modifier. Pas B (CV d’abord) ni C (côte à côte, poids égal).
 
+## Placement du CTA d’analyse (validé)
+**A — Après les deux champs** (offre → CV → CTA) sur empty et Modifier. Pas B (après offre avant CV) ni C (sticky).
+
 ## Vitrine public v1 (validé)
 **B — présence éditoriale légère** : courte phrase + CTA secondaire discret vers le simulateur privé ; pas de section marketing dédiée sur la page outil.
 

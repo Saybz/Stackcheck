@@ -6,6 +6,7 @@
 | Import CV | Oui (profil + versions) | **Optionnel — C** (coller et/ou fichier PDF/DOCX → texte) ; **UI A** (zone texte + Importer secondaire) ; **erreur import A** (message local ; texte conservé) ; **écrasement A + import prioritaire** (2026-12-11) | Oui |
 | CTA analyse si offre vide | — | **B** — désactivé + hint anticipé ; CV optionnel (2026-12-11) | — |
 | Hiérarchie visuelle offre / CV | — | **A** — offre primaire, CV secondaire ; même ordre empty/Modifier (2026-12-12) | — |
+| Placement CTA analyse | — | **A** — après les deux champs (offre → CV → CTA) ; empty/Modifier (2026-12-12) | — |
 | Analyse approfondie de l'offre | Oui | Conseils offre↔CV (si CV) / ciblés | Oui |
 | Recherche externe | Oui, contrôlée | Non ou minimale selon budget | Oui |
 | Diagnostic de préparation | Oui | Conseils ciblés (offre↔CV, CV) | Oui |
@@ -132,6 +133,9 @@ Se démarquer par la **qualité d’animation** et la **direction artistique** :
 
 ## Hiérarchie visuelle offre / CV (validé 2026-12-12)
 **A — Offre d’abord (primaire), CV ensuite (secondaire).** Même ordre empty / Modifier. Pas B (CV d’abord) ni C (côte à côte, poids égal).
+
+## Placement du CTA d’analyse (validé 2026-12-12)
+**A — Après les deux champs** (offre → CV → CTA) sur empty et Modifier. Pas B (après offre avant CV) ni C (sticky).
 
 ## Vitrine du simulateur privé (validé 2026-12-10)
 **B — présence éditoriale légère** sur la page outil publique : courte phrase + CTA secondaire discret. Pas de bloc marketing dédié ; le public reste utile seul (atelier 37) sans se transformer en landing du privé.

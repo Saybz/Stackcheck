@@ -96,6 +96,9 @@ Sur empty et Modifier : tant que l’offre est **vide** (égalité B), le CTA d�
 ## Hiérarchie visuelle offre / CV = A — offre primaire, CV secondaire (validé 2026-12-12)
 Sur empty et Modifier : **offre d’abord** (poids primaire), **CV ensuite** (secondaire / discret). Pas de CV en tête ni de colonnes à poids égal. Hiérarchie calme, anti-dashboard ; reduced motion. Hauteurs / breakpoints = maquette.
 
+## Placement CTA analyse = A — après les deux champs (validé 2026-12-12)
+Sur empty et Modifier : pile **offre → CV → CTA** ; pas de CTA entre offre et CV ni de barre sticky. Formulaire classique, cluster d’actions bas de pile sur Modifier ; calme / anti-sticky face à la vitrine pied B. Reduced motion. Hauteurs / fold = maquette.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
