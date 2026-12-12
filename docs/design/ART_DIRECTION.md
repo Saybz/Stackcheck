@@ -108,6 +108,9 @@ Sur empty et Modifier : geste replié en **rangée compacte à l’emplacement C
 ## Re-collapse / clear CV = A — auto-repli + Retirer (validé 2026-12-12)
 Sur empty et Modifier : texte CV **vidé** (égalité B) → **repli** automatique sur « Ajouter un CV » ; si texte présent : geste **« Retirer »** près de la zone (efface + replie). Pas de zone vide ouverte ni de CV resté déplié. Fold calme ; reduced motion. Microcopie / icône = maquette.
 
+## Disposition Annuler / CTA Modifier = A — rangée bas de pile (validé 2026-12-12)
+Sur Modifier : **Annuler** (secondaire) + **CTA** (primaire) **côte à côte** en bas de pile ; empty = CTA seul. Pas d’empilement vertical ni d’Annuler en tête. Cluster d’actions calme, lisible près du hint CTA B ; reduced motion. Wrap mobile = maquette.
+
 ## Anti-références
 - Dégradés violets/bleus, halos, glow, glassmorphism.
 - Robot, avatar artificiel, fausse présence émotionnelle.
